@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:37:13.944Z",
+  "updated_at": "2026-11-29T08:26:15.629Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -235,24 +235,24 @@
       "abbr": "RMA",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
       "general": {
-        "pj": 13,
+        "pj": 14,
         "pts": 33,
         "v": 11,
         "e": 0,
-        "d": 2,
-        "gf": 33,
-        "gc": 11,
-        "dg": 22
+        "d": 3,
+        "gf": 34,
+        "gc": 13,
+        "dg": 21
       },
       "home": {
-        "pj": 6,
+        "pj": 7,
         "pts": 18,
         "v": 6,
         "e": 0,
-        "d": 0,
-        "gf": 19,
-        "gc": 4,
-        "dg": 15
+        "d": 1,
+        "gf": 20,
+        "gc": 6,
+        "dg": 14
       },
       "away": {
         "pj": 7,
@@ -265,14 +265,6 @@
         "dg": 7
       },
       "form": [
-        {
-          "date": "2026-10-18T19:00Z",
-          "res": "V",
-          "loc": "L",
-          "opp": "Sevilla",
-          "oppAbbr": "SEV",
-          "score": "4-1"
-        },
         {
           "date": "2026-10-25T20:00Z",
           "res": "V",
@@ -304,15 +296,17 @@
           "opp": "Celta",
           "oppAbbr": "CEL",
           "score": "2-1"
+        },
+        {
+          "date": "2026-11-28T20:00Z",
+          "res": "D",
+          "loc": "L",
+          "opp": "Alavés",
+          "oppAbbr": "ALA",
+          "score": "1-2"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-11-28T20:00Z",
-          "loc": "L",
-          "opp": "Alavés",
-          "oppAbbr": "ALA"
-        },
         {
           "date": "2026-12-02T18:00Z",
           "loc": "V",
@@ -336,6 +330,12 @@
           "loc": "V",
           "opp": "Deportivo",
           "oppAbbr": "DEP"
+        },
+        {
+          "date": "2027-01-03T20:00Z",
+          "loc": "L",
+          "opp": "Getafe",
+          "oppAbbr": "GET"
         }
       ]
     },
@@ -788,8 +788,120 @@
       ]
     },
     {
-      "id": "243",
+      "id": "96",
       "rank": 8,
+      "team": "Alavés",
+      "espnName": "Alavés",
+      "abbr": "ALA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "general": {
+        "pj": 14,
+        "pts": 19,
+        "v": 5,
+        "e": 4,
+        "d": 5,
+        "gf": 20,
+        "gc": 19,
+        "dg": 1
+      },
+      "home": {
+        "pj": 7,
+        "pts": 13,
+        "v": 4,
+        "e": 1,
+        "d": 2,
+        "gf": 14,
+        "gc": 7,
+        "dg": 7
+      },
+      "away": {
+        "pj": 7,
+        "pts": 6,
+        "v": 1,
+        "e": 3,
+        "d": 3,
+        "gf": 6,
+        "gc": 12,
+        "dg": -6
+      },
+      "form": [
+        {
+          "date": "2026-10-23T19:00Z",
+          "res": "E",
+          "loc": "L",
+          "opp": "Málaga",
+          "oppAbbr": "MCF",
+          "score": "1-1"
+        },
+        {
+          "date": "2026-10-31T20:00Z",
+          "res": "D",
+          "loc": "V",
+          "opp": "Barcelona",
+          "oppAbbr": "BAR",
+          "score": "1-6"
+        },
+        {
+          "date": "2026-11-06T20:00Z",
+          "res": "E",
+          "loc": "V",
+          "opp": "Sevilla",
+          "oppAbbr": "SEV",
+          "score": "0-0"
+        },
+        {
+          "date": "2026-11-21T13:00Z",
+          "res": "V",
+          "loc": "L",
+          "opp": "Deportivo",
+          "oppAbbr": "DEP",
+          "score": "3-1"
+        },
+        {
+          "date": "2026-11-28T20:00Z",
+          "res": "V",
+          "loc": "V",
+          "opp": "Real Madrid",
+          "oppAbbr": "RMA",
+          "score": "2-1"
+        }
+      ],
+      "upcoming": [
+        {
+          "date": "2026-12-04T20:00Z",
+          "loc": "L",
+          "opp": "Espanyol",
+          "oppAbbr": "ESP"
+        },
+        {
+          "date": "2026-12-12T13:00Z",
+          "loc": "V",
+          "opp": "Levante",
+          "oppAbbr": "LEV"
+        },
+        {
+          "date": "2026-12-20T20:00Z",
+          "loc": "L",
+          "opp": "Elche",
+          "oppAbbr": "ELC"
+        },
+        {
+          "date": "2027-01-03T20:00Z",
+          "loc": "V",
+          "opp": "Betis",
+          "oppAbbr": "BET"
+        },
+        {
+          "date": "2027-01-10T20:00Z",
+          "loc": "L",
+          "opp": "Real Sociedad",
+          "oppAbbr": "RSO"
+        }
+      ]
+    },
+    {
+      "id": "243",
+      "rank": 9,
       "team": "Sevilla",
       "espnName": "Sevilla",
       "abbr": "SEV",
@@ -896,118 +1008,6 @@
           "loc": "V",
           "opp": "Villarreal",
           "oppAbbr": "VIL"
-        }
-      ]
-    },
-    {
-      "id": "96",
-      "rank": 9,
-      "team": "Alavés",
-      "espnName": "Alavés",
-      "abbr": "ALA",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-      "general": {
-        "pj": 13,
-        "pts": 16,
-        "v": 4,
-        "e": 4,
-        "d": 5,
-        "gf": 18,
-        "gc": 18,
-        "dg": 0
-      },
-      "home": {
-        "pj": 7,
-        "pts": 13,
-        "v": 4,
-        "e": 1,
-        "d": 2,
-        "gf": 14,
-        "gc": 7,
-        "dg": 7
-      },
-      "away": {
-        "pj": 6,
-        "pts": 3,
-        "v": 0,
-        "e": 3,
-        "d": 3,
-        "gf": 4,
-        "gc": 11,
-        "dg": -7
-      },
-      "form": [
-        {
-          "date": "2026-10-18T14:15Z",
-          "res": "D",
-          "loc": "V",
-          "opp": "Celta",
-          "oppAbbr": "CEL",
-          "score": "1-2"
-        },
-        {
-          "date": "2026-10-23T19:00Z",
-          "res": "E",
-          "loc": "L",
-          "opp": "Málaga",
-          "oppAbbr": "MCF",
-          "score": "1-1"
-        },
-        {
-          "date": "2026-10-31T20:00Z",
-          "res": "D",
-          "loc": "V",
-          "opp": "Barcelona",
-          "oppAbbr": "BAR",
-          "score": "1-6"
-        },
-        {
-          "date": "2026-11-06T20:00Z",
-          "res": "E",
-          "loc": "V",
-          "opp": "Sevilla",
-          "oppAbbr": "SEV",
-          "score": "0-0"
-        },
-        {
-          "date": "2026-11-21T13:00Z",
-          "res": "V",
-          "loc": "L",
-          "opp": "Deportivo",
-          "oppAbbr": "DEP",
-          "score": "3-1"
-        }
-      ],
-      "upcoming": [
-        {
-          "date": "2026-11-28T20:00Z",
-          "loc": "V",
-          "opp": "Real Madrid",
-          "oppAbbr": "RMA"
-        },
-        {
-          "date": "2026-12-04T20:00Z",
-          "loc": "L",
-          "opp": "Espanyol",
-          "oppAbbr": "ESP"
-        },
-        {
-          "date": "2026-12-12T13:00Z",
-          "loc": "V",
-          "opp": "Levante",
-          "oppAbbr": "LEV"
-        },
-        {
-          "date": "2026-12-20T20:00Z",
-          "loc": "L",
-          "opp": "Elche",
-          "oppAbbr": "ELC"
-        },
-        {
-          "date": "2027-01-03T20:00Z",
-          "loc": "V",
-          "opp": "Betis",
-          "oppAbbr": "BET"
         }
       ]
     },
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-11-27T20:00Z",
     "datesParam": "20261127-20261130",
-    "updatedAt": "2026-11-28T19:37:13.942Z",
+    "updatedAt": "2026-11-29T08:26:15.627Z",
     "matches": [
       {
         "id": "401882791",
@@ -2336,22 +2336,22 @@
       {
         "id": "401882789",
         "date": "2026-11-28T20:00Z",
-        "state": "pre",
-        "statusDetail": "11/28 - 3:00 PM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+6'",
         "home": {
           "id": "86",
           "team": "Real Madrid",
           "abbr": "RMA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": null
+          "score": 1
         },
         "away": {
           "id": "96",
           "team": "Alavés",
           "abbr": "ALA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": null
+          "score": 2
         }
       },
       {
@@ -2567,7 +2567,19 @@
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
         "position": "MED",
         "goals": 6,
-        "assists": 3,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 14
+      },
+      {
+        "espnId": "166396",
+        "name": "Alejandro Grimaldo",
+        "team": "Atlético",
+        "teamAbbr": "ATM",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "position": "DEF",
+        "goals": 6,
+        "assists": 2,
         "saves": 0,
         "appearances": 13
       },
@@ -2603,9 +2615,21 @@
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
         "position": "MED",
         "goals": 5,
-        "assists": 3,
+        "assists": 4,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
+      },
+      {
+        "espnId": "209579",
+        "name": "Álex Berenguer",
+        "team": "Athletic",
+        "teamAbbr": "ATH",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "position": "DEL",
+        "goals": 5,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 14
       },
       {
         "espnId": "122260",
@@ -2618,18 +2642,6 @@
         "assists": 2,
         "saves": 0,
         "appearances": 10
-      },
-      {
-        "espnId": "166396",
-        "name": "Alejandro Grimaldo",
-        "team": "Atlético",
-        "teamAbbr": "ATM",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "position": "DEF",
-        "goals": 5,
-        "assists": 2,
-        "saves": 0,
-        "appearances": 12
       },
       {
         "espnId": "373542",
@@ -2656,18 +2668,6 @@
         "appearances": 13
       },
       {
-        "espnId": "209579",
-        "name": "Álex Berenguer",
-        "team": "Athletic",
-        "teamAbbr": "ATH",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "position": "DEL",
-        "goals": 4,
-        "assists": 4,
-        "saves": 0,
-        "appearances": 13
-      },
-      {
         "espnId": "198832",
         "name": "Mariano Díaz",
         "team": "Alavés",
@@ -2675,9 +2675,9 @@
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
         "position": "DEL",
         "goals": 4,
-        "assists": 4,
+        "assists": 5,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "323838",
@@ -2689,7 +2689,7 @@
         "goals": 4,
         "assists": 2,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "341367",
@@ -2740,6 +2740,18 @@
         "appearances": 13
       },
       {
+        "espnId": "214412",
+        "name": "Iñaki Williams",
+        "team": "Athletic",
+        "teamAbbr": "ATH",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "position": "DEL",
+        "goals": 3,
+        "assists": 3,
+        "saves": 0,
+        "appearances": 14
+      },
+      {
         "espnId": "273499",
         "name": "Jonathan David",
         "team": "Atlético",
@@ -2749,19 +2761,7 @@
         "goals": 3,
         "assists": 2,
         "saves": 0,
-        "appearances": 7
-      },
-      {
-        "espnId": "365821",
-        "name": "Isaac Romero",
-        "team": "Sevilla",
-        "teamAbbr": "SEV",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "position": "DEL",
-        "goals": 3,
-        "assists": 2,
-        "saves": 0,
-        "appearances": 11
+        "appearances": 8
       }
     ],
     "assists": [
@@ -2802,6 +2802,18 @@
         "appearances": 12
       },
       {
+        "espnId": "198832",
+        "name": "Mariano Díaz",
+        "team": "Alavés",
+        "teamAbbr": "ALA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "position": "DEL",
+        "goals": 4,
+        "assists": 5,
+        "saves": 0,
+        "appearances": 14
+      },
+      {
         "espnId": "307390",
         "name": "Alberto Moleiro",
         "team": "Villarreal",
@@ -2814,28 +2826,40 @@
         "appearances": 13
       },
       {
+        "espnId": "297373",
+        "name": "Álex Baena",
+        "team": "Atlético",
+        "teamAbbr": "ATM",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "position": "MED",
+        "goals": 6,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 14
+      },
+      {
+        "espnId": "291281",
+        "name": "Jude Bellingham",
+        "team": "Real Madrid",
+        "teamAbbr": "RMA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "position": "MED",
+        "goals": 5,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 14
+      },
+      {
         "espnId": "209579",
         "name": "Álex Berenguer",
         "team": "Athletic",
         "teamAbbr": "ATH",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
         "position": "DEL",
-        "goals": 4,
+        "goals": 5,
         "assists": 4,
         "saves": 0,
-        "appearances": 13
-      },
-      {
-        "espnId": "198832",
-        "name": "Mariano Díaz",
-        "team": "Alavés",
-        "teamAbbr": "ALA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "position": "DEL",
-        "goals": 4,
-        "assists": 4,
-        "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "310452",
@@ -2862,6 +2886,18 @@
         "appearances": 12
       },
       {
+        "espnId": "374621",
+        "name": "Ángel Pérez",
+        "team": "Alavés",
+        "teamAbbr": "ALA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "position": "DEF",
+        "goals": 2,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 13
+      },
+      {
         "espnId": "277206",
         "name": "Julián Álvarez",
         "team": "Atlético",
@@ -2872,18 +2908,6 @@
         "assists": 4,
         "saves": 0,
         "appearances": 9
-      },
-      {
-        "espnId": "374621",
-        "name": "Ángel Pérez",
-        "team": "Alavés",
-        "teamAbbr": "ALA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "position": "DEF",
-        "goals": 1,
-        "assists": 4,
-        "saves": 0,
-        "appearances": 12
       },
       {
         "espnId": "284699",
@@ -2922,40 +2946,16 @@
         "appearances": 13
       },
       {
-        "espnId": "297373",
-        "name": "Álex Baena",
-        "team": "Atlético",
-        "teamAbbr": "ATM",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-        "position": "MED",
-        "goals": 6,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 13
-      },
-      {
-        "espnId": "291281",
-        "name": "Jude Bellingham",
-        "team": "Real Madrid",
-        "teamAbbr": "RMA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "position": "MED",
-        "goals": 5,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 13
-      },
-      {
-        "espnId": "252107",
-        "name": "Vinícius Júnior",
-        "team": "Real Madrid",
-        "teamAbbr": "RMA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "espnId": "214412",
+        "name": "Iñaki Williams",
+        "team": "Athletic",
+        "teamAbbr": "ATH",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
         "position": "DEL",
-        "goals": 1,
+        "goals": 3,
         "assists": 3,
         "saves": 0,
-        "appearances": 9
+        "appearances": 14
       },
       {
         "espnId": "406379",
@@ -2976,6 +2976,18 @@
         "teamAbbr": "BAR",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "position": "MED",
+        "goals": 1,
+        "assists": 3,
+        "saves": 0,
+        "appearances": 10
+      },
+      {
+        "espnId": "252107",
+        "name": "Vinícius Júnior",
+        "team": "Real Madrid",
+        "teamAbbr": "RMA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+        "position": "DEL",
         "goals": 1,
         "assists": 3,
         "saves": 0,
@@ -3052,18 +3064,6 @@
         "assists": 3,
         "saves": 0,
         "appearances": 13
-      },
-      {
-        "espnId": "259916",
-        "name": "José Antonio Morente",
-        "team": "Elche",
-        "teamAbbr": "ELC",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-        "position": "DEL",
-        "goals": 0,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 13
       }
     ],
     "saves": [
@@ -3104,6 +3104,18 @@
         "appearances": 14
       },
       {
+        "espnId": "240624",
+        "name": "Alfonso Herrero",
+        "team": "Málaga",
+        "teamAbbr": "MCF",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 50,
+        "appearances": 14
+      },
+      {
         "espnId": "165334",
         "name": "Stole Dimitrievski",
         "team": "Valencia",
@@ -3128,18 +3140,6 @@
         "appearances": 13
       },
       {
-        "espnId": "240624",
-        "name": "Alfonso Herrero",
-        "team": "Málaga",
-        "teamAbbr": "MCF",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 46,
-        "appearances": 13
-      },
-      {
         "espnId": "144720",
         "name": "Andrei Radu",
         "team": "Celta",
@@ -3150,6 +3150,18 @@
         "assists": 0,
         "saves": 44,
         "appearances": 13
+      },
+      {
+        "espnId": "200910",
+        "name": "Antonio Sivera",
+        "team": "Alavés",
+        "teamAbbr": "ALA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 1,
+        "saves": 42,
+        "appearances": 14
       },
       {
         "espnId": "217319",
@@ -3184,8 +3196,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 38,
-        "appearances": 13
+        "saves": 39,
+        "appearances": 14
       },
       {
         "espnId": "222375",
@@ -3212,18 +3224,6 @@
         "appearances": 13
       },
       {
-        "espnId": "200910",
-        "name": "Antonio Sivera",
-        "team": "Alavés",
-        "teamAbbr": "ALA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 1,
-        "saves": 36,
-        "appearances": 13
-      },
-      {
         "espnId": "134283",
         "name": "Thibaut Courtois",
         "team": "Real Madrid",
@@ -3233,7 +3233,7 @@
         "goals": 0,
         "assists": 0,
         "saves": 35,
-        "appearances": 12
+        "appearances": 13
       },
       {
         "espnId": "149622",
@@ -3244,8 +3244,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 33,
-        "appearances": 13
+        "saves": 35,
+        "appearances": 14
       },
       {
         "espnId": "307419",
@@ -3633,8 +3633,8 @@
     "atletico::jan oblak": {
       "goals": 0,
       "assists": 0,
-      "saves": 33,
-      "appearances": 13,
+      "saves": 35,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -3659,10 +3659,10 @@
       "starts": 5
     },
     "atletico::alejandro grimaldo": {
-      "goals": 5,
+      "goals": 6,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1120,
       "starts": 12
     },
@@ -3670,7 +3670,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 473,
       "starts": 5
     },
@@ -3686,7 +3686,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 853,
       "starts": 10
     },
@@ -3728,7 +3728,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 183,
       "starts": 2
     },
@@ -3736,7 +3736,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 644,
       "starts": 6
     },
@@ -3750,15 +3750,15 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1040,
       "starts": 11
     },
     "atletico::lee kang in": {
-      "goals": 2,
+      "goals": 3,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 873,
       "starts": 11
     },
@@ -3766,7 +3766,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 676,
       "starts": 8
     },
@@ -3774,15 +3774,15 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 398,
       "starts": 4
     },
     "atletico::alex baena": {
       "goals": 6,
-      "assists": 3,
+      "assists": 4,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 889,
       "starts": 10
     },
@@ -3796,7 +3796,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 765,
       "starts": 10
     },
@@ -3820,7 +3820,7 @@
       "goals": 3,
       "assists": 2,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 364,
       "starts": 4
     },
@@ -3836,7 +3836,7 @@
       "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1037,
       "starts": 11
     },
@@ -3864,9 +3864,9 @@
       "goals": 0,
       "assists": 0,
       "saves": 35,
-      "appearances": 12,
-      "minutes": 1080,
-      "starts": 12
+      "appearances": 13,
+      "minutes": 1170,
+      "starts": 13
     },
     "real madrid::andriy lunin": {
       "goals": 0,
@@ -3931,16 +3931,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 1080,
-      "starts": 12
+      "minutes": 1170,
+      "starts": 13
     },
     "real madrid::marc cucurella": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 868,
-      "starts": 8
+      "minutes": 958,
+      "starts": 9
     },
     "real madrid::alvaro carreras": {
       "goals": 1,
@@ -3961,8 +3961,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 11,
-      "minutes": 952,
-      "starts": 11
+      "minutes": 1042,
+      "starts": 12
     },
     "real madrid::raul asencio": {
       "goals": 0,
@@ -3987,7 +3987,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 11,
-      "minutes": 600,
+      "minutes": 645,
       "starts": 7
     },
     "real madrid::federico valverde": {
@@ -3995,24 +3995,24 @@
       "assists": 2,
       "saves": 0,
       "appearances": 12,
-      "minutes": 924,
-      "starts": 11
+      "minutes": 1014,
+      "starts": 12
     },
     "real madrid::brahim diaz": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 6,
-      "minutes": 149,
-      "starts": 1
+      "minutes": 194,
+      "starts": 2
     },
     "real madrid::aurelien tchouameni": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 8,
-      "minutes": 628,
-      "starts": 7
+      "minutes": 673,
+      "starts": 8
     },
     "real madrid::eduardo camavinga": {
       "goals": 0,
@@ -4024,19 +4024,19 @@
     },
     "real madrid::jude bellingham": {
       "goals": 5,
-      "assists": 3,
+      "assists": 4,
       "saves": 0,
-      "appearances": 13,
-      "minutes": 1049,
-      "starts": 12
+      "appearances": 14,
+      "minutes": 1137,
+      "starts": 13
     },
     "real madrid::arda guler": {
       "goals": 3,
       "assists": 4,
       "saves": 0,
       "appearances": 13,
-      "minutes": 835,
-      "starts": 11
+      "minutes": 895,
+      "starts": 12
     },
     "real madrid::thiago pitarch": {
       "goals": 0,
@@ -4069,16 +4069,16 @@
       "assists": 3,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1165,
-      "starts": 13
+      "minutes": 1255,
+      "starts": 14
     },
     "real madrid::vinicius junior": {
       "goals": 1,
       "assists": 3,
       "saves": 0,
-      "appearances": 9,
-      "minutes": 618,
-      "starts": 7
+      "appearances": 10,
+      "minutes": 708,
+      "starts": 8
     },
     "real madrid::rodrygo": {
       "goals": 0,
@@ -4105,7 +4105,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 8,
-      "minutes": 43,
+      "minutes": 73,
       "starts": 0
     },
     "real madrid::yan diomande": {
@@ -4113,7 +4113,7 @@
       "assists": 2,
       "saves": 0,
       "appearances": 13,
-      "minutes": 787,
+      "minutes": 832,
       "starts": 8
     },
     "betis::diego conde": {
@@ -4336,7 +4336,7 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 843,
       "starts": 10
     },
@@ -5025,18 +5025,18 @@
       "appearances": 0
     },
     "athletic::alex berenguer": {
-      "goals": 4,
+      "goals": 5,
       "assists": 4,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 892,
       "starts": 9
     },
     "athletic::inaki williams": {
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 945,
       "starts": 12
     },
@@ -5097,6 +5097,220 @@
       "starts": 0
     },
     "athletic::aritz conde albiol": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "alaves::adrian rodriguez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "alaves::antonio sivera": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 42,
+      "appearances": 14,
+      "minutes": 1260,
+      "starts": 14
+    },
+    "alaves::gregoire swiderski": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "alaves::ruben montero": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "alaves::ville koski": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1179,
+      "starts": 13
+    },
+    "alaves::jonny": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 937,
+      "starts": 11
+    },
+    "alaves::facundo garces": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "alaves::nahuel tenaglia": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1215,
+      "starts": 14
+    },
+    "alaves::nicolas valentini": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 9,
+      "minutes": 567,
+      "starts": 6
+    },
+    "alaves::angel perez": {
+      "goals": 2,
+      "assists": 4,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 922,
+      "starts": 12
+    },
+    "alaves::youssef lekhedim": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 11,
+      "minutes": 393,
+      "starts": 2
+    },
+    "alaves::xanet olaiz": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 2,
+      "minutes": 20,
+      "starts": 0
+    },
+    "alaves::pablo ibanez": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1115,
+      "starts": 13
+    },
+    "alaves::denis suarez": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 626,
+      "starts": 7
+    },
+    "alaves::carles alena": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 8,
+      "minutes": 222,
+      "starts": 3
+    },
+    "alaves::carlos protesoni": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 6,
+      "minutes": 240,
+      "starts": 2
+    },
+    "alaves::ander guevara": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 9,
+      "minutes": 319,
+      "starts": 3
+    },
+    "alaves::antonio blanco": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 1024,
+      "starts": 12
+    },
+    "alaves::selu diallo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 1,
+      "minutes": 26,
+      "starts": 0
+    },
+    "alaves::mikel rodriguez": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 3,
+      "minutes": 149,
+      "starts": 2
+    },
+    "alaves::miguel rodriguez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 3,
+      "minutes": 11,
+      "starts": 0
+    },
+    "alaves::toni martinez": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 784,
+      "starts": 9
+    },
+    "alaves::mariano diaz": {
+      "goals": 4,
+      "assists": 5,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 566,
+      "starts": 5
+    },
+    "alaves::lucas boye": {
+      "goals": 6,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 977,
+      "starts": 12
+    },
+    "alaves::hugo novoa": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 4,
+      "minutes": 101,
+      "starts": 0
+    },
+    "alaves::abde rebbach": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1012,
+      "starts": 13
+    },
+    "alaves::aitor manas": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 10,
+      "minutes": 169,
+      "starts": 1
+    },
+    "alaves::izei hernandez": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
@@ -5347,218 +5561,6 @@
       "appearances": 0
     },
     "sevilla::marc scuri marti": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::adrian rodriguez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::antonio sivera": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 36,
-      "appearances": 13,
-      "minutes": 1170,
-      "starts": 13
-    },
-    "alaves::gregoire swiderski": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::ruben montero": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::ville koski": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1089,
-      "starts": 12
-    },
-    "alaves::jonny": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 11,
-      "minutes": 847,
-      "starts": 10
-    },
-    "alaves::facundo garces": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::nahuel tenaglia": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1125,
-      "starts": 13
-    },
-    "alaves::nicolas valentini": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 541,
-      "starts": 6
-    },
-    "alaves::angel perez": {
-      "goals": 1,
-      "assists": 4,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 845,
-      "starts": 11
-    },
-    "alaves::youssef lekhedim": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 10,
-      "minutes": 380,
-      "starts": 2
-    },
-    "alaves::xanet olaiz": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 2,
-      "minutes": 20,
-      "starts": 0
-    },
-    "alaves::pablo ibanez": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1051,
-      "starts": 12
-    },
-    "alaves::denis suarez": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 11,
-      "minutes": 567,
-      "starts": 6
-    },
-    "alaves::carles alena": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 222,
-      "starts": 3
-    },
-    "alaves::carlos protesoni": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 6,
-      "minutes": 240,
-      "starts": 2
-    },
-    "alaves::ander guevara": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 288,
-      "starts": 3
-    },
-    "alaves::antonio blanco": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 934,
-      "starts": 11
-    },
-    "alaves::selu diallo": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "alaves::mikel rodriguez": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 3,
-      "minutes": 149,
-      "starts": 2
-    },
-    "alaves::miguel rodriguez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 3,
-      "minutes": 11,
-      "starts": 0
-    },
-    "alaves::toni martinez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 694,
-      "starts": 8
-    },
-    "alaves::mariano diaz": {
-      "goals": 4,
-      "assists": 4,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 489,
-      "starts": 4
-    },
-    "alaves::lucas boye": {
-      "goals": 6,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 977,
-      "starts": 12
-    },
-    "alaves::hugo novoa": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 4,
-      "minutes": 101,
-      "starts": 0
-    },
-    "alaves::abde rebbach": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 948,
-      "starts": 12
-    },
-    "alaves::aitor manas": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 9,
-      "minutes": 156,
-      "starts": 1
-    },
-    "alaves::izei hernandez": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
@@ -7747,8 +7749,8 @@
     "elche::matias dituro": {
       "goals": 0,
       "assists": 0,
-      "saves": 38,
-      "appearances": 13,
+      "saves": 39,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -7770,7 +7772,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -7798,15 +7800,15 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 869,
       "starts": 10
     },
     "elche::buba sangare": {
-      "goals": 1,
+      "goals": 2,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 961,
       "starts": 12
     },
@@ -7830,7 +7832,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 39,
       "starts": 0
     },
@@ -7838,7 +7840,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1011,
       "starts": 13
     },
@@ -7854,7 +7856,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 832,
       "starts": 10
     },
@@ -7867,10 +7869,10 @@
       "starts": 3
     },
     "elche::martim neto": {
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 399,
       "starts": 4
     },
@@ -7878,7 +7880,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 925,
       "starts": 10
     },
@@ -7886,7 +7888,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 126,
       "starts": 1
     },
@@ -7894,7 +7896,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 86,
       "starts": 0
     },
@@ -7910,7 +7912,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1159,
       "starts": 14
     },
@@ -7926,7 +7928,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 678,
       "starts": 7
     },
@@ -7940,7 +7942,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 393,
       "starts": 3
     },
@@ -7954,7 +7956,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 249,
       "starts": 4
     },
@@ -7969,8 +7971,8 @@
     "malaga::alfonso herrero": {
       "goals": 0,
       "assists": 0,
-      "saves": 46,
-      "appearances": 13,
+      "saves": 50,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -7990,7 +7992,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 580,
       "starts": 7
     },
@@ -8030,7 +8032,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 1080,
       "starts": 12
     },
@@ -8038,7 +8040,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 715,
       "starts": 8
     },
@@ -8046,7 +8048,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 1,
+      "appearances": 2,
       "minutes": 180,
       "starts": 2
     },
@@ -8076,7 +8078,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 263,
       "starts": 3
     },
@@ -8084,15 +8086,15 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 608,
       "starts": 6
     },
     "malaga::jens cajuste": {
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 89,
       "starts": 1
     },
@@ -8100,7 +8102,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 432,
       "starts": 3
     },
@@ -8116,7 +8118,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 864,
       "starts": 10
     },
@@ -8124,7 +8126,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 353,
       "starts": 4
     },
@@ -8132,7 +8134,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 548,
       "starts": 7
     },
@@ -8152,7 +8154,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 617,
       "starts": 8
     },
@@ -8166,9 +8168,9 @@
     },
     "malaga::david larrubia": {
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1121,
       "starts": 12
     },
@@ -8200,7 +8202,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 935,
       "starts": 9
     },
