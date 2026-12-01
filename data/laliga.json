@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T01:14:38.763Z",
+  "updated_at": "2026-12-01T17:09:02.843Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-02T18:00Z",
     "datesParam": "20261202-20261205",
-    "updatedAt": "2026-12-01T01:14:38.761Z",
+    "updatedAt": "2026-12-01T17:09:02.840Z",
     "matches": [
       {
         "id": "401882698",
@@ -2464,7 +2464,7 @@
         "goals": 7,
         "assists": 0,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "297373",
@@ -2682,7 +2682,7 @@
         "goals": 0,
         "assists": 6,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "354334",
@@ -2999,6 +2999,18 @@
         "appearances": 14
       },
       {
+        "espnId": "196339",
+        "name": "David Soria",
+        "team": "Getafe",
+        "teamAbbr": "GET",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 50,
+        "appearances": 14
+      },
+      {
         "espnId": "141438",
         "name": "Mathew Ryan",
         "team": "Levante",
@@ -3033,18 +3045,6 @@
         "assists": 0,
         "saves": 48,
         "appearances": 14
-      },
-      {
-        "espnId": "196339",
-        "name": "David Soria",
-        "team": "Getafe",
-        "teamAbbr": "GET",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 47,
-        "appearances": 13
       },
       {
         "espnId": "217319",
@@ -3151,8 +3151,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 30,
-        "appearances": 6
+        "saves": 33,
+        "appearances": 7
       },
       {
         "espnId": "119620",
@@ -4587,6 +4587,12 @@
       "minutes": 688,
       "starts": 8
     },
+    "real sociedad::kazunari kita": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "real sociedad::hector fort": {
       "goals": 0,
       "assists": 1,
@@ -5712,8 +5718,8 @@
     "espanyol::angel fortuno": {
       "goals": 0,
       "assists": 0,
-      "saves": 30,
-      "appearances": 6,
+      "saves": 33,
+      "appearances": 7,
       "minutes": 630,
       "starts": 7
     },
@@ -5727,7 +5733,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 990,
       "starts": 11
     },
@@ -5757,7 +5763,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1155,
       "starts": 13
     },
@@ -5773,7 +5779,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 584,
       "starts": 6
     },
@@ -5789,7 +5795,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 843,
       "starts": 11
     },
@@ -5811,7 +5817,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 987,
       "starts": 11
     },
@@ -5819,7 +5825,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 603,
       "starts": 6
     },
@@ -5851,7 +5857,7 @@
       "goals": 0,
       "assists": 6,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 935,
       "starts": 11
     },
@@ -5859,7 +5865,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 307,
       "starts": 4
     },
@@ -5873,7 +5879,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 102,
       "starts": 1
     },
@@ -5881,7 +5887,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 668,
       "starts": 7
     },
@@ -5889,7 +5895,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 34,
       "starts": 0
     },
@@ -5897,7 +5903,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 531,
       "starts": 6
     },
@@ -5905,7 +5911,7 @@
       "goals": 7,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1227,
       "starts": 14
     },
@@ -5913,7 +5919,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 251,
       "starts": 1
     },
@@ -5929,7 +5935,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 311,
       "starts": 4
     },
@@ -7140,8 +7146,8 @@
     "getafe::david soria": {
       "goals": 0,
       "assists": 0,
-      "saves": 47,
-      "appearances": 13,
+      "saves": 50,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -7177,7 +7183,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 991,
       "starts": 11
     },
@@ -7201,7 +7207,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 734,
       "starts": 9
     },
@@ -7217,7 +7223,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 973,
       "starts": 10
     },
@@ -7225,7 +7231,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 425,
       "starts": 4
     },
@@ -7273,7 +7279,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 914,
       "starts": 10
     },
@@ -7281,7 +7287,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 862,
       "starts": 9
     },
@@ -7289,7 +7295,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 672,
       "starts": 8
     },
@@ -7297,7 +7303,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 989,
       "starts": 12
     },
@@ -7305,7 +7311,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 692,
       "starts": 9
     },
@@ -7353,7 +7359,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 969,
       "starts": 10
     },
@@ -7369,7 +7375,7 @@
       "goals": 3,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1066,
       "starts": 12
     },
@@ -7377,7 +7383,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 512,
       "starts": 6
     },
