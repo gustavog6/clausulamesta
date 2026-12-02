@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:15:53.430Z",
+  "updated_at": "2026-12-02T22:31:58.836Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -11,14 +11,14 @@
       "abbr": "BAR",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
       "general": {
-        "pj": 14,
-        "pts": 39,
-        "v": 13,
+        "pj": 15,
+        "pts": 42,
+        "v": 14,
         "e": 0,
         "d": 1,
-        "gf": 56,
-        "gc": 16,
-        "dg": 40
+        "gf": 58,
+        "gc": 17,
+        "dg": 41
       },
       "home": {
         "pj": 7,
@@ -84,12 +84,6 @@
       ],
       "upcoming": [
         {
-          "date": "2026-12-02T20:30Z",
-          "loc": "L",
-          "opp": "Atlético",
-          "oppAbbr": "ATM"
-        },
-        {
           "date": "2026-12-05T20:00Z",
           "loc": "L",
           "opp": "Celta",
@@ -112,25 +106,143 @@
           "loc": "V",
           "opp": "Espanyol",
           "oppAbbr": "ESP"
+        },
+        {
+          "date": "2027-01-10T20:00Z",
+          "loc": "V",
+          "opp": "Osasuna",
+          "oppAbbr": "OSA"
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "rank": 2,
+      "team": "Real Madrid",
+      "espnName": "Real Madrid",
+      "abbr": "RMA",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+      "general": {
+        "pj": 15,
+        "pts": 36,
+        "v": 12,
+        "e": 0,
+        "d": 3,
+        "gf": 38,
+        "gc": 13,
+        "dg": 25
+      },
+      "home": {
+        "pj": 7,
+        "pts": 18,
+        "v": 6,
+        "e": 0,
+        "d": 1,
+        "gf": 20,
+        "gc": 6,
+        "dg": 14
+      },
+      "away": {
+        "pj": 8,
+        "pts": 18,
+        "v": 6,
+        "e": 0,
+        "d": 2,
+        "gf": 18,
+        "gc": 7,
+        "dg": 11
+      },
+      "form": [
+        {
+          "date": "2026-11-01T15:15Z",
+          "res": "V",
+          "loc": "V",
+          "opp": "Racing",
+          "oppAbbr": "RAC",
+          "score": "3-0"
+        },
+        {
+          "date": "2026-11-07T20:00Z",
+          "res": "V",
+          "loc": "V",
+          "opp": "Valencia",
+          "oppAbbr": "VAL",
+          "score": "3-0"
+        },
+        {
+          "date": "2026-11-21T20:00Z",
+          "res": "V",
+          "loc": "L",
+          "opp": "Celta",
+          "oppAbbr": "CEL",
+          "score": "2-1"
+        },
+        {
+          "date": "2026-11-28T20:00Z",
+          "res": "D",
+          "loc": "L",
+          "opp": "Alavés",
+          "oppAbbr": "ALA",
+          "score": "1-2"
+        },
+        {
+          "date": "2026-12-02T18:00Z",
+          "res": "V",
+          "loc": "V",
+          "opp": "Real Sociedad",
+          "oppAbbr": "RSO",
+          "score": "4-0"
+        }
+      ],
+      "upcoming": [
+        {
+          "date": "2026-12-06T15:15Z",
+          "loc": "V",
+          "opp": "Athletic",
+          "oppAbbr": "ATH"
+        },
+        {
+          "date": "2026-12-13T20:00Z",
+          "loc": "L",
+          "opp": "Osasuna",
+          "oppAbbr": "OSA"
+        },
+        {
+          "date": "2026-12-20T20:00Z",
+          "loc": "V",
+          "opp": "Deportivo",
+          "oppAbbr": "DEP"
+        },
+        {
+          "date": "2027-01-03T20:00Z",
+          "loc": "L",
+          "opp": "Getafe",
+          "oppAbbr": "GET"
+        },
+        {
+          "date": "2027-01-10T20:00Z",
+          "loc": "L",
+          "opp": "Levante",
+          "oppAbbr": "LEV"
         }
       ]
     },
     {
       "id": "1068",
-      "rank": 2,
+      "rank": 3,
       "team": "Atlético",
       "espnName": "Atlético Madrid",
       "abbr": "ATM",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "general": {
-        "pj": 14,
+        "pj": 15,
         "pts": 34,
         "v": 11,
         "e": 1,
-        "d": 2,
-        "gf": 29,
-        "gc": 12,
-        "dg": 17
+        "d": 3,
+        "gf": 30,
+        "gc": 14,
+        "dg": 16
       },
       "home": {
         "pj": 6,
@@ -196,12 +308,6 @@
       ],
       "upcoming": [
         {
-          "date": "2026-12-02T20:30Z",
-          "loc": "V",
-          "opp": "Barcelona",
-          "oppAbbr": "BAR"
-        },
-        {
           "date": "2026-12-06T20:00Z",
           "loc": "L",
           "opp": "Betis",
@@ -224,118 +330,12 @@
           "loc": "V",
           "opp": "Rayo Vallecano",
           "oppAbbr": "RAY"
-        }
-      ]
-    },
-    {
-      "id": "86",
-      "rank": 3,
-      "team": "Real Madrid",
-      "espnName": "Real Madrid",
-      "abbr": "RMA",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-      "general": {
-        "pj": 14,
-        "pts": 33,
-        "v": 11,
-        "e": 0,
-        "d": 3,
-        "gf": 34,
-        "gc": 13,
-        "dg": 21
-      },
-      "home": {
-        "pj": 7,
-        "pts": 18,
-        "v": 6,
-        "e": 0,
-        "d": 1,
-        "gf": 20,
-        "gc": 6,
-        "dg": 14
-      },
-      "away": {
-        "pj": 7,
-        "pts": 15,
-        "v": 5,
-        "e": 0,
-        "d": 2,
-        "gf": 14,
-        "gc": 7,
-        "dg": 7
-      },
-      "form": [
-        {
-          "date": "2026-10-25T20:00Z",
-          "res": "V",
-          "loc": "V",
-          "opp": "Barcelona",
-          "oppAbbr": "BAR",
-          "score": "2-1"
         },
         {
-          "date": "2026-11-01T15:15Z",
-          "res": "V",
-          "loc": "V",
+          "date": "2027-01-10T20:00Z",
+          "loc": "L",
           "opp": "Racing",
-          "oppAbbr": "RAC",
-          "score": "3-0"
-        },
-        {
-          "date": "2026-11-07T20:00Z",
-          "res": "V",
-          "loc": "V",
-          "opp": "Valencia",
-          "oppAbbr": "VAL",
-          "score": "3-0"
-        },
-        {
-          "date": "2026-11-21T20:00Z",
-          "res": "V",
-          "loc": "L",
-          "opp": "Celta",
-          "oppAbbr": "CEL",
-          "score": "2-1"
-        },
-        {
-          "date": "2026-11-28T20:00Z",
-          "res": "D",
-          "loc": "L",
-          "opp": "Alavés",
-          "oppAbbr": "ALA",
-          "score": "1-2"
-        }
-      ],
-      "upcoming": [
-        {
-          "date": "2026-12-02T18:00Z",
-          "loc": "V",
-          "opp": "Real Sociedad",
-          "oppAbbr": "RSO"
-        },
-        {
-          "date": "2026-12-06T15:15Z",
-          "loc": "V",
-          "opp": "Athletic",
-          "oppAbbr": "ATH"
-        },
-        {
-          "date": "2026-12-13T20:00Z",
-          "loc": "L",
-          "opp": "Osasuna",
-          "oppAbbr": "OSA"
-        },
-        {
-          "date": "2026-12-20T20:00Z",
-          "loc": "V",
-          "opp": "Deportivo",
-          "oppAbbr": "DEP"
-        },
-        {
-          "date": "2027-01-03T20:00Z",
-          "loc": "L",
-          "opp": "Getafe",
-          "oppAbbr": "GET"
+          "oppAbbr": "RAC"
         }
       ]
     },
@@ -571,24 +571,24 @@
       "abbr": "RSO",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
       "general": {
-        "pj": 14,
+        "pj": 15,
         "pts": 22,
         "v": 7,
         "e": 1,
-        "d": 6,
+        "d": 7,
         "gf": 25,
-        "gc": 27,
-        "dg": -2
+        "gc": 31,
+        "dg": -6
       },
       "home": {
-        "pj": 7,
+        "pj": 8,
         "pts": 13,
         "v": 4,
         "e": 1,
-        "d": 2,
+        "d": 3,
         "gf": 10,
-        "gc": 11,
-        "dg": -1
+        "gc": 15,
+        "dg": -5
       },
       "away": {
         "pj": 7,
@@ -601,14 +601,6 @@
         "dg": -1
       },
       "form": [
-        {
-          "date": "2026-10-25T17:30Z",
-          "res": "V",
-          "loc": "L",
-          "opp": "Levante",
-          "oppAbbr": "LEV",
-          "score": "2-1"
-        },
         {
           "date": "2026-11-01T20:00Z",
           "res": "D",
@@ -640,15 +632,17 @@
           "opp": "Sevilla",
           "oppAbbr": "SEV",
           "score": "2-4"
+        },
+        {
+          "date": "2026-12-02T18:00Z",
+          "res": "D",
+          "loc": "L",
+          "opp": "Real Madrid",
+          "oppAbbr": "RMA",
+          "score": "0-4"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-02T18:00Z",
-          "loc": "L",
-          "opp": "Real Madrid",
-          "oppAbbr": "RMA"
-        },
         {
           "date": "2026-12-05T17:30Z",
           "loc": "V",
@@ -672,6 +666,12 @@
           "loc": "L",
           "opp": "Osasuna",
           "oppAbbr": "OSA"
+        },
+        {
+          "date": "2027-01-10T20:00Z",
+          "loc": "V",
+          "opp": "Alavés",
+          "oppAbbr": "ALA"
         }
       ]
     },
@@ -2247,48 +2247,48 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-02T18:00Z",
     "datesParam": "20261202-20261205",
-    "updatedAt": "2026-12-02T10:15:53.427Z",
+    "updatedAt": "2026-12-02T22:31:58.834Z",
     "matches": [
       {
         "id": "401882698",
         "date": "2026-12-02T18:00Z",
-        "state": "pre",
-        "statusDetail": "12/2 - 1:00 PM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+3'",
         "home": {
           "id": "89",
           "team": "Real Sociedad",
           "abbr": "RSO",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": null
+          "score": 0
         },
         "away": {
           "id": "86",
           "team": "Real Madrid",
           "abbr": "RMA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": null
+          "score": 4
         }
       },
       {
         "id": "401882700",
         "date": "2026-12-02T20:30Z",
-        "state": "pre",
-        "statusDetail": "12/2 - 3:30 PM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+7'",
         "home": {
           "id": "83",
           "team": "Barcelona",
           "abbr": "BAR",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": null
+          "score": 2
         },
         "away": {
           "id": "1068",
           "team": "Atlético",
           "abbr": "ATM",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": null
+          "score": 1
         }
       },
       {
@@ -3525,6 +3525,268 @@
       "saves": 0,
       "appearances": 0
     },
+    "real madrid::javier navarro": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::thibaut courtois": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 35,
+      "appearances": 13,
+      "minutes": 1260,
+      "starts": 14
+    },
+    "real madrid::andriy lunin": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 5,
+      "appearances": 1,
+      "minutes": 90,
+      "starts": 1
+    },
+    "real madrid::sergio mestre": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::illia voloshyn": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::antonio rudiger": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 4,
+      "minutes": 396,
+      "starts": 4
+    },
+    "real madrid::denzel dumfries": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 8,
+      "minutes": 457,
+      "starts": 5
+    },
+    "real madrid::ferland mendy": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::trent alexander arnold": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 8,
+      "minutes": 413,
+      "starts": 5
+    },
+    "real madrid::eder militao": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 1,
+      "minutes": 13,
+      "starts": 0
+    },
+    "real madrid::ibrahima konate": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 1170,
+      "starts": 13
+    },
+    "real madrid::marc cucurella": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1040,
+      "starts": 10
+    },
+    "real madrid::alvaro carreras": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 6,
+      "minutes": 311,
+      "starts": 5
+    },
+    "real madrid::mario rivas": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::dean huijsen": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 1124,
+      "starts": 13
+    },
+    "real madrid::raul asencio": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::joan martinez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::jesus fortea": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::bernardo silva": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 655,
+      "starts": 7
+    },
+    "real madrid::federico valverde": {
+      "goals": 1,
+      "assists": 2,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 1104,
+      "starts": 13
+    },
+    "real madrid::brahim diaz": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 7,
+      "minutes": 194,
+      "starts": 2
+    },
+    "real madrid::aurelien tchouameni": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 9,
+      "minutes": 763,
+      "starts": 9
+    },
+    "real madrid::eduardo camavinga": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 463,
+      "starts": 4
+    },
+    "real madrid::jude bellingham": {
+      "goals": 5,
+      "assists": 4,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1137,
+      "starts": 13
+    },
+    "real madrid::arda guler": {
+      "goals": 3,
+      "assists": 4,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 975,
+      "starts": 13
+    },
+    "real madrid::thiago pitarch": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 1,
+      "minutes": 1,
+      "starts": 0
+    },
+    "real madrid::sergio martinez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::jorge cestero": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::alexis ciria": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::kylian mbappe": {
+      "goals": 14,
+      "assists": 3,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1338,
+      "starts": 15
+    },
+    "real madrid::vinicius junior": {
+      "goals": 1,
+      "assists": 3,
+      "saves": 0,
+      "appearances": 10,
+      "minutes": 798,
+      "starts": 9
+    },
+    "real madrid::rodrygo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::endrick": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 5,
+      "minutes": 103,
+      "starts": 1
+    },
+    "real madrid::daniel yanez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "real madrid::carlos espi": {
+      "goals": 3,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 9,
+      "minutes": 80,
+      "starts": 0
+    },
+    "real madrid::yan diomande": {
+      "goals": 3,
+      "assists": 2,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 912,
+      "starts": 9
+    },
     "atletico::jan oblak": {
       "goals": 0,
       "assists": 0,
@@ -3748,268 +4010,6 @@
       "assists": 0,
       "saves": 0,
       "appearances": 0
-    },
-    "real madrid::javier navarro": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::thibaut courtois": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 35,
-      "appearances": 13,
-      "minutes": 1170,
-      "starts": 13
-    },
-    "real madrid::andriy lunin": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 5,
-      "appearances": 1,
-      "minutes": 90,
-      "starts": 1
-    },
-    "real madrid::sergio mestre": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::illia voloshyn": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::antonio rudiger": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 4,
-      "minutes": 306,
-      "starts": 3
-    },
-    "real madrid::denzel dumfries": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 447,
-      "starts": 5
-    },
-    "real madrid::ferland mendy": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::trent alexander arnold": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 413,
-      "starts": 5
-    },
-    "real madrid::eder militao": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 1,
-      "minutes": 5,
-      "starts": 0
-    },
-    "real madrid::ibrahima konate": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1170,
-      "starts": 13
-    },
-    "real madrid::marc cucurella": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 958,
-      "starts": 9
-    },
-    "real madrid::alvaro carreras": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 6,
-      "minutes": 303,
-      "starts": 5
-    },
-    "real madrid::mario rivas": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::dean huijsen": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 1042,
-      "starts": 12
-    },
-    "real madrid::raul asencio": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::joan martinez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::jesus fortea": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::bernardo silva": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 645,
-      "starts": 7
-    },
-    "real madrid::federico valverde": {
-      "goals": 1,
-      "assists": 2,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1014,
-      "starts": 12
-    },
-    "real madrid::brahim diaz": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 7,
-      "minutes": 194,
-      "starts": 2
-    },
-    "real madrid::aurelien tchouameni": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 9,
-      "minutes": 673,
-      "starts": 8
-    },
-    "real madrid::eduardo camavinga": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 373,
-      "starts": 3
-    },
-    "real madrid::jude bellingham": {
-      "goals": 5,
-      "assists": 4,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 1137,
-      "starts": 13
-    },
-    "real madrid::arda guler": {
-      "goals": 3,
-      "assists": 4,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 895,
-      "starts": 12
-    },
-    "real madrid::thiago pitarch": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 1,
-      "minutes": 1,
-      "starts": 0
-    },
-    "real madrid::sergio martinez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::jorge cestero": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::alexis ciria": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::kylian mbappe": {
-      "goals": 14,
-      "assists": 3,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 1255,
-      "starts": 14
-    },
-    "real madrid::vinicius junior": {
-      "goals": 1,
-      "assists": 3,
-      "saves": 0,
-      "appearances": 10,
-      "minutes": 708,
-      "starts": 8
-    },
-    "real madrid::rodrygo": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::endrick": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 5,
-      "minutes": 103,
-      "starts": 1
-    },
-    "real madrid::daniel yanez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "real madrid::carlos espi": {
-      "goals": 3,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 9,
-      "minutes": 73,
-      "starts": 0
-    },
-    "real madrid::yan diomande": {
-      "goals": 3,
-      "assists": 2,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 832,
-      "starts": 8
     },
     "betis::diego conde": {
       "goals": 0,
@@ -4524,8 +4524,8 @@
       "assists": 0,
       "saves": 44,
       "appearances": 13,
-      "minutes": 1170,
-      "starts": 13
+      "minutes": 1260,
+      "starts": 14
     },
     "real sociedad::unai marrero": {
       "goals": 0,
@@ -4546,7 +4546,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 9,
-      "minutes": 623,
+      "minutes": 654,
       "starts": 6
     },
     "real sociedad::alvaro odriozola": {
@@ -4560,8 +4560,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 5,
-      "minutes": 198,
-      "starts": 2
+      "minutes": 257,
+      "starts": 3
     },
     "real sociedad::jon pacheco": {
       "goals": 0,
@@ -4584,8 +4584,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 8,
-      "minutes": 688,
-      "starts": 8
+      "minutes": 778,
+      "starts": 9
     },
     "real sociedad::kazunari kita": {
       "goals": 0,
@@ -4598,16 +4598,16 @@
       "assists": 1,
       "saves": 0,
       "appearances": 8,
-      "minutes": 261,
-      "starts": 3
+      "minutes": 320,
+      "starts": 4
     },
     "real sociedad::jon martin": {
       "goals": 1,
       "assists": 1,
       "saves": 0,
       "appearances": 12,
-      "minutes": 996,
-      "starts": 11
+      "minutes": 1086,
+      "starts": 12
     },
     "real sociedad::inaki ruperez": {
       "goals": 0,
@@ -4628,8 +4628,8 @@
       "assists": 3,
       "saves": 0,
       "appearances": 13,
-      "minutes": 944,
-      "starts": 11
+      "minutes": 1034,
+      "starts": 12
     },
     "real sociedad::yangel herrera": {
       "goals": 1,
@@ -4644,23 +4644,23 @@
       "assists": 0,
       "saves": 0,
       "appearances": 9,
-      "minutes": 428,
-      "starts": 5
+      "minutes": 508,
+      "starts": 6
     },
     "real sociedad::luka sucic": {
       "goals": 5,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1048,
-      "starts": 12
+      "minutes": 1138,
+      "starts": 13
     },
     "real sociedad::arsen zakharyan": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 7,
-      "minutes": 101,
+      "minutes": 111,
       "starts": 1
     },
     "real sociedad::pablo marin": {
@@ -4668,14 +4668,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 1,
-      "minutes": 66,
-      "starts": 1
+      "minutes": 125,
+      "starts": 2
     },
     "real sociedad::alex lebarbier": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 0
+      "appearances": 0,
+      "minutes": 10,
+      "starts": 0
     },
     "real sociedad::jon gorrotxategi": {
       "goals": 0,
@@ -4696,7 +4698,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 734,
+      "minutes": 765,
       "starts": 8
     },
     "real sociedad::mikel oyarzabal": {
@@ -4704,8 +4706,8 @@
       "assists": 4,
       "saves": 0,
       "appearances": 13,
-      "minutes": 918,
-      "starts": 10
+      "minutes": 998,
+      "starts": 11
     },
     "real sociedad::takefusa kubo": {
       "goals": 1,
@@ -4720,7 +4722,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1062,
+      "minutes": 1093,
       "starts": 12
     },
     "real sociedad::ander barrenetxea": {
@@ -4760,8 +4762,8 @@
       "assists": 3,
       "saves": 0,
       "appearances": 9,
-      "minutes": 313,
-      "starts": 3
+      "minutes": 403,
+      "starts": 4
     },
     "real sociedad::gorka carrera": {
       "goals": 0,
@@ -5712,6 +5714,12 @@
       "starts": 5
     },
     "villarreal::joselillo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "villarreal::albert garcia": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
