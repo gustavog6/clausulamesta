@@ -15,7 +15,7 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="logo.png">
 <link rel="manifest" href="manifest.json">
-<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Clausulamesta">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0C3B28">
@@ -63,6 +63,7 @@
   --shadow-sm: 0 1px 2px rgba(12, 33, 24, 0.05);
   --shadow-md: 0 10px 28px rgba(12, 33, 24, 0.12);
   --shadow-lg: 0 20px 50px rgba(8, 22, 16, 0.24);
+  --scroll-hint: rgba(20, 33, 27, 0.28);
   --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
   --font-body: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -88,6 +89,7 @@
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
     --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
     --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+    --scroll-hint: rgba(0, 0, 0, 0.55);
     color-scheme: dark;
   }
 }
@@ -109,6 +111,7 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
   --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --scroll-hint: rgba(0, 0, 0, 0.55);
   color-scheme: dark;
 }
 
@@ -1018,8 +1021,17 @@ tr.fuerte td { font-weight: 600; }
   max-width: 100%;
   overflow-x: auto;
   scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 16px;
+  -webkit-overflow-scrolling: touch;
 }
 .mode-switch::-webkit-scrollbar { display: none; }
+/* Pista de scroll: sombra en el borde con más contenido (clases que fija el JS) */
+.mode-switch.at-start:not(.at-end) { box-shadow: inset -22px 0 20px -16px var(--scroll-hint); }
+.mode-switch.at-end:not(.at-start) { box-shadow: inset 22px 0 20px -16px var(--scroll-hint); }
+.mode-switch:not(.at-start):not(.at-end) {
+  box-shadow: inset 22px 0 20px -16px var(--scroll-hint), inset -22px 0 20px -16px var(--scroll-hint);
+}
 @media (max-width: 979px) {
   .mode-switch { justify-self: start; }
 }
@@ -1038,6 +1050,7 @@ tr.fuerte td { font-weight: 600; }
   cursor: pointer;
   white-space: nowrap;
   flex: none;
+  scroll-snap-align: center;
   transition: background 0.15s, color 0.15s, box-shadow 0.15s;
 }
 .mode-btn:hover { color: var(--ink); }
@@ -1159,7 +1172,8 @@ tr.fuerte td { font-weight: 600; }
 @media (max-width: 680px) {
   .filtros-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 460px) {
+@media (max-width: 560px) {
+  /* Buscador a ancho completo y selects apilados para dar prominencia al buscador */
   .filtros-bar { grid-template-columns: 1fr; }
 }
 .exp-select {
@@ -1354,7 +1368,7 @@ tr.fuerte td { font-weight: 600; }
 }
 .player-modal-card {
   width: 100%;
-  max-width: 470px;
+  max-width: min(470px, calc(100vw - 24px));
   max-height: calc(100dvh - 32px);
   overflow-y: auto;
   background: var(--surface);
@@ -2295,6 +2309,111 @@ tr.fuerte td { font-weight: 600; }
 }
 .guia-art h3 { font-size: 14.5px; font-weight: 700; color: var(--ink); }
 .guia-art p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+/* ===== Mejoras UX móvil (P1.4–P2.10) ===== */
+
+/* P2.9: Indicador visible de scroll horizontal en tablas */
+.listado-table-wrap, .cmp-table-wrap {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.listado-table-wrap::-webkit-scrollbar, .cmp-table-wrap::-webkit-scrollbar { height: 8px; width: 8px; }
+.listado-table-wrap::-webkit-scrollbar-thumb, .cmp-table-wrap::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 999px;
+}
+.listado-table-wrap::-webkit-scrollbar-thumb:hover, .cmp-table-wrap::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+.listado-table-wrap::-webkit-scrollbar-track, .cmp-table-wrap::-webkit-scrollbar-track { background: transparent; }
+
+/* P2.10: Pie de tarjeta de partido en una sola línea */
+.ll-match-foot { white-space: nowrap; }
+
+/* P2.8: Secciones colapsables de la calculadora (resumen visible solo en móvil) */
+.calc-section { min-width: 0; }
+.calc-section > summary {
+  display: none;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--ink);
+  padding: 4px 0;
+}
+.calc-section > summary::-webkit-details-marker { display: none; }
+.calc-section > summary::after {
+  content: "▾";
+  font-family: var(--font-mono);
+  color: var(--muted);
+  margin-left: auto;
+  transition: transform 0.15s;
+}
+.calc-section[open] > summary::after { transform: rotate(180deg); }
+
+@media (max-width: 979px) {
+  /* P1.6: Banner de Telegram pegado al pie; aparece tras superar el 50% del viewport */
+  .tg-banner {
+    position: sticky;
+    bottom: 0;
+    z-index: 100;
+    background: var(--surface);
+    margin-bottom: env(safe-area-inset-bottom, 0px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .tg-banner.tg-hidden {
+    opacity: 0;
+    transform: translateY(130%);
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 560px) {
+  /* P1.4: Cabecera del comparador más compacta (≤2 líneas) */
+  .cmp-header { gap: 6px; }
+  .cmp-title-wrap { gap: 6px; }
+  .cmp-title-wrap h2 { font-size: 15.5px; }
+  .cmp-header .section-head-actions { gap: 6px; }
+  .cmp-header .section-head-actions .btn { padding: 5px 10px; font-size: 12.5px; }
+  .cmp-toolbar { gap: 6px; }
+  .cmp-quick-add { flex: 1 1 100%; min-width: 0; }
+
+  /* P1.5: Cabecera de LaLiga en 2 filas con pestañas scrollables */
+  .laliga-head {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "title title" "split tabs";
+    gap: 8px;
+  }
+  .laliga-head .listado-title-wrap { grid-area: title; justify-self: start; }
+  .laliga-head .split-switch { grid-area: split; justify-self: start; }
+  .laliga-head .laliga-tabs {
+    grid-area: tabs;
+    justify-self: stretch;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    -webkit-mask-image: linear-gradient(to right, #000 88%, transparent);
+    mask-image: linear-gradient(to right, #000 88%, transparent);
+  }
+  .laliga-head .laliga-tabs::-webkit-scrollbar { display: none; }
+  .laliga-head .laliga-tabs .ll-tab-btn { flex: none; scroll-snap-align: center; }
+
+  /* P2.7: Presets rápidos en una sola línea desplazable */
+  .quick-presets {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+  }
+  .quick-presets::-webkit-scrollbar { display: none; }
+  .quick-presets .preset-pill { flex: none; }
+
+  /* P2.8: Cabeceras de sección visibles y formulario más compacto */
+  .calc-section > summary { display: flex; align-items: center; gap: 6px; }
+  .campos-grid { gap: 8px; }
+  .campo .ayuda { font-size: 12px; }
+}
 </style>
 </head>
 <body>
@@ -2399,7 +2518,9 @@ tr.fuerte td { font-weight: 600; }
         </div>
       </fieldset>
 
-      <div class="campos-grid" id="bloque-campos">
+      <details class="calc-section" id="bloque-campos" open>
+        <summary>Datos de la cesión</summary>
+        <div class="campos-grid">
         <div class="campo">
           <label for="f-pi">Precio inicial (Pi)</label>
           <div class="entrada" id="w-pi">
@@ -2452,10 +2573,13 @@ tr.fuerte td { font-weight: 600; }
           <p class="ayuda">Si ya sabes cuánto cuesta hoy, reemplaza la subida diaria estimada.</p>
           <p class="error-campo" id="e-pf" role="alert" hidden></p>
         </div>
-      </div>
+        </div>
+      </details>
 
       <!-- Campos de Clausulazos y Blindajes -->
-      <div class="campos-grid" id="bloque-campos-clausula" hidden>
+      <details class="calc-section" id="bloque-campos-clausula" open hidden>
+        <summary>Clausulazos y blindajes</summary>
+        <div class="campos-grid">
         <div class="campo">
           <label for="c-precio">Precio de mercado (P)</label>
           <div class="entrada" id="wc-precio">
@@ -2495,7 +2619,8 @@ tr.fuerte td { font-weight: 600; }
           <p class="ayuda">Cuánto subes la cláusula (1:1).</p>
           <p class="error-campo" id="ec-blindaje" role="alert" hidden></p>
         </div>
-      </div>
+        </div>
+      </details>
 
       <div class="acciones-entrada">
         <span class="ayuda">Puedes usar puntos o comas (ej. 20.000.000).</span>
@@ -6337,6 +6462,43 @@ document.addEventListener('DOMContentLoaded', function() {
     $(CAMPOS.pfReal).focus();
   });
   $('b-copiar').addEventListener('click', copiar);
+
+  // P0.1: Pista de scroll en el selector de vista (topbar)
+  (function () {
+    var nav = document.querySelector('.mode-switch');
+    if (!nav) return;
+    var raf = 0;
+    function update() {
+      raf = 0;
+      var max = nav.scrollWidth - nav.clientWidth;
+      var x = nav.scrollLeft;
+      nav.classList.toggle('at-start', x <= 1);
+      nav.classList.toggle('at-end', x >= max - 1 || max <= 0);
+    }
+    function onScroll() { if (!raf) raf = requestAnimationFrame(update); }
+    nav.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    update();
+  })();
+
+  // P1.6: Banner de Telegram pegado al pie; aparece tras superar el 50% del viewport
+  (function () {
+    var banner = document.getElementById('tg-banner');
+    if (!banner) return;
+    var mq = window.matchMedia('(max-width: 979px)');
+    var raf = 0;
+    function update() {
+      raf = 0;
+      if (!mq.matches) { banner.classList.remove('tg-hidden'); return; }
+      if (window.scrollY > window.innerHeight * 0.5) banner.classList.remove('tg-hidden');
+      else banner.classList.add('tg-hidden');
+    }
+    function onScroll() { if (!raf) raf = requestAnimationFrame(update); }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    if (mq.addEventListener) mq.addEventListener('change', onScroll);
+    update();
+  })();
 
   // Inicio limpio sin datos iniciales (la vista por defecto es Mercado; Guía rápida abre el wizard)
   render();
