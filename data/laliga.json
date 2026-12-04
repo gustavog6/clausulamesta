@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:36:09.080Z",
+  "updated_at": "2026-12-04T01:51:57.503Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2245,52 +2245,10 @@
     }
   ],
   "matchday": {
-    "firstKickoffUtc": "2026-12-02T18:00Z",
-    "datesParam": "20261202-20261205",
-    "updatedAt": "2026-12-03T14:36:09.077Z",
+    "firstKickoffUtc": "2026-12-04T20:00Z",
+    "datesParam": "20261204-20261207",
+    "updatedAt": "2026-12-04T01:51:57.500Z",
     "matches": [
-      {
-        "id": "401882698",
-        "date": "2026-12-02T18:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+3'",
-        "home": {
-          "id": "89",
-          "team": "Real Sociedad",
-          "abbr": "RSO",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": 0
-        },
-        "away": {
-          "id": "86",
-          "team": "Real Madrid",
-          "abbr": "RMA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": 4
-        }
-      },
-      {
-        "id": "401882700",
-        "date": "2026-12-02T20:30Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+7'",
-        "home": {
-          "id": "83",
-          "team": "Barcelona",
-          "abbr": "BAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": 2
-        },
-        "away": {
-          "id": "1068",
-          "team": "Atlético",
-          "abbr": "ATM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": 1
-        }
-      },
       {
         "id": "401882786",
         "date": "2026-12-04T20:00Z",
@@ -2351,6 +2309,153 @@
           "team": "Levante",
           "abbr": "LEV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882777",
+        "date": "2026-12-05T17:30Z",
+        "state": "pre",
+        "statusDetail": "12/5 - 12:30 PM EST",
+        "clock": "0'",
+        "home": {
+          "id": "102",
+          "team": "Villarreal",
+          "abbr": "VIL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+          "score": null
+        },
+        "away": {
+          "id": "89",
+          "team": "Real Sociedad",
+          "abbr": "RSO",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882783",
+        "date": "2026-12-05T20:00Z",
+        "state": "pre",
+        "statusDetail": "12/5 - 3:00 PM EST",
+        "clock": "0'",
+        "home": {
+          "id": "83",
+          "team": "Barcelona",
+          "abbr": "BAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+          "score": null
+        },
+        "away": {
+          "id": "85",
+          "team": "Celta",
+          "abbr": "CEL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882781",
+        "date": "2026-12-06T13:00Z",
+        "state": "pre",
+        "statusDetail": "12/6 - 8:00 AM EST",
+        "clock": "0'",
+        "home": {
+          "id": "97",
+          "team": "Osasuna",
+          "abbr": "OSA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+          "score": null
+        },
+        "away": {
+          "id": "3751",
+          "team": "Elche",
+          "abbr": "ELC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882785",
+        "date": "2026-12-06T15:15Z",
+        "state": "pre",
+        "statusDetail": "12/6 - 10:15 AM EST",
+        "clock": "0'",
+        "home": {
+          "id": "93",
+          "team": "Athletic",
+          "abbr": "ATH",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+          "score": null
+        },
+        "away": {
+          "id": "86",
+          "team": "Real Madrid",
+          "abbr": "RMA",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882782",
+        "date": "2026-12-06T17:30Z",
+        "state": "pre",
+        "statusDetail": "12/6 - 12:30 PM EST",
+        "clock": "0'",
+        "home": {
+          "id": "2922",
+          "team": "Getafe",
+          "abbr": "GET",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+          "score": null
+        },
+        "away": {
+          "id": "94",
+          "team": "Valencia",
+          "abbr": "VAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882784",
+        "date": "2026-12-06T20:00Z",
+        "state": "pre",
+        "statusDetail": "12/6 - 3:00 PM EST",
+        "clock": "0'",
+        "home": {
+          "id": "1068",
+          "team": "Atlético",
+          "abbr": "ATM",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+          "score": null
+        },
+        "away": {
+          "id": "244",
+          "team": "Betis",
+          "abbr": "BET",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+          "score": null
+        }
+      },
+      {
+        "id": "401882778",
+        "date": "2026-12-07T20:00Z",
+        "state": "pre",
+        "statusDetail": "12/7 - 3:00 PM EST",
+        "clock": "0'",
+        "home": {
+          "id": "243",
+          "team": "Sevilla",
+          "abbr": "SEV",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+          "score": null
+        },
+        "away": {
+          "id": "99",
+          "team": "Málaga",
+          "abbr": "MCF",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": null
         }
       }
@@ -4424,6 +4529,12 @@
       "appearances": 2,
       "minutes": 90,
       "starts": 1
+    },
+    "sevilla::jesus acuna miguez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
     },
     "sevilla::jesus cruz morales": {
       "goals": 0,
