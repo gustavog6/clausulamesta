@@ -1,5 +1,5 @@
 /* Service Worker de Clausulamesta (PWA ligera sin dependencias) */
-const CACHE_NAME = 'clausulamesta-v2';
+const CACHE_NAME = 'clausulamesta-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
