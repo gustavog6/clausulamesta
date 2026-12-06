@@ -1320,6 +1320,21 @@ tr.fuerte td { font-weight: 600; }
   white-space: nowrap;
   transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
+.fav-star {
+  margin-left: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: var(--muted);
+  padding: 0 2px;
+  line-height: 1;
+  vertical-align: middle;
+}
+.fav-star.on { color: #F5B058; }
+.fav-star:hover { color: #F5B058; }
+.fav-star.pop { animation: favPop 0.3s ease; }
+@keyframes favPop { 0% { transform: scale(1); } 50% { transform: scale(1.5); } 100% { transform: scale(1); } }
 .btn-cmp-row:hover:not(:disabled) { border-color: var(--pitch); color: var(--pitch); }
 .btn-cmp-row.activo {
   background: var(--pitch-soft);
@@ -2803,6 +2818,8 @@ tr.fuerte td { font-weight: 600; }
         <select class="exp-select" id="exp-orden" aria-label="Ordenar por precio, puntos o fluctuación">
           <option value="price_desc">Precio: mayor a menor</option>
           <option value="price_asc">Precio: menor a mayor</option>
+          <option value="value_desc">Mejor €/punto (menor primero)</option>
+          <option value="value_asc">Peor €/punto (mayor primero)</option>
           <option value="pts_desc">Puntos Fantasy: mayor a menor</option>
           <option value="inc_desc">Mayor subida diaria</option>
           <option value="inc_asc">Mayor bajada diaria</option>
@@ -2847,6 +2864,7 @@ tr.fuerte td { font-weight: 600; }
         <button type="button" class="preset-pill" data-preset="bajadas" aria-pressed="false">📉 Top Bajadas</button>
         <button type="button" class="preset-pill" data-preset="chollos" aria-pressed="false">💎 Chollos (&lt; 10M €)</button>
         <button type="button" class="preset-pill" data-preset="estrellas" aria-pressed="false">⭐ Estrellas (&gt; 50M €)</button>
+        <button type="button" class="preset-pill" data-preset="favoritos" aria-pressed="false">★ Favoritos</button>
       </div>
 
       <p class="cmp-aviso" id="listado-aviso" role="status" aria-live="polite" hidden></p>
@@ -2968,10 +2986,11 @@ tr.fuerte td { font-weight: 600; }
       <!-- Subpanel: Partidos de la jornada (resultados reales + en vivo + alineaciones) -->
       <div id="ll-panel-jornada" hidden>
         <div class="ll-jornada-bar">
-          <div class="ll-jornada-meta">
-            <span class="ll-live-pill" id="ll-live-pill" hidden><span class="ll-live-dot" aria-hidden="true"></span>En vivo</span>
-            <span id="ll-jornada-status">Partidos de la jornada · Haz clic en un partido para ver alineaciones confirmadas</span>
-          </div>
+           <div class="ll-jornada-meta">
+             <span class="ll-live-pill" id="ll-live-pill" hidden><span class="ll-live-dot" aria-hidden="true"></span>En vivo</span>
+             <span id="ll-jornada-status">Partidos de la jornada · Haz clic en un partido para ver alineaciones confirmadas</span>
+             <span id="ll-next-kickoff" style="font-size:12px;color:var(--muted);margin-left:8px;"></span>
+           </div>
           <button type="button" class="btn-mini" id="btn-ll-refresh-jornada">Actualizar marcador</button>
         </div>
         <div class="ll-match-grid" id="ll-match-grid"></div>
@@ -3045,10 +3064,18 @@ tr.fuerte td { font-weight: 600; }
             <span class="ficha-fantasy-lbl">Última jornada</span>
             <span class="ficha-fantasy-val" id="exp-pts-ultima">—</span>
           </div>
-          <div class="ficha-fantasy-cell">
-            <span class="ficha-fantasy-lbl">Minutos jugados</span>
-            <span class="ficha-fantasy-val" id="exp-minutos">—</span>
-          </div>
+           <div class="ficha-fantasy-cell">
+             <span class="ficha-fantasy-lbl">Minutos jugados</span>
+             <span class="ficha-fantasy-val" id="exp-minutos">—</span>
+           </div>
+           <div class="ficha-fantasy-cell">
+             <span class="ficha-fantasy-lbl">Pts. última temp.</span>
+             <span class="ficha-fantasy-val" id="exp-pts-lastseason">—</span>
+           </div>
+           <div class="ficha-fantasy-cell">
+             <span class="ficha-fantasy-lbl">Partidos jugados</span>
+             <span class="ficha-fantasy-val" id="exp-games-played">—</span>
+           </div>
         </div>
       </div>
 
@@ -4204,6 +4231,10 @@ const PlayerExplorer = (function() {
   let selectedTrend = '';
   let activePreset = '';
   let currentSort = 'price_desc';
+  function getFavs() { try { return JSON.parse(localStorage.getItem('clausulamesta:favs') || '[]'); } catch (e) { return []; } }
+  function setFavs(arr) { try { localStorage.setItem('clausulamesta:favs', JSON.stringify(arr)); } catch (e) {} }
+  function isFav(id) { return getFavs().indexOf(String(id)) !== -1; }
+  function toggleFav(id) { const a = getFavs(); const i = a.indexOf(String(id)); if (i === -1) a.push(String(id)); else a.splice(i, 1); setFavs(a); }
   let currentPage = 1;
   let activeSubTab = 'listado';
   let currentModalPlayer = null;
@@ -4370,12 +4401,15 @@ const PlayerExplorer = (function() {
     } else if (activePreset === 'chollos') {
       selectedTrend = 'up';
       currentSort = 'pct_desc';
-    } else if (activePreset === 'estrellas') {
-      selectedTrend = '';
-      currentSort = 'price_desc';
-    } else {
-      selectedTrend = '';
-      currentSort = 'price_desc';
+     } else if (activePreset === 'estrellas') {
+       selectedTrend = '';
+       currentSort = 'price_desc';
+     } else if (activePreset === 'favoritos') {
+       selectedTrend = '';
+       currentSort = 'price_desc';
+     } else {
+       selectedTrend = '';
+       currentSort = 'price_desc';
     }
     if ($('exp-filtro-tendencia')) $('exp-filtro-tendencia').value = selectedTrend;
     if ($('exp-orden')) $('exp-orden').value = currentSort;
@@ -4401,7 +4435,8 @@ const PlayerExplorer = (function() {
       if (selectedTrend === 'down' && !(inc < 0)) return false;
       if (selectedTrend === 'flat' && inc !== 0) return false;
       if (activePreset === 'chollos' && !(price > 0 && price <= 10000000)) return false;
-      if (activePreset === 'estrellas' && !(price >= 50000000)) return false;
+       if (activePreset === 'estrellas' && !(price >= 50000000)) return false;
+       if (activePreset === 'favoritos' && !isFav(p.id)) return false;
 
       return true;
     });
@@ -4414,11 +4449,16 @@ const PlayerExplorer = (function() {
 
       if (currentSort === 'price_desc') return pb - pa;
       if (currentSort === 'price_asc') return pa - pb;
-      if (currentSort === 'pts_desc') {
-        const pta = typeof a.points === 'number' ? a.points : -Infinity;
-        const ptb = typeof b.points === 'number' ? b.points : -Infinity;
-        return ptb - pta || pb - pa;
-      }
+       if (currentSort === 'pts_desc') {
+         const pta = typeof a.points === 'number' ? a.points : -Infinity;
+         const ptb = typeof b.points === 'number' ? b.points : -Infinity;
+         return ptb - pta || pb - pa;
+       }
+       if (currentSort === 'value_desc' || currentSort === 'value_asc') {
+         const va = (typeof a.points === 'number' && a.points > 0) ? (a.price / a.points) : Infinity;
+         const vb = (typeof b.points === 'number' && b.points > 0) ? (b.price / b.points) : Infinity;
+         return currentSort === 'value_desc' ? va - vb : vb - va;
+       }
       if (currentSort === 'inc_desc') return ib - ia || pb - pa;
       if (currentSort === 'inc_asc') return ia - ib || pb - pa;
       if (currentSort === 'pct_desc') {
@@ -4471,10 +4511,11 @@ const PlayerExplorer = (function() {
 
         return '<tr data-open-id="' + escapeHTML(p.id) + '"' + (inCmp ? ' class="en-comparador"' : '') + '>' +
           '<td class="col-rank">' + (startIdx + idx + 1) + '</td>' +
-          '<td><div class="row-jugador">' + avatarHtml +
-            '<div class="row-info"><span class="row-nombre">' + escapeHTML(p.name) + '</span>' +
-            '<span class="row-equipo">' + crestHtml + '<span>' + escapeHTML(p.team || '') + '</span></span></div>' +
-          '</div></td>' +
+           '<td><div class="row-jugador">' + avatarHtml +
+             '<div class="row-info"><span class="row-nombre">' + escapeHTML(p.name) + '</span>' +
+             '<span class="row-equipo">' + crestHtml + '<span>' + escapeHTML(p.team || '') + '</span></span></div>' +
+             '<button type="button" class="fav-star' + (isFav(p.id) ? ' on' : '') + '" data-fav-id="' + escapeHTML(p.id) + '" aria-label="Marcar favorito" aria-pressed="' + (isFav(p.id) ? 'true' : 'false') + '">' + (isFav(p.id) ? '★' : '☆') + '</button>' +
+           '</div></td>' +
           '<td><span class="pos-pill">' + escapeHTML(p.position || '—') + '</span></td>' +
           '<td class="num"><span class="row-precio">' + escapeHTML(m.price !== null ? Formato.euros(m.price) : '—') + '</span></td>' +
           '<td class="num"><span class="row-delta ' + deltaCls + '">' + escapeHTML(formatSignedEuros(m.inc)) +
@@ -4605,9 +4646,13 @@ const PlayerExplorer = (function() {
         $('exp-pts-total').textContent = hasPts ? Formato.numero(player.points) + ' pts' : '—';
         $('exp-pts-media').textContent = hasAvg ? String(player.avg_points).replace('.', ',') + ' pts' : '—';
         $('exp-pts-ultima').textContent = hasLast ? player.last_points + ' pts' : '—';
-        $('exp-minutos').textContent = hasMins
-          ? Formato.numero(pStats.minutes) + '\'' + (typeof pStats.starts === 'number' ? ' (' + pStats.starts + ' tit.)' : '')
-          : '—';
+         $('exp-minutos').textContent = hasMins
+           ? Formato.numero(pStats.minutes) + '\'' + (typeof pStats.starts === 'number' ? ' (' + pStats.starts + ' tit.)' : '')
+           : '—';
+         $('exp-pts-lastseason').textContent = (typeof player.points_last_season === 'number' && Number.isFinite(player.points_last_season))
+           ? Formato.numero(player.points_last_season) + ' pts' : '—';
+         $('exp-games-played').textContent = (typeof player.games_played === 'number' && Number.isFinite(player.games_played))
+           ? Formato.numero(player.games_played) + ' PJ' : '—';
         const fitEl = $('exp-fitness-strip');
         if (fitEl) {
           const fit = Array.isArray(player.fitness) ? player.fitness : [];
@@ -4837,14 +4882,21 @@ const PlayerExplorer = (function() {
           return '<span class="cmp-val">' + escapeHTML(m.proj7d !== null ? Formato.euros(m.proj7d) : '—') + '</span>';
         }
       },
-      {
-        label: 'Puntos Fantasy',
-        render: function(p) {
-          if (typeof p.points !== 'number') return '<span class="cmp-val">—</span>';
-          const avg = typeof p.avg_points === 'number' ? ' · ' + String(p.avg_points).replace('.', ',') + '/PJ' : '';
-          return '<span class="cmp-val"><b>' + escapeHTML(Formato.numero(p.points)) + ' pts</b>' + escapeHTML(avg) + '</span>';
-        }
-      },
+       {
+         label: 'Puntos Fantasy',
+         render: function(p) {
+           if (typeof p.points !== 'number') return '<span class="cmp-val">—</span>';
+           const avg = typeof p.avg_points === 'number' ? ' · ' + String(p.avg_points).replace('.', ',') + '/PJ' : '';
+           return '<span class="cmp-val"><b>' + escapeHTML(Formato.numero(p.points)) + ' pts</b>' + escapeHTML(avg) + '</span>';
+         }
+       },
+       {
+         label: '€ por punto (valor)',
+         render: function(p) {
+           if (typeof p.price !== 'number' || typeof p.points !== 'number' || p.points <= 0) return '<span class="cmp-val">—</span>';
+           return '<span class="cmp-val">' + escapeHTML(Formato.euros(Math.round(p.price / p.points))) + '/pt</span>';
+         }
+       },
       {
         label: 'Última jornada',
         render: function(p) {
@@ -5142,8 +5194,17 @@ const PlayerExplorer = (function() {
     });
 
     // Delegación en la tabla paginada (botón comparar o abrir modal)
-    $('exp-listado-tbody').addEventListener('click', function(e) {
-      const cmpBtn = e.target.closest('button[data-toggle-cmp]');
+     $('exp-listado-tbody').addEventListener('click', function(e) {
+       const favBtn = e.target.closest('button[data-fav-id]');
+       if (favBtn) {
+         e.stopPropagation();
+         toggleFav(favBtn.dataset.favId);
+         favBtn.classList.add('pop');
+         setTimeout(function() { favBtn.classList.remove('pop'); }, 300);
+         applyListFilters(false);
+         return;
+       }
+       const cmpBtn = e.target.closest('button[data-toggle-cmp]');
       if (cmpBtn) {
         e.stopPropagation();
         const id = cmpBtn.dataset.toggleCmp;
@@ -5439,6 +5500,21 @@ const LaLigaView = (function() {
     return (data && data.matchday && Array.isArray(data.matchday.matches)) ? data.matchday.matches : [];
   }
 
+  function updateNextKickoff(matches) {
+    const el = $('ll-next-kickoff');
+    if (!el) return;
+    const now = Date.now();
+    const upcoming = (matches || []).filter(function(m) { return m.state === 'pre' && m.date; })
+      .map(function(m) { return { m: m, t: new Date(m.date).getTime() }; })
+      .filter(function(x) { return x.t > now; })
+      .sort(function(a, b) { return a.t - b.t; });
+    if (upcoming.length === 0) { el.textContent = ''; return; }
+    const x = upcoming[0];
+    const diff = x.t - now;
+    const h = Math.floor(diff / 3600000);
+    const mn = Math.floor((diff % 3600000) / 60000);
+    el.textContent = '· Próximo: ' + x.m.home.team + ' vs ' + x.m.away.team + ' en ' + h + 'h ' + mn + 'm';
+  }
   function renderMatchday() {
     const grid = $('ll-match-grid');
     if (!grid) return;
@@ -5473,6 +5549,7 @@ const LaLigaView = (function() {
         '<div class="ll-match-foot">Ver alineaciones confirmadas →</div>' +
       '</button>';
     }).join('');
+    updateNextKickoff(matches);
   }
 
   function refreshLiveMatchday(force) {
@@ -6430,6 +6507,24 @@ document.addEventListener('DOMContentLoaded', function() {
     return { open: open, close: close, autoStart: autoStart };
   })();
 
+  // Atajos de teclado (Tier 1.9)
+  document.addEventListener('keydown', function(e) {
+    if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable)) {
+      if (e.key === 'Escape') { e.target.blur(); }
+      return;
+    }
+    if (e.key === '/') {
+      e.preventDefault();
+      const inp = $('exp-buscar-jugador');
+      if (inp) { document.querySelector('#nav-mercado').click(); inp.focus(); }
+    } else if (e.key === 'Escape') {
+      const cb = document.querySelector('button[aria-label="Cerrar detalle"]');
+      if (cb) cb.click();
+    } else if (e.key === '1') { const b = document.querySelector('#nav-mercado'); if (b) b.click(); }
+    else if (e.key === '2') { const b = document.querySelector('#nav-comparador'); if (b) b.click(); }
+    else if (e.key === '3') { const b = document.querySelector('#nav-calc'); if (b) b.click(); }
+    else if (e.key === '4') { const b = document.querySelector('#nav-laliga'); if (b) b.click(); }
+  });
   // Eventos de campos y botones
   Object.keys(CAMPOS).forEach((k) => {
     const campo = $(CAMPOS[k]);
