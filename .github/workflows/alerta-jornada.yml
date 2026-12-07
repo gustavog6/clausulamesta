@@ -1,15 +1,16 @@
-name: Alerta inicio de jornada en Telegram
+name: Alertas de jornada en Telegram
 
 on:
   schedule:
-    # Comprueba cada 10 minutos en franja horaria de partidos de LaLiga (11:00 a 22:50 UTC)
-    - cron: '*/10 11-22 * * *'
+    # GitHub Actions es best-effort; se comprueban alertas cada cinco minutos (UTC).
+    - cron: '*/5 8-23 * * *'
   workflow_dispatch:
     inputs:
-      force:
-        description: 'Forzar envío inmediato de prueba (true/false)'
+      dry_run:
+        description: 'Simular las alertas sin publicar en Telegram'
+        type: boolean
         required: false
-        default: 'false'
+        default: true
 
 permissions:
   contents: write
@@ -30,21 +31,28 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Verificar y enviar alerta 15 min antes de jornada
+      - name: Comprobar recordatorios y partidos en juego
+        id: alerts
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          FORCE_SEND: ${{ inputs.force || 'false' }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: node scripts/alerta_jornada_telegram.mjs
 
-      - name: Guardar estado de alerta enviada (si cambió)
+      - name: Guardar estado de alertas enviadas
+        if: always()
         run: |
-          if [ ! -f data/estado_alertas.json ] || git diff --quiet data/estado_alertas.json; then
+          if git diff --quiet -- data/estado_alertas.json && [ -z "$(git ls-files --others --exclude-standard -- data/estado_alertas.json)" ]; then
             echo "Sin cambios en estado de alertas."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/estado_alertas.json
-          git commit -m "chore: registrar alerta de inicio de jornada enviada"
+          git commit -m "chore: registrar alertas de jornada enviadas"
           git push
+
+      - name: Reportar fallo del procesamiento de alertas
+        if: steps.alerts.outcome == 'failure'
+        run: exit 1

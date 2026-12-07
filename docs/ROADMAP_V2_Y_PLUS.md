@@ -54,19 +54,23 @@ Añadir en la **ficha del jugador** y en el **Comparador (hasta 5 jugadores)**:
 
 ---
 
-## Fase 3 — Aviso en Telegram 15 minutos antes de iniciar la jornada
+## Fase 3 — Alertas de jornada y partidos en Telegram (presupuesto 0)
 
 ### Objetivo
-Publicar automáticamente un mensaje en `@clausulamesta` exactamente ~15 minutos antes del primer partido de la jornada, recordando cerrar alineación, capitanes y clausulazos, con el cartel del primer partido y enlace directo a `https://clausulamesta.club/?view=laliga`.
+Publicar en `@clausulamesta` cuatro recordatorios (60, 30, 15 y 5 minutos) antes del primer partido de la jornada, un aviso cuando comienza la jornada junto con el inicio de ese primer partido, y un aviso al inicio de cada partido restante.
 
 ### Estrategia técnica
-GitHub Actions tiene un retraso variable (*jitter*) de 5 a 20 minutos en crons programados, por lo que para precisión exacta existen dos vías:
-- **Opción A — Cloudflare Workers Cron Triggers (Recomendada, \$0):**
-  - Worker mínimo (plan gratuito: 100.000 req/día) ejecutándose cada **5 minutos** los días de inicio de jornada (viernes/sábado/martes/miércoles).
-  - Lee `https://clausulamesta.club/data/laliga.json` → toma `matchday.firstKickoffUtc`.
-  - Si faltan entre **10 y 20 minutos** para `firstKickoffUtc` y `matchday.number` no está marcado como enviado en **Cloudflare KV** (gratis), envía el mensaje a Telegram y guarda `last_notified_matchday`.
-- **Opción B — Solo GitHub Actions (\$0, sin cuentas nuevas):**
-  - Workflow dedicado con cron cada 15 minutos en días de jornada y persistencia del último `matchday` notificado en una variable de repositorio o archivo de estado (más simple, con posible desfase de ±10 min).
+1. **Solo infraestructura existente:** ampliar `.github/workflows/alerta-jornada.yml` y `scripts/alerta_jornada_telegram.mjs`, programando `*/5 8-23 * * *` (UTC, todos los días) para cubrir los horarios de partido y el recordatorio de 60 minutos. No añadir Workers, KV, bases de datos, cuentas ni dependencias.
+2. **Datos de partidos:** usar `matchday.firstKickoffUtc` y `matchday.matches` de `data/laliga.json`. Ese JSON incluye IDs de partido, fechas y equipos, pero no número de jornada; identificar la jornada por el kickoff y los IDs, sin inferir un número.
+3. **Recordatorios:** calcular los cuatro umbrales respecto al primer kickoff de toda la jornada. Comparar en UTC y presentar la hora en `Europe/Madrid`. Admitir hasta 10 minutos de retraso; descartar avisos más antiguos y no enviar recordatorios una vez pasado el kickoff.
+4. **Inicio real de cada partido:** cerca de la hora programada, consultar el `scoreboard` público de ESPN ya usado por la aplicación y enviar solo al confirmar estado en juego. Combinar el aviso de inicio de jornada con el aviso del primer partido para evitar duplicados. Si ESPN falla, reportar el error y reintentar en la siguiente ejecución.
+5. **Idempotencia:** guardar los envíos confirmados en `data/estado_alertas.json`, con claves distintas para cada umbral y cada ID de partido. Registrar un envío solo después de que Telegram confirme éxito; conservar la exclusión mutua del workflow y guardar el estado incluso si falla otro aviso.
+6. **Pruebas seguras:** `workflow_dispatch` inicia en modo simulación y `--dry-run` permite validar texto, horarios y deduplicación sin publicar. Para enviar mensajes manualmente hay que desactivar la simulación de forma explícita.
+
+### Presupuesto y limitación
+- El repositorio es actualmente **público**. Mantenerlo público y usar solo runners estándar de GitHub Actions mantiene los cron dentro del uso gratuito; no habilitar runners grandes ni opciones de facturación. Telegram Bot API y el endpoint público de ESPN no requieren contratar un plan.
+- Si el repositorio pasa a privado, pausar el cron hasta confirmar que no generará cargos. No migrar automáticamente a un servicio externo.
+- GitHub Actions no garantiza la hora exacta de ejecución. Los recordatorios son *best effort* y pueden llegar tarde; ningún diseño con cron gratuito debe prometer precisión exacta al minuto.
 
 ---
 

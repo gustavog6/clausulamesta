@@ -1,218 +1,171 @@
 #!/usr/bin/env node
-/**
- * Publica alertas automáticas en el canal de Telegram ~15 minutos antes de iniciar:
- *   1. El primer partido de la jornada (aviso de cierre de LALIGA Fantasy).
- *   2. El primer partido de cada día siguiente de la jornada (sábado, domingo, lunes).
- *
- * Variables de entorno requeridas para enviar:
- *   TELEGRAM_BOT_TOKEN  Token del bot creado con @BotFather
- *   TELEGRAM_CHAT_ID    ID o @usuario del canal (ej. @clausulamesta)
- *
- * Flags opcionales:
- *   --dry-run   Muestra el mensaje en consola sin enviarlo ni modificar estado
- *   --force     Ignora la ventana de 15 minutos y el estado previo (útil para pruebas)
- */
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const LALIGA_PATH = path.resolve(__dirname, '..', 'data', 'laliga.json');
 const STATE_PATH = path.resolve(__dirname, '..', 'data', 'estado_alertas.json');
+const ESPN_SCOREBOARD_URL = 'https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard';
 const SITE_URL = (process.env.SITE_URL || 'https://clausulamesta.club/').replace(/\/?$/, '/');
-const DRY_RUN = process.argv.includes('--dry-run');
-const FORCE = process.argv.includes('--force') || process.env.FORCE_SEND === 'true';
+const MINUTE_MS = 60 * 1000;
+const HOUR_MS = 60 * MINUTE_MS;
+const REMINDER_MINUTES = [60, 30, 15, 5];
+const REMINDER_GRACE_MS = 10 * MINUTE_MS;
+const START_LOOKBACK_MS = 6 * HOUR_MS;
+const MAX_SAVED_NOTIFICATIONS = 250;
 
-// Ventana de disparo: entre 1 y 24 minutos antes del inicio (absorbe jitter de GitHub Actions)
-const MIN_LEAD_MIN = 1;
-const MAX_LEAD_MIN = 24;
-
-function escHtml(s) {
-  return String(s || '')
+function escHtml(value) {
+  return String(value || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
-function getMadridDayKey(iso) {
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return '';
-  return d.toLocaleDateString('sv-SE', { timeZone: 'Europe/Madrid' }); // YYYY-MM-DD
+function formatEspnDate(isoDate) {
+  const date = new Date(isoDate);
+  if (Number.isNaN(date.getTime())) return '';
+  return [
+    date.getUTCFullYear(),
+    String(date.getUTCMonth() + 1).padStart(2, '0'),
+    String(date.getUTCDate()).padStart(2, '0')
+  ].join('');
 }
 
-function formatMadridTime(iso) {
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return '';
-  return d.toLocaleTimeString('es-ES', {
+function formatMadridTime(isoDate) {
+  const date = new Date(isoDate);
+  if (Number.isNaN(date.getTime())) return '';
+  return date.toLocaleTimeString('es-ES', {
     hour: '2-digit',
     minute: '2-digit',
     timeZone: 'Europe/Madrid'
   });
 }
 
-function formatMadridWeekday(iso) {
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return '';
-  return d.toLocaleDateString('es-ES', {
+function formatMadridDate(isoDate) {
+  const date = new Date(isoDate);
+  if (Number.isNaN(date.getTime())) return '';
+  return date.toLocaleDateString('es-ES', {
     weekday: 'long',
     day: '2-digit',
-    month: 'short',
+    month: 'long',
     timeZone: 'Europe/Madrid'
   });
 }
 
-function groupMatchesByDay(matches) {
-  const byDay = new Map();
-  const sorted = (matches || []).slice().sort((a, b) => String(a.date || '').localeCompare(String(b.date || '')));
-  for (const m of sorted) {
-    const dayKey = getMadridDayKey(m.date);
-    if (!dayKey) continue;
-    if (!byDay.has(dayKey)) byDay.set(dayKey, []);
-    byDay.get(dayKey).push(m);
-  }
-  return Array.from(byDay.entries()).map(([dayKey, dayMatches], index) => ({
-    dayKey,
-    isJornadaStart: index === 0,
-    firstKickoffUtc: dayMatches[0].date,
-    matches: dayMatches
-  }));
+export function getDueReminders(firstKickoffMs, nowMs, sentNotifications = {}) {
+  if (nowMs >= firstKickoffMs) return [];
+
+  return REMINDER_MINUTES.filter((minutes) => {
+    const key = `reminder:${minutes}`;
+    const dueAt = firstKickoffMs - minutes * MINUTE_MS;
+    const delay = nowMs - dueAt;
+    return !sentNotifications[key] && delay >= 0 && delay < REMINDER_GRACE_MS;
+  });
 }
 
-function buildAlertMessage(dayGroup, minsLeft) {
-  const first = dayGroup.matches[0];
-  const kickoffStr = formatMadridTime(dayGroup.firstKickoffUtc);
-  const dayLabel = formatMadridWeekday(dayGroup.firstKickoffUtc);
-  const minsLabel = minsLeft > 0 && minsLeft <= 30 ? `${Math.round(minsLeft)} min` : '15 min';
-
-  const lines = [];
-
-  if (dayGroup.isJornadaStart) {
-    lines.push(`⏰ <b>¡Faltan ${escHtml(minsLabel)} para iniciar la jornada de LaLiga!</b>`, '');
-  } else {
-    lines.push(`⚽ <b>¡En ${escHtml(minsLabel)} arrancan los partidos de hoy (${escHtml(dayLabel)})!</b>`, '');
-  }
-
-  if (first && first.home && first.away) {
-    lines.push(
-      `🏟️ <b>Primer partido:</b> ${escHtml(first.home.team)} vs ${escHtml(first.away.team)}` +
-      (kickoffStr ? ` (${escHtml(kickoffStr)} h ESP)` : '')
-    );
-  }
-
-  const rest = dayGroup.matches.slice(1);
-  if (rest.length > 0) {
-    lines.push('', '📅 <b>Resto de partidos hoy:</b>');
-    rest.forEach((m) => {
-      const t = formatMadridTime(m.date);
-      lines.push(`• ${escHtml(m.home.team)} vs ${escHtml(m.away.team)}${t ? ` (${escHtml(t)} h)` : ''}`);
-    });
-  }
-
-  if (dayGroup.isJornadaStart) {
-    lines.push(
-      '',
-      '✅ <b>Checklist rápido antes del cierre:</b>',
-      '• Revisa tu 11 titular, capitán y banquillo',
-      '• Comprueba que tu saldo esté en positivo',
-      '• Revisa alineaciones confirmadas y últimos clausulazos'
-    );
-  } else {
-    lines.push(
-      '',
-      '📋 Ya puedes consultar las <b>alineaciones confirmadas</b> y seguir los <b>marcadores en vivo</b> en Clausulamesta.'
-    );
-  }
-
-  lines.push(
+export function buildReminderMessage(firstMatch, minutes, matchCount) {
+  const kickoffTime = formatMadridTime(firstMatch.date);
+  const kickoffDate = formatMadridDate(firstMatch.date);
+  const eventLabel = matchCount === 1 ? 'partido' : 'jornada';
+  return [
+    `⏰ <b>¡Faltan ${minutes} minutos para iniciar la ${eventLabel} de LaLiga!</b>`,
     '',
-    `🔴 <a href="${SITE_URL}?view=laliga&amp;tab=jornada">Ver jornada en vivo y alineaciones</a> · <a href="${SITE_URL}">Abrir Clausulamesta</a>`
-  );
-
-  return lines.join('\n');
+    `🏟️ <b>Primer partido:</b> ${escHtml(firstMatch.home.team)} vs ${escHtml(firstMatch.away.team)}`,
+    `📅 ${escHtml(kickoffDate)}${kickoffTime ? ` · ${escHtml(kickoffTime)} h (España)` : ''}`,
+    '',
+    '✅ Revisa tu alineación, capitán, banquillo y saldo antes del cierre.',
+    '',
+    `🔴 <a href="${SITE_URL}?view=laliga&amp;tab=jornada">Ver jornada en Clausulamesta</a>`
+  ].join('\n');
 }
 
-async function readState() {
+export function buildMatchStartedMessage(match, isMatchdayStart) {
+  const title = isMatchdayStart
+    ? '⚽ <b>¡Ha comenzado la jornada de LaLiga!</b>'
+    : '⚽ <b>¡Ha comenzado un partido de LaLiga!</b>';
+  const kickoffTime = formatMadridTime(match.date);
+
+  return [
+    title,
+    '',
+    `🏟️ <b>${escHtml(match.home.team)} vs ${escHtml(match.away.team)}</b>`,
+    kickoffTime ? `🕒 Inicio: ${escHtml(kickoffTime)} h (España)` : '',
+    '',
+    `🔴 <a href="${SITE_URL}?view=laliga&amp;tab=jornada">Seguir la jornada en Clausulamesta</a>`
+  ].filter(Boolean).join('\n');
+}
+
+async function readJson(filePath) {
+  const raw = await fs.readFile(filePath, 'utf8');
+  return JSON.parse(raw);
+}
+
+async function readState(filePath) {
+  let state;
   try {
-    const raw = await fs.readFile(STATE_PATH, 'utf8');
-    return JSON.parse(raw);
-  } catch {
-    return {};
+    state = await readJson(filePath);
+  } catch (error) {
+    if (error && error.code === 'ENOENT') return { notifications: {} };
+    throw error;
   }
+
+  if (!state || typeof state !== 'object' || Array.isArray(state)) {
+    throw new Error('El estado de alertas debe ser un objeto JSON.');
+  }
+  if (!state.notifications || typeof state.notifications !== 'object' || Array.isArray(state.notifications)) {
+    throw new Error('El estado de alertas no contiene un mapa válido de notificaciones.');
+  }
+  return state;
 }
 
-async function writeState(state) {
-  await fs.mkdir(path.dirname(STATE_PATH), { recursive: true });
-  await fs.writeFile(STATE_PATH, JSON.stringify(state, null, 2) + '\n', 'utf8');
+async function writeState(filePath, state) {
+  const notifications = Object.entries(state.notifications)
+    .sort((a, b) => String(a[1]).localeCompare(String(b[1])))
+    .slice(-MAX_SAVED_NOTIFICATIONS);
+  await fs.mkdir(path.dirname(filePath), { recursive: true });
+  await fs.writeFile(filePath, JSON.stringify({ notifications: Object.fromEntries(notifications) }, null, 2) + '\n', 'utf8');
 }
 
-async function main() {
-  const raw = await fs.readFile(LALIGA_PATH, 'utf8');
-  const data = JSON.parse(raw);
-  const matchday = data && data.matchday;
-  if (!matchday || !Array.isArray(matchday.matches) || matchday.matches.length === 0) {
-    process.stdout.write('No hay partidos de jornada (matchday.matches) en data/laliga.json.\n');
-    return;
+function validateMatches(matchday) {
+  if (!matchday || !Array.isArray(matchday.matches)) {
+    throw new Error('data/laliga.json no contiene matchday.matches.');
   }
 
-  const dayGroups = groupMatchesByDay(matchday.matches);
-  const nowMs = Date.now();
-  const state = await readState();
-  const notifiedDays = (state && typeof state.notified_days === 'object' && state.notified_days) ? { ...state.notified_days } : {};
-
-  // Buscar el día de jornada cuya hora de inicio esté dentro de la ventana de 1..24 min
-  let targetGroup = null;
-  let targetMinsLeft = null;
-
-  for (const g of dayGroups) {
-    const kMs = Date.parse(g.firstKickoffUtc);
-    if (!Number.isFinite(kMs)) continue;
-    const minsLeft = (kMs - nowMs) / 60000;
-    if (minsLeft >= MIN_LEAD_MIN && minsLeft <= MAX_LEAD_MIN) {
-      targetGroup = g;
-      targetMinsLeft = minsLeft;
-      break;
+  const matches = matchday.matches.map((match) => {
+    if (!match || !match.id || !match.date || !match.home?.team || !match.away?.team || !Number.isFinite(Date.parse(match.date))) {
+      throw new Error('Hay un partido incompleto o con una fecha inválida en matchday.matches.');
     }
+    return { ...match, id: String(match.id) };
+  });
+
+  return matches.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+}
+
+async function fetchScoreboard(date, fetchImpl) {
+  const dateParam = formatEspnDate(date);
+  const url = `${ESPN_SCOREBOARD_URL}?dates=${dateParam}`;
+  const response = await fetchImpl(url, { signal: AbortSignal.timeout(12000) });
+  if (!response.ok) {
+    throw new Error(`ESPN scoreboard respondió HTTP ${response.status} para ${dateParam}.`);
   }
 
-  // En modo --dry-run o --force, elegir el próximo día pendiente (o el primero si ya pasaron todos)
-  if (!targetGroup && (DRY_RUN || FORCE)) {
-    const upcoming = dayGroups.find((g) => Date.parse(g.firstKickoffUtc) > nowMs) || dayGroups[0];
-    targetGroup = upcoming;
-    targetMinsLeft = (Date.parse(upcoming.firstKickoffUtc) - nowMs) / 60000;
+  const payload = await response.json();
+  if (!payload || !Array.isArray(payload.events)) {
+    throw new Error(`ESPN scoreboard devolvió un formato inválido para ${dateParam}.`);
   }
 
-  if (!targetGroup) {
-    const nextUpcoming = dayGroups.find((g) => Date.parse(g.firstKickoffUtc) > nowMs);
-    if (nextUpcoming) {
-      const mins = ((Date.parse(nextUpcoming.firstKickoffUtc) - nowMs) / 60000).toFixed(1);
-      process.stdout.write(`Fuera de ventana de aviso (próximo inicio: ${nextUpcoming.dayKey} ${nextUpcoming.firstKickoffUtc}, faltan ${mins} min).\n`);
-    } else {
-      process.stdout.write('No quedan días de jornada por iniciar en data/laliga.json.\n');
-    }
-    return;
-  }
+  return new Map(payload.events.map((event) => {
+    const competition = event.competitions?.[0];
+    return [String(event.id || ''), competition?.status?.type?.state || ''];
+  }).filter(([id]) => id));
+}
 
-  if (!DRY_RUN && !FORCE && notifiedDays[targetGroup.dayKey]) {
-    process.stdout.write(`El aviso del día ${targetGroup.dayKey} ya fue enviado previamente.\n`);
-    return;
-  }
-
-  const text = buildAlertMessage(targetGroup, targetMinsLeft);
-
-  if (DRY_RUN) {
-    process.stdout.write(text + '\n');
-    return;
-  }
-
-  const token = process.env.TELEGRAM_BOT_TOKEN;
-  const chatId = process.env.TELEGRAM_CHAT_ID;
-  if (!token || !chatId) {
-    process.stdout.write('TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID no configurados; se omite el envío.\n');
-    return;
-  }
-
-  const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+async function sendTelegram(text, token, chatId, fetchImpl) {
+  const response = await fetchImpl(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -220,30 +173,131 @@ async function main() {
       text,
       parse_mode: 'HTML',
       disable_web_page_preview: true
-    })
+    }),
+    signal: AbortSignal.timeout(12000)
   });
 
-  const payload = await res.json().catch(() => ({}));
-  if (!res.ok || !payload.ok) {
-    throw new Error(`Error enviando alerta de jornada a Telegram (${res.status}): ${payload.description || 'desconocido'}`);
+  let payload;
+  try {
+    payload = await response.json();
+  } catch {
+    throw new Error(`Telegram devolvió una respuesta no JSON (HTTP ${response.status}).`);
   }
-
-  notifiedDays[targetGroup.dayKey] = new Date().toISOString();
-  // Conservar únicamente los últimos 20 días registrados
-  const trimmedKeys = Object.keys(notifiedDays).sort().slice(-20);
-  const cleanNotifiedDays = {};
-  for (const k of trimmedKeys) cleanNotifiedDays[k] = notifiedDays[k];
-
-  await writeState({
-    last_kickoff_notified: targetGroup.firstKickoffUtc,
-    notified_at: new Date().toISOString(),
-    notified_days: cleanNotifiedDays
-  });
-
-  process.stdout.write(`Alerta enviada correctamente a ${chatId} (${targetGroup.dayKey}, inicio jornada=${targetGroup.isJornadaStart}).\n`);
+  if (!response.ok || !payload.ok) {
+    throw new Error(`Telegram rechazó el mensaje (HTTP ${response.status}): ${payload.description || 'sin descripción'}.`);
+  }
 }
 
-main().catch((err) => {
-  process.stderr.write(`Error en alerta_jornada_telegram: ${err && err.message ? err.message : String(err)}\n`);
-  process.exit(1);
-});
+export async function runAlerts(options = {}) {
+  const nowMs = options.nowMs ?? Date.now();
+  const dataPath = options.dataPath || LALIGA_PATH;
+  const statePath = options.statePath || STATE_PATH;
+  const token = options.token ?? process.env.TELEGRAM_BOT_TOKEN;
+  const chatId = options.chatId ?? process.env.TELEGRAM_CHAT_ID;
+  const dryRun = options.dryRun ?? (process.argv.includes('--dry-run') || process.env.DRY_RUN === 'true');
+  const fetchImpl = options.fetchImpl || globalThis.fetch;
+  const log = options.log || ((message) => process.stdout.write(`${message}\n`));
+  const errorLog = options.errorLog || ((message) => process.stderr.write(`${message}\n`));
+
+  const data = await readJson(dataPath);
+  const matches = validateMatches(data?.matchday);
+  if (matches.length === 0) {
+    log('No hay partidos de jornada disponibles en data/laliga.json.');
+    return;
+  }
+
+  const state = await readState(statePath);
+  const notificationKeys = new Set(Object.keys(state.notifications));
+  const errors = [];
+  const firstMatch = matches[0];
+  const matchdayKey = `matchday:${firstMatch.id}`;
+  const dueReminders = getDueReminders(
+    Date.parse(firstMatch.date),
+    nowMs,
+    Object.fromEntries(REMINDER_MINUTES
+      .filter((minutes) => notificationKeys.has(`${matchdayKey}:reminder:${minutes}`))
+      .map((minutes) => [`reminder:${minutes}`, true]))
+  );
+
+  async function publish(key, text) {
+    if (notificationKeys.has(key)) return;
+    if (dryRun) {
+      log(`[dry-run] ${text}`);
+      return;
+    }
+    if (!token || !chatId) {
+      errors.push(`${key}: TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID no están configurados.`);
+      return;
+    }
+
+    try {
+      await sendTelegram(text, token, chatId, fetchImpl);
+      state.notifications[key] = new Date(nowMs).toISOString();
+      notificationKeys.add(key);
+      await writeState(statePath, state);
+      log(`Alerta enviada: ${key}`);
+    } catch (error) {
+      const message = error && error.message ? error.message : String(error);
+      errorLog(`Error enviando ${key}: ${message}`);
+      errors.push(`${key}: ${message}`);
+    }
+  }
+
+  for (const minutes of dueReminders) {
+    const key = `${matchdayKey}:reminder:${minutes}`;
+    await publish(key, buildReminderMessage(firstMatch, minutes, matches.length));
+  }
+
+  const recentUnsentMatches = matches.filter((match) => {
+    const kickoff = Date.parse(match.date);
+    return match.state !== 'post'
+      && !notificationKeys.has(`match:${match.id}:closed`)
+      && !notificationKeys.has(`match:${match.id}:started`)
+      && kickoff <= nowMs
+      && nowMs - kickoff < START_LOOKBACK_MS;
+  });
+  const scoreboardDates = new Map();
+  for (const match of recentUnsentMatches) {
+    scoreboardDates.set(formatEspnDate(match.date), match.date);
+  }
+
+  const liveStates = new Map();
+  for (const [dateParam, date] of scoreboardDates) {
+    try {
+      const dateStates = await fetchScoreboard(date, fetchImpl);
+      dateStates.forEach((status, id) => liveStates.set(id, status));
+    } catch (error) {
+      const message = error && error.message ? error.message : String(error);
+      errorLog(`Error consultando ESPN para ${dateParam}: ${message}`);
+      errors.push(`ESPN ${dateParam}: ${message}`);
+    }
+  }
+
+  for (const match of recentUnsentMatches) {
+    const key = `match:${match.id}:started`;
+    const liveState = liveStates.get(match.id);
+    if (liveState === 'in') {
+      const isMatchdayStart = match.id === firstMatch.id;
+      await publish(key, buildMatchStartedMessage(match, isMatchdayStart));
+    } else if (liveState === 'post') {
+      state.notifications[`match:${match.id}:closed`] = new Date(nowMs).toISOString();
+      notificationKeys.add(`match:${match.id}:closed`);
+      if (!dryRun) await writeState(statePath, state);
+      log(`ESPN indica que el partido ${match.id} ya finalizó; se omite el aviso de inicio.`);
+    }
+  }
+
+  if (errors.length > 0) {
+    throw new Error(errors.join('\n'));
+  }
+  if (dueReminders.length === 0 && recentUnsentMatches.length === 0) {
+    log('No hay avisos pendientes en esta ejecución.');
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+  runAlerts().catch((error) => {
+    process.stderr.write(`Error en alerta_jornada_telegram: ${error && error.message ? error.message : String(error)}\n`);
+    process.exitCode = 1;
+  });
+}
