@@ -11,7 +11,7 @@ Revisión móvil (390×844) de Clausulamesta reveló 10 puntos de mejora. 2 son 
 
 | # | Issue | Archivo/Línea | Fix |
 |---|-------|---------------|-----|
-| 1 | **Topbar nav no descubrible** — 4 tabs no caben en 390px, sin scroll shadow ni peek | `index.html:151-166` (CSS `.mode-switch`) | Añadir `scroll-snap-type: x mandatory; scroll-padding: 0 16px;` + shadow gradient pseudo-element |
+| 1 | **✅ Navegación inferior móvil** — las 4 secciones no cabían en el topbar y requerían desplazamiento | `index.html` (CSS `.mode-switch`) | Implementado: navbar inferior fija con 4 secciones a ancho igual, indicador activo, `safe-area-inset-bottom` y espacio reservado. El topbar de escritorio se conserva |
 | 2 | **Modal jugador recortado** — `max-width: 470px` gana a `calc(100vw - 24px)` | `index.html:1356-1357` (CSS `.player-modal-card`) | Cambiar a `max-width: min(470px, calc(100vw - 24px))` |
 
 ### P1 — Densidad/Layout (high impact)
@@ -21,7 +21,7 @@ Revisión móvil (390×844) de Clausulamesta reveló 10 puntos de mejora. 2 son 
 | 3 | **Mercado filters bar** — Buscador pierde prominencia al colapsar 6→3→2→1 cols | `index.html:1150-1164` (CSS `.filtros-bar`) | `grid-template-columns: 1fr` siempre en móvil; buscador full-width, selects apilados |
 | 4 | **Comparador header** — 3 líneas en móvil (título + counter + 2 botones) | `index.html:1517-1565` (HTML/CSS `.cmp-header`) | Mobile: flex-wrap + gap reducido; botones `btn-mini` |
 | 5 | **LaLiga header** — 3 filas (título, split-switch, tabs) = espacio excesivo | `index.html:1723-1739` (CSS `.laliga-head`) | Unir split-switch + tabs en un tablist scrollable único en móvil |
-| 6 | **Telegram banner** — Tapa última fila de tabla en viewports cortos | `index.html:864-875` (CSS `.tg-banner`) | `position: sticky; bottom: 0; margin-bottom: env(safe-area-inset-bottom);` + aparecer tras scroll > 50% |
+| 6 | **✅ Telegram banner** — podía tapar contenido y no se podía descartar | `index.html` (CSS/markup `.tg-banner`) | Implementado: botón `×` accesible; se puede descartar de forma persistente y el banner se mantiene en el flujo del documento, sin tapar la navbar |
 
 ### P2 — Pulido (medium impact)
 
@@ -67,12 +67,13 @@ P3.11 (Meta) ──────────────────────�
 
 | Test | Viewport | Expected |
 |------|----------|----------|
-| Topbar | 390px | 4 tabs accesibles con scroll hint visible; Calculadora/LaLiga descubribles |
+| Navbar móvil | 390px | Las 4 secciones están visibles y accesibles sin scroll; la sección activa se distingue y la barra no tapa contenido |
+| Topbar escritorio | 1200px | Se conserva el topbar actual y el grid estable |
 | Modal jugador | 390px | Modal 100% visible, sin recorte lateral; close button accesible |
 | Mercado filtros | 390px | Buscador full-width; selects apilados; preset pills 1 línea |
 | Comparador | 390px | Header ≤ 2 líneas; tabla scroll horizontal con métrica sticky |
 | LaLiga | 390px | Header ≤ 2 filas; tabs scrollables; split-switch integrado |
-| Telegram | 390px | Banner no tapa contenido; aparece tras scroll |
+| Telegram | 390px | Banner no tapa contenido, aparece tras scroll y se puede descartar con `×` |
 | Calculadora | 390px | Secciones colapsables; formulario más compacto |
 | Meta tag | — | Sin warning en consola |
 

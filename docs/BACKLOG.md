@@ -8,6 +8,8 @@
 - [x] **P2** PWA instalable (`manifest.json` + `sw.js`)
 - [x] **P2** Filtros rápidos de "Top Subidas / Top Bajadas / Chollos / Estrellas"
 - [ ] **P2** Lista de favoritos / seguimiento de plantilla en `localStorage` *(pospuesto)*
+- [x] **P1 (Móvil)** Navbar inferior fija con las cuatro secciones (`Mercado`, `Comparador`, `Calculadora`, `LaLiga`), accesible sin scroll; conservar el topbar en escritorio y respetar `safe-area`/espacio de contenido
+- [x] **P2 (Móvil)** Permitir cerrar/descartar el banner para unirse al canal de Telegram con una `×` accesible, sin que tape contenido
 - [x] **P2** Toggle manual Claro / Oscuro en topbar
 - [x] **P3** Guías editoriales SEO (mercado, cesiones, clausulazos)
 - [x] **P3** Canal gratuito de Telegram con resumen diario automático desde GitHub Actions

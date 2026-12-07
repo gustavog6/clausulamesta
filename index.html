@@ -865,6 +865,7 @@ tr.fuerte td { font-weight: 600; }
 
 /* Banner canal de Telegram */
 .tg-banner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -875,6 +876,31 @@ tr.fuerte td { font-weight: 600; }
   background: var(--papel);
   border: 1px solid var(--line);
   box-shadow: var(--sombra-sm);
+  padding-right: 44px;
+}
+.tg-dismiss {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+.tg-dismiss:hover {
+  background: var(--campo);
+  color: var(--ink);
+}
+.tg-dismiss:focus-visible {
+  outline: 2px solid var(--pitch);
+  outline-offset: 2px;
 }
 .tg-info {
   display: flex;
@@ -1033,7 +1059,48 @@ tr.fuerte td { font-weight: 600; }
   box-shadow: inset 22px 0 20px -16px var(--scroll-hint), inset -22px 0 20px -16px var(--scroll-hint);
 }
 @media (max-width: 979px) {
-  .mode-switch { justify-self: start; }
+  .mode-switch {
+    position: fixed;
+    left: max(4px, env(safe-area-inset-left, 0px));
+    right: max(4px, env(safe-area-inset-right, 0px));
+    bottom: 0;
+    z-index: 200;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    width: auto;
+    max-width: none;
+    padding: 6px 2px calc(6px + env(safe-area-inset-bottom, 0px));
+    overflow: visible;
+    border-radius: 14px 14px 0 0;
+    border-bottom: 0;
+    background: var(--surface);
+    box-shadow: 0 -4px 20px rgba(12, 33, 24, 0.14);
+    justify-self: stretch;
+    scroll-snap-type: none;
+  }
+  .mode-switch.at-start:not(.at-end),
+  .mode-switch.at-end:not(.at-start),
+  .mode-switch:not(.at-start):not(.at-end) {
+    box-shadow: 0 -4px 20px rgba(12, 33, 24, 0.14);
+  }
+  .mode-switch .mode-btn {
+    position: relative;
+    min-width: 0;
+    min-height: 44px;
+    padding: 10px 1px 6px;
+    gap: 0;
+    font-size: clamp(10px, 2.7vw, 12px);
+  }
+  .mode-switch .mode-badge {
+    position: absolute;
+    top: 1px;
+    right: 2px;
+    min-width: 22px;
+    padding: 0 3px;
+    font-size: 8px;
+    line-height: 1.2;
+  }
 }
 .mode-btn {
   display: inline-flex;
@@ -2366,18 +2433,18 @@ tr.fuerte td { font-weight: 600; }
 .calc-section[open] > summary::after { transform: rotate(180deg); }
 
 @media (max-width: 979px) {
-  /* P1.6: Banner de Telegram pegado al pie; aparece tras superar el 50% del viewport */
+  /* Navbar inferior fija; reserva espacio y evita que cubra el contenido */
+  .app-shell {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+  /* El banner permanece en el flujo para no cubrir contenido ni la navbar */
   .tg-banner {
-    position: sticky;
-    bottom: 0;
-    z-index: 100;
     background: var(--surface);
-    margin-bottom: env(safe-area-inset-bottom, 0px);
     transition: opacity 0.3s ease, transform 0.3s ease;
   }
   .tg-banner.tg-hidden {
     opacity: 0;
-    transform: translateY(130%);
+    transform: translateY(12px);
     pointer-events: none;
   }
 }
@@ -3142,6 +3209,7 @@ tr.fuerte td { font-weight: 600; }
   </div>
 
   <section class="tg-banner" id="tg-banner" aria-label="Canal de Telegram de Clausulamesta">
+    <button type="button" class="tg-dismiss" id="tg-banner-dismiss" aria-label="Descartar banner de Telegram" title="Cerrar">×</button>
     <div class="tg-info">
       <span class="tg-icon" aria-hidden="true">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -6581,9 +6649,27 @@ document.addEventListener('DOMContentLoaded', function() {
     var banner = document.getElementById('tg-banner');
     if (!banner) return;
     var mq = window.matchMedia('(max-width: 979px)');
+    var dismissButton = document.getElementById('tg-banner-dismiss');
+    var dismissedKey = 'clausulamesta:telegram-banner-dismissed';
+    try {
+      banner.hidden = localStorage.getItem(dismissedKey) === '1';
+    } catch (error) {
+      banner.hidden = false;
+    }
+    if (dismissButton) {
+      dismissButton.addEventListener('click', function () {
+        banner.hidden = true;
+        try {
+          localStorage.setItem(dismissedKey, '1');
+        } catch (error) {
+          // Keep the banner dismissed for the current page when storage is unavailable.
+        }
+      });
+    }
     var raf = 0;
     function update() {
       raf = 0;
+      if (banner.hidden) return;
       if (!mq.matches) { banner.classList.remove('tg-hidden'); return; }
       if (window.scrollY > window.innerHeight * 0.5) banner.classList.remove('tg-hidden');
       else banner.classList.add('tg-hidden');
