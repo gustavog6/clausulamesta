@@ -3186,7 +3186,7 @@ tr.fuerte td { font-weight: 600; }
       </div>
 
       <div class="ficha-acciones">
-        <button type="button" class="btn btn-primario" id="btn-exp-comparar">+ Añadir a comparar</button>
+        <button type="button" class="btn btn-primario" id="btn-exp-comparar">Comparar</button>
         <button type="button" class="btn btn-sec" id="btn-exp-calculadora">Usar en calculadora</button>
         <button type="button" class="btn btn-sec" id="btn-exp-compartir">Compartir ficha</button>
       </div>
@@ -4446,7 +4446,7 @@ const PlayerExplorer = (function() {
       btn.textContent = 'Límite alcanzado (5/5)';
       btn.disabled = true;
     } else {
-      btn.textContent = '+ Añadir a comparar (' + comparedPlayers.length + '/' + MAX_COMPARE + ')';
+      btn.textContent = 'Comparar (' + comparedPlayers.length + '/' + MAX_COMPARE + ')';
       btn.disabled = false;
     }
   }
