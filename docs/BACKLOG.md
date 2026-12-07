@@ -17,7 +17,7 @@
 - [x] **P1 (v2)** Minutos jugados, puntuación de jornada y puntuación total acumulada de LALIGA Fantasy DAZN (ficha de jugador + Comparador)
 - [x] **P1 (v2)** Vista de **Jornada** (próximos partidos, marcadores reales en vivo y alineaciones confirmadas al hacer clic en un partido)
 - [x] **P2 (v2)** Alerta aproximada en Telegram antes del primer partido de cada día de jornada *(alcance actual: aviso único; sin los cuatro recordatorios ni avisos por partido)*
-- [x] **P1 (v2)** Completar alertas gratuitas de Telegram: recordatorios a 60/30/15/5 min y avisos al inicio confirmado de cada partido, con GitHub Actions, ESPN público y estado deduplicado *(best-effort; cron cada 5 min)*
+- [x] **P1 (v2)** Alertas gratuitas de Telegram: recordatorios a 60/30/15/5 min, avisos al inicio confirmado de cada partido y mensaje juguetón al cierre de jornada, con GitHub Actions, ESPN público y estado deduplicado *(best-effort; cron cada 5 min)*
 - [ ] **P3 (Plus)** Clausulamesta Plus con alertas personalizadas en Telegram *(futuro, cuando el canal supere 300–500 miembros)*:
   - Alerta cuando un jugador usualmente titular se queda fuera del 11 titular o fuera de convocatoria
   - Alerta cuando un jugador usualmente titular se lesiona

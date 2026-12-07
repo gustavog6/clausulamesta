@@ -14,7 +14,9 @@ const HOUR_MS = 60 * MINUTE_MS;
 const REMINDER_MINUTES = [60, 30, 15, 5];
 const REMINDER_GRACE_MS = 10 * MINUTE_MS;
 const START_LOOKBACK_MS = 6 * HOUR_MS;
+const MATCHDAY_FINISHED_LOOKBACK_MS = 36 * HOUR_MS;
 const MAX_SAVED_NOTIFICATIONS = 250;
+const MAX_SAVED_MATCHDAYS = 4;
 
 function escHtml(value) {
   return String(value || '')
@@ -99,6 +101,19 @@ export function buildMatchStartedMessage(match, isMatchdayStart) {
   ].filter(Boolean).join('\n');
 }
 
+export function buildMatchdayFinishedMessage() {
+  return [
+    '🏁 <b>¡Jornada finalizada!</b>',
+    '',
+    '¿Cómo te fue? ¿Tu capitán fue leyenda o se fue de paseo? 😅',
+    'Si salió redonda, celébralo; si no, ya tienes revancha en la próxima.',
+    '',
+    `🔴 <a href="${SITE_URL}?view=laliga&amp;tab=jornada">Revisar la jornada en Clausulamesta</a>`,
+    '',
+    'Cualquier cosa, Clausulamesta... ¡que el banquillo no te quite el sueño! ⚽'
+  ].join('\n');
+}
+
 async function readJson(filePath) {
   const raw = await fs.readFile(filePath, 'utf8');
   return JSON.parse(raw);
@@ -109,7 +124,7 @@ async function readState(filePath) {
   try {
     state = await readJson(filePath);
   } catch (error) {
-    if (error && error.code === 'ENOENT') return { notifications: {} };
+    if (error && error.code === 'ENOENT') return { notifications: {}, matchday_snapshots: [] };
     throw error;
   }
 
@@ -119,6 +134,10 @@ async function readState(filePath) {
   if (!state.notifications || typeof state.notifications !== 'object' || Array.isArray(state.notifications)) {
     throw new Error('El estado de alertas no contiene un mapa válido de notificaciones.');
   }
+  if (state.matchday_snapshots === undefined) state.matchday_snapshots = [];
+  if (!Array.isArray(state.matchday_snapshots)) {
+    throw new Error('El estado de alertas no contiene una lista válida de jornadas.');
+  }
   return state;
 }
 
@@ -127,7 +146,13 @@ async function writeState(filePath, state) {
     .sort((a, b) => String(a[1]).localeCompare(String(b[1])))
     .slice(-MAX_SAVED_NOTIFICATIONS);
   await fs.mkdir(path.dirname(filePath), { recursive: true });
-  await fs.writeFile(filePath, JSON.stringify({ notifications: Object.fromEntries(notifications) }, null, 2) + '\n', 'utf8');
+  const snapshots = (state.matchday_snapshots || [])
+    .sort((a, b) => String(a.captured_at).localeCompare(String(b.captured_at)))
+    .slice(-MAX_SAVED_MATCHDAYS);
+  await fs.writeFile(filePath, JSON.stringify({
+    notifications: Object.fromEntries(notifications),
+    matchday_snapshots: snapshots
+  }, null, 2) + '\n', 'utf8');
 }
 
 function validateMatches(matchday) {
@@ -143,6 +168,24 @@ function validateMatches(matchday) {
   });
 
   return matches.sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+}
+
+function rememberMatchday(state, firstMatch, matches, nowMs) {
+  const snapshot = {
+    id: firstMatch.id,
+    captured_at: new Date(nowMs).toISOString(),
+    matches: matches.map((match) => ({
+      id: match.id,
+      date: match.date,
+      state: match.state,
+      home: { team: match.home.team },
+      away: { team: match.away.team }
+    }))
+  };
+  state.matchday_snapshots = (state.matchday_snapshots || [])
+    .filter((item) => String(item.id) !== firstMatch.id)
+    .concat(snapshot)
+    .slice(-MAX_SAVED_MATCHDAYS);
 }
 
 async function fetchScoreboard(date, fetchImpl) {
@@ -211,6 +254,28 @@ export async function runAlerts(options = {}) {
   const errors = [];
   const firstMatch = matches[0];
   const matchdayKey = `matchday:${firstMatch.id}`;
+  const matchdays = new Map();
+  for (const snapshot of state.matchday_snapshots) {
+    if (!snapshot || !snapshot.id) {
+      throw new Error('El estado de alertas contiene una jornada sin ID.');
+    }
+    const snapshotMatches = validateMatches({ matches: snapshot.matches });
+    if (snapshotMatches.length === 0) {
+      throw new Error(`El estado de alertas contiene una jornada vacía (${snapshot.id}).`);
+    }
+    matchdays.set(String(snapshot.id), {
+      id: String(snapshot.id),
+      matches: snapshotMatches
+    });
+  }
+  matchdays.set(firstMatch.id, { id: firstMatch.id, matches });
+  const pendingFinishedMatchdays = Array.from(matchdays.values()).filter((matchday) => {
+    const finishedKey = `matchday:${matchday.id}:finished`;
+    const lastKickoffMs = Date.parse(matchday.matches[matchday.matches.length - 1].date);
+    return !notificationKeys.has(finishedKey)
+      && nowMs >= lastKickoffMs
+      && nowMs - lastKickoffMs < MATCHDAY_FINISHED_LOOKBACK_MS;
+  });
   const dueReminders = getDueReminders(
     Date.parse(firstMatch.date),
     nowMs,
@@ -219,7 +284,7 @@ export async function runAlerts(options = {}) {
       .map((minutes) => [`reminder:${minutes}`, true]))
   );
 
-  async function publish(key, text) {
+  async function publish(key, text, rememberCurrentMatchday = false) {
     if (notificationKeys.has(key)) return;
     if (dryRun) {
       log(`[dry-run] ${text}`);
@@ -232,6 +297,7 @@ export async function runAlerts(options = {}) {
 
     try {
       await sendTelegram(text, token, chatId, fetchImpl);
+      if (rememberCurrentMatchday) rememberMatchday(state, firstMatch, matches, nowMs);
       state.notifications[key] = new Date(nowMs).toISOString();
       notificationKeys.add(key);
       await writeState(statePath, state);
@@ -245,7 +311,7 @@ export async function runAlerts(options = {}) {
 
   for (const minutes of dueReminders) {
     const key = `${matchdayKey}:reminder:${minutes}`;
-    await publish(key, buildReminderMessage(firstMatch, minutes, matches.length));
+    await publish(key, buildReminderMessage(firstMatch, minutes, matches.length), true);
   }
 
   const recentUnsentMatches = matches.filter((match) => {
@@ -259,6 +325,11 @@ export async function runAlerts(options = {}) {
   const scoreboardDates = new Map();
   for (const match of recentUnsentMatches) {
     scoreboardDates.set(formatEspnDate(match.date), match.date);
+  }
+  for (const matchday of pendingFinishedMatchdays) {
+    matchday.matches.filter((match) => match.state !== 'post').forEach((match) => {
+      scoreboardDates.set(formatEspnDate(match.date), match.date);
+    });
   }
 
   const liveStates = new Map();
@@ -278,19 +349,32 @@ export async function runAlerts(options = {}) {
     const liveState = liveStates.get(match.id);
     if (liveState === 'in') {
       const isMatchdayStart = match.id === firstMatch.id;
-      await publish(key, buildMatchStartedMessage(match, isMatchdayStart));
+      await publish(key, buildMatchStartedMessage(match, isMatchdayStart), true);
     } else if (liveState === 'post') {
       state.notifications[`match:${match.id}:closed`] = new Date(nowMs).toISOString();
       notificationKeys.add(`match:${match.id}:closed`);
+      rememberMatchday(state, firstMatch, matches, nowMs);
       if (!dryRun) await writeState(statePath, state);
       log(`ESPN indica que el partido ${match.id} ya finalizó; se omite el aviso de inicio.`);
+    }
+  }
+
+  for (const matchday of pendingFinishedMatchdays) {
+    const finishedKey = `matchday:${matchday.id}:finished`;
+    const allMatchesFinished = matchday.matches.every((match) =>
+      match.state === 'post' || liveStates.get(match.id) === 'post'
+    );
+    if (allMatchesFinished) {
+      await publish(finishedKey, buildMatchdayFinishedMessage(), matchday.id === firstMatch.id);
+    } else {
+      log('La jornada aún tiene partidos sin finalizar según ESPN.');
     }
   }
 
   if (errors.length > 0) {
     throw new Error(errors.join('\n'));
   }
-  if (dueReminders.length === 0 && recentUnsentMatches.length === 0) {
+  if (dueReminders.length === 0 && recentUnsentMatches.length === 0 && pendingFinishedMatchdays.length === 0) {
     log('No hay avisos pendientes en esta ejecución.');
   }
 }

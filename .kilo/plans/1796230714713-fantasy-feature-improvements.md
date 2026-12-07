@@ -92,24 +92,27 @@ subir versión de caché del SW al desplegar cambios (ver Tier 0).
 - Antes del **primer partido de la jornada**, publicar recordatorios nominales a 60, 30, 15 y 5 minutos.
 - Cuando comience la jornada, publicar un aviso junto con el inicio de su primer partido, evitando dos mensajes duplicados para el mismo evento.
 - Durante la jornada, publicar un aviso cuando comience cada partido restante.
+- Cuando ESPN confirme que terminaron todos los partidos, publicar una despedida juguetona que pregunte cómo le fue al mánager y cierre con «Cualquier cosa, Clausulamesta».
 - Mostrar horas en `Europe/Madrid`, pero comparar y deduplicar usando fechas UTC de `data/laliga.json`.
 
 ### Implementación
 1. **Reutilizar datos y servicios existentes.** Usar `matchday.firstKickoffUtc` y `matchday.matches[].{id,date,home,away}` de `data/laliga.json`. El JSON actual no incluye número de jornada, así que identificarla por su primer kickoff e IDs de partidos; no inferir ni inventar un número.
 2. **Ampliar el workflow existente.** Ajustar `.github/workflows/alerta-jornada.yml` a `*/5 8-23 * * *` (UTC, todos los días) para cubrir los horarios de partido y el recordatorio de 60 minutos. Mantener `workflow_dispatch` en modo simulación por defecto, sin publicar pruebas en el canal real.
 3. **Detectar los inicios reales.** Para partidos cercanos a su hora programada, consultar el endpoint público de marcador ESPN que ya usa la aplicación. Enviar el aviso de inicio solo cuando la fuente confirme que el partido está en juego; si la consulta falla, reportar el error y reintentar en la siguiente ejecución, sin afirmar un inicio no confirmado.
-4. **Deduplicar y persistir.** Registrar en `data/estado_alertas.json` una clave por ID del primer partido + tipo de recordatorio, y por ID de partido + inicio. Marcarla como enviada solo tras una respuesta exitosa de Telegram. Conservar la exclusión mutua del workflow y persistir el estado incluso si otra alerta de esa ejecución falla.
-5. **Mantener los secretos fuera del repositorio.** Usar `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` como GitHub Actions Secrets, sin tokens en código, logs ni archivos de estado.
-6. **Validar sin dependencias nuevas.** Añadir pruebas focalizadas con Node.js integrado para ventanas de tiempo, cambios de día/zona horaria, deduplicación, estados de partido y fallos de Telegram. Usar `--dry-run` para revisar mensajes sin enviarlos.
+4. **Detectar el final de jornada.** Tras el último kickoff programado y durante las siguientes 36 horas, comprobar en ESPN el estado de cada partido pendiente. Enviar el mensaje final únicamente cuando todos estén en estado `post`; si falta confirmación, reintentar en la próxima ejecución.
+5. **Deduplicar y persistir.** Registrar en `data/estado_alertas.json` una clave por ID del primer partido + tipo de recordatorio, por ID de partido + inicio, y una por jornada finalizada. Marcarla como enviada solo tras una respuesta exitosa de Telegram. Conservar la exclusión mutua del workflow y persistir el estado incluso si otra alerta de esa ejecución falla.
+6. **Mantener los secretos fuera del repositorio.** Usar `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` como GitHub Actions Secrets, sin tokens en código, logs ni archivos de estado.
+7. **Validar sin dependencias nuevas.** Añadir pruebas focalizadas con Node.js integrado para ventanas de tiempo, cambios de día/zona horaria, deduplicación, estados de partido y fallos de Telegram. Usar `--dry-run` para revisar mensajes sin enviarlos.
 
 ### Restricciones de coste y fiabilidad
 - Mantener el repositorio **público** y usar únicamente runners estándar de GitHub Actions; para repositorios públicos no se cobra el uso de esos runners. No habilitar runners grandes, servicios externos de pago, Cloudflare Workers/KV, bases de datos ni nuevas dependencias de pago.
-- Telegram Bot API y el endpoint público ESPN se consumen sin contratar planes; respetar límites de uso y consultar ESPN solo cerca del inicio de partidos.
+- Telegram Bot API y el endpoint público ESPN se consumen sin contratar planes; respetar límites de uso y consultar ESPN cerca de inicios y al cierre de la jornada.
 - GitHub Actions programado es *best effort*: puede retrasarse. Los cuatro horarios son objetivos, no una garantía de envío exacto al minuto. Cada recordatorio admite hasta 10 minutos de retraso antes de descartarse; después del kickoff no se envían recordatorios previos. El aviso de partido solo se envía si ESPN aún lo confirma en juego, durante las seis horas posteriores al horario programado.
 - Si el repositorio deja de ser público, no habilitar facturación para mantener estas alertas: pausar el cron hasta verificar que el uso siga siendo gratuito.
 
 ### Definition of Done
 - Un único aviso por cada recordatorio 60/30/15/5 y por cada inicio de partido confirmado; el primer aviso de partido también indica que comenzó la jornada.
+- Un único mensaje final después de que ESPN confirme el estado final de todos los partidos de la jornada.
 - Reintentos después de fallos sin marcar avisos como enviados; ejecuciones repetidas no duplican avisos ya confirmados.
 - Hora y texto correctos para cambios de día y horario de verano en España.
 - Pruebas y `--dry-run` no publican en el canal.

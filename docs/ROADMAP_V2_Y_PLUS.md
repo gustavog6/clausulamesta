@@ -11,7 +11,7 @@
 |---|---|---|---|
 | **Fase 1** | Puntuación LALIGA Fantasy DAZN + minutos jugados (ficha y comparador) | Baja | \$0 (GitHub Actions actual) |
 | **Fase 2** | Partidos de la jornada, seguimiento en vivo y alineaciones confirmadas | Media | \$0 (cliente + `data/laliga.json`) |
-| **Fase 3** | Aviso en Telegram 15 min antes de iniciar la jornada | Baja–Media | \$0 (Cloudflare Worker Cron + KV) |
+| **Fase 3** | Alertas de jornada en Telegram (recordatorios, inicio de partidos y cierre) | Baja–Media | \$0 (GitHub Actions estándar + ESPN público) |
 | **Fase 4** | **Clausulamesta Plus** (alertas de titulares fuera del 11 / lesionados) | Alta | Worker/Backend ligero + BD + Bot |
 
 ---
@@ -57,15 +57,16 @@ Añadir en la **ficha del jugador** y en el **Comparador (hasta 5 jugadores)**:
 ## Fase 3 — Alertas de jornada y partidos en Telegram (presupuesto 0)
 
 ### Objetivo
-Publicar en `@clausulamesta` cuatro recordatorios (60, 30, 15 y 5 minutos) antes del primer partido de la jornada, un aviso cuando comienza la jornada junto con el inicio de ese primer partido, y un aviso al inicio de cada partido restante.
+Publicar en `@clausulamesta` cuatro recordatorios (60, 30, 15 y 5 minutos) antes del primer partido de la jornada, avisos cuando comienzan los partidos y un mensaje juguetón de cierre cuando ESPN confirme que terminó el último partido.
 
 ### Estrategia técnica
 1. **Solo infraestructura existente:** ampliar `.github/workflows/alerta-jornada.yml` y `scripts/alerta_jornada_telegram.mjs`, programando `*/5 8-23 * * *` (UTC, todos los días) para cubrir los horarios de partido y el recordatorio de 60 minutos. No añadir Workers, KV, bases de datos, cuentas ni dependencias.
 2. **Datos de partidos:** usar `matchday.firstKickoffUtc` y `matchday.matches` de `data/laliga.json`. Ese JSON incluye IDs de partido, fechas y equipos, pero no número de jornada; identificar la jornada por el kickoff y los IDs, sin inferir un número.
 3. **Recordatorios:** calcular los cuatro umbrales respecto al primer kickoff de toda la jornada. Comparar en UTC y presentar la hora en `Europe/Madrid`. Admitir hasta 10 minutos de retraso; descartar avisos más antiguos y no enviar recordatorios una vez pasado el kickoff.
 4. **Inicio real de cada partido:** cerca de la hora programada, consultar el `scoreboard` público de ESPN ya usado por la aplicación y enviar solo al confirmar estado en juego. Combinar el aviso de inicio de jornada con el aviso del primer partido para evitar duplicados. Si ESPN falla, reportar el error y reintentar en la siguiente ejecución.
-5. **Idempotencia:** guardar los envíos confirmados en `data/estado_alertas.json`, con claves distintas para cada umbral y cada ID de partido. Registrar un envío solo después de que Telegram confirme éxito; conservar la exclusión mutua del workflow y guardar el estado incluso si falla otro aviso.
-6. **Pruebas seguras:** `workflow_dispatch` inicia en modo simulación y `--dry-run` permite validar texto, horarios y deduplicación sin publicar. Para enviar mensajes manualmente hay que desactivar la simulación de forma explícita.
+5. **Cierre de jornada:** tras el último horario programado y hasta 36 horas después, confirmar en ESPN que todos los partidos están en estado `post`. Solo entonces mandar una despedida juguetona y registrar el aviso único de jornada finalizada.
+6. **Idempotencia:** guardar los envíos confirmados en `data/estado_alertas.json`, con claves distintas para cada umbral, ID de partido e ID del primer partido para el cierre. Registrar un envío solo después de que Telegram confirme éxito; conservar la exclusión mutua del workflow y guardar el estado incluso si falla otro aviso.
+7. **Pruebas seguras:** `workflow_dispatch` inicia en modo simulación y `--dry-run` permite validar texto, horarios y deduplicación sin publicar. Para enviar mensajes manualmente hay que desactivar la simulación de forma explícita.
 
 ### Presupuesto y limitación
 - El repositorio es actualmente **público**. Mantenerlo público y usar solo runners estándar de GitHub Actions mantiene los cron dentro del uso gratuito; no habilitar runners grandes ni opciones de facturación. Telegram Bot API y el endpoint público de ESPN no requieren contratar un plan.
