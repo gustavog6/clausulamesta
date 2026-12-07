@@ -2789,17 +2789,6 @@ tr.fuerte td { font-weight: 600; }
         </div>
       </div>
     </section>
-  <!-- Simulador de traspaso (Tier 2.13) -->
-  <section id="tr-sim" class="panel" style="margin-top:12px;">
-    <div class="section-head"><h3 style="margin:0;font-size:15px;">Simulador de traspaso</h3></div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:8px;">
-      <div class="entrada"><label style="font-size:12px;color:var(--muted);">Precio venta (€)</label><input id="tr-vende" type="text" inputmode="decimal" placeholder="Ej. 20.000.000"></div>
-      <div class="entrada"><label style="font-size:12px;color:var(--muted);">Puntos venta</label><input id="tr-pts-vende" type="text" inputmode="decimal" placeholder="Ej. 80"></div>
-      <div class="entrada"><label style="font-size:12px;color:var(--muted);">Precio compra (€)</label><input id="tr-compra" type="text" inputmode="decimal" placeholder="Ej. 25.000.000"></div>
-      <div class="entrada"><label style="font-size:12px;color:var(--muted);">Puntos compra</label><input id="tr-pts-compra" type="text" inputmode="decimal" placeholder="Ej. 110"></div>
-    </div>
-    <div id="tr-result" style="margin-top:10px;font-size:13px;color:var(--ink);"></div>
-  </section>
   </main>
 
   <!-- Vista 1 y 2: Mercado (por defecto) y Comparador (máx. 5) -->
@@ -3131,7 +3120,6 @@ tr.fuerte td { font-weight: 600; }
         <button type="button" class="btn btn-primario" id="btn-exp-comparar">+ Añadir a comparar</button>
         <button type="button" class="btn btn-sec" id="btn-exp-calculadora">Usar en calculadora</button>
         <button type="button" class="btn btn-sec" id="btn-exp-compartir">Compartir ficha</button>
-        <button type="button" class="btn btn-sec" id="btn-exp-alerta">🔔 Alerta de precio</button>
       </div>
     </article>
   </div>
@@ -5250,26 +5238,10 @@ const PlayerExplorer = (function() {
       else addToCompare(currentModalPlayer);
     });
     $('btn-exp-calculadora').addEventListener('click', function() { useInCalculator(currentModalPlayer); });
-     $('btn-exp-compartir').addEventListener('click', function() {
-       if (!currentModalPlayer) return;
-       copyShareUrl({ player: String(currentModalPlayer.id) }, $('btn-exp-compartir'), 'Compartir ficha');
-     });
-     $('btn-exp-alerta').addEventListener('click', function() {
-       if (!currentModalPlayer) return;
-       const p = currentModalPlayer;
-       const cur = typeof p.price === 'number' ? p.price : 0;
-       const input = window.prompt('Alerta para ' + p.name + '\nPrecio actual: ' + Formato.euros(cur) + ' €\nIntroduce precio objetivo (€):', String(cur));
-       if (input === null) return;
-       const target = parseFloat(String(input).replace(/\./g, '').replace(',', '.'));
-       if (!Number.isFinite(target) || target <= 0) return;
-       try {
-         const key = 'clausulamesta:alerts';
-         const list = JSON.parse(localStorage.getItem(key) || '[]');
-         list.push({ id: String(p.id), name: p.name, target: target, createdAt: new Date().toISOString() });
-         localStorage.setItem(key, JSON.stringify(list));
-         window.alert('Alerta guardada: ' + p.name + ' a ' + Formato.euros(target) + ' €');
-       } catch (e) {}
-     });
+    $('btn-exp-compartir').addEventListener('click', function() {
+      if (!currentModalPlayer) return;
+      copyShareUrl({ player: String(currentModalPlayer.id) }, $('btn-exp-compartir'), 'Compartir ficha');
+    });
     $('btn-cmp-compartir').addEventListener('click', function() {
       if (comparedPlayers.length === 0) return;
       const ids = comparedPlayers.map(function(p) { return String(p.id); }).join(',');
@@ -6552,30 +6524,6 @@ document.addEventListener('DOMContentLoaded', function() {
     else if (e.key === '2') { const b = document.querySelector('#nav-comparador'); if (b) b.click(); }
     else if (e.key === '3') { const b = document.querySelector('#nav-calc'); if (b) b.click(); }
     else if (e.key === '4') { const b = document.querySelector('#nav-laliga'); if (b) b.click(); }
-  });
-  // Simulador de traspaso (Tier 2.13)
-  function parseEur(s) { return parseFloat(String(s || '').replace(/\./g, '').replace(',', '.')) || 0; }
-  function escHtml(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-  function updateTransferSim() {
-    const vende = parseEur($('tr-vende') && $('tr-vende').value);
-    const ptsVende = parseEur($('tr-pts-vende') && $('tr-pts-vende').value);
-    const compra = parseEur($('tr-compra') && $('tr-compra').value);
-    const ptsCompra = parseEur($('tr-pts-compra') && $('tr-pts-compra').value);
-    const el = $('tr-result');
-    if (!el) return;
-    if (!vende && !compra) { el.textContent = ''; return; }
-    const neto = compra - vende;
-    const vpVende = ptsVende > 0 ? (vende / ptsVende) : 0;
-    const vpCompra = ptsCompra > 0 ? (compra / ptsCompra) : 0;
-    const delta = vpCompra - vpVende;
-    el.innerHTML = 'Coste neto: <b>' + escHtml(Formato.euros(neto)) + ' €</b> · ' +
-      '€/pt venta: ' + escHtml(Formato.euros(Math.round(vpVende))) + ' · ' +
-      '€/pt compra: ' + escHtml(Formato.euros(Math.round(vpCompra))) + ' · ' +
-      'Δ €/pt: <b>' + escHtml(Formato.euros(Math.round(delta))) + '</b>';
-  }
-  ['tr-vende', 'tr-pts-vende', 'tr-compra', 'tr-pts-compra'].forEach(function(id) {
-    const el = $(id);
-    if (el) el.addEventListener('input', updateTransferSim);
   });
   // Eventos de campos y botones
   Object.keys(CAMPOS).forEach((k) => {
