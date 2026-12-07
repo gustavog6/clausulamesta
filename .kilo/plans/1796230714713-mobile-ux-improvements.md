@@ -20,8 +20,8 @@ Revisión móvil (390×844) de Clausulamesta reveló 10 puntos de mejora. 2 son 
 |---|-------|---------------|-----|
 | 3 | **Mercado filters bar** — Buscador pierde prominencia al colapsar 6→3→2→1 cols | `index.html:1150-1164` (CSS `.filtros-bar`) | `grid-template-columns: 1fr` siempre en móvil; buscador full-width, selects apilados |
 | 4 | **Comparador header** — 3 líneas en móvil (título + counter + 2 botones) | `index.html:1517-1565` (HTML/CSS `.cmp-header`) | Mobile: flex-wrap + gap reducido; botones `btn-mini` |
-| 5 | **LaLiga header** — 3 filas (título, split-switch, tabs) = espacio excesivo | `index.html:1723-1739` (CSS `.laliga-head`) | Unir split-switch + tabs en un tablist scrollable único en móvil |
-| 6 | **✅ Telegram banner** — podía tapar contenido y no se podía descartar | `index.html` (CSS/markup `.tg-banner`) | Implementado: botón `×` accesible; se puede descartar de forma persistente y el banner se mantiene en el flujo del documento, sin tapar la navbar |
+| 5 | **✅ LaLiga tabs** — el scroll lateral tenía poco ancho disponible junto al selector General/Casa/Visitante | `index.html` (CSS `.laliga-head`) | Implementado: título, selector y pestañas en filas separadas; las pestañas ocupan todo el ancho disponible y conservan el scroll lateral |
+| 6 | **✅ Telegram banner** — podía tapar contenido y no se podía descartar | `index.html` (CSS/markup `.tg-banner`) | Implementado: botón `×` accesible; se oculta solo hasta refrescar la página y permanece en el flujo para no tapar contenido ni la navbar |
 
 ### P2 — Pulido (medium impact)
 
@@ -72,8 +72,8 @@ P3.11 (Meta) ──────────────────────�
 | Modal jugador | 390px | Modal 100% visible, sin recorte lateral; close button accesible |
 | Mercado filtros | 390px | Buscador full-width; selects apilados; preset pills 1 línea |
 | Comparador | 390px | Header ≤ 2 líneas; tabla scroll horizontal con métrica sticky |
-| LaLiga | 390px | Header ≤ 2 filas; tabs scrollables; split-switch integrado |
-| Telegram | 390px | Banner no tapa contenido, aparece tras scroll y se puede descartar con `×` |
+| LaLiga | 390px | Pestañas debajo de General/Casa/Visitante; scroll lateral ocupa el ancho disponible |
+| Telegram | 390px | Banner no tapa contenido, se puede descartar con `×` y reaparece al refrescar |
 | Calculadora | 390px | Secciones colapsables; formulario más compacto |
 | Meta tag | — | Sin warning en consola |
 

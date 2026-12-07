@@ -2459,10 +2459,10 @@ tr.fuerte td { font-weight: 600; }
   .cmp-toolbar { gap: 6px; }
   .cmp-quick-add { flex: 1 1 100%; min-width: 0; }
 
-  /* P1.5: Cabecera de LaLiga en 2 filas con pestañas scrollables */
+  /* P1.5: Pestañas de LaLiga debajo del selector de clasificación */
   .laliga-head {
-    grid-template-columns: auto minmax(0, 1fr);
-    grid-template-areas: "title title" "split tabs";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "split" "tabs";
     gap: 8px;
   }
   .laliga-head .listado-title-wrap { grid-area: title; justify-self: start; }
@@ -2470,6 +2470,8 @@ tr.fuerte td { font-weight: 600; }
   .laliga-head .laliga-tabs {
     grid-area: tabs;
     justify-self: stretch;
+    width: 100%;
+    min-width: 0;
     overflow-x: auto;
     scrollbar-width: none;
     scroll-snap-type: x proximity;
@@ -2533,7 +2535,7 @@ tr.fuerte td { font-weight: 600; }
           <button type="button" class="split-btn" id="calc-mode-clausula" aria-pressed="false">Clausulazos</button>
         </div>
         <div class="section-head-actions">
-          <button type="button" class="btn-mini" id="b-ejemplo">Cargar ejemplo</button>
+          <button type="button" class="btn-mini" id="b-ejemplo">Ejemplo</button>
           <button type="button" class="btn-mini" id="b-limpiar">Limpiar</button>
         </div>
       </div>
@@ -3308,7 +3310,7 @@ const WIZARD_STEPS = [
   {
     titulo: '3. Calcula Cesiones y Clausulazos',
     texto: 'Alterna entre Cesiones (compensación y coste de recuperación) y Clausulazos (sobrecoste, días para amortizar y nueva cláusula tras blindar).',
-    tip: 'Elige un jugador para rellenar su precio y subida diaria automáticamente, o pulsa «Cargar ejemplo».',
+    tip: 'Elige un jugador para rellenar su precio y subida diaria automáticamente, o pulsa «Ejemplo».',
     target: 'calc-mode-switch',
     view: 'calculadora',
     side: 'right'
@@ -6650,20 +6652,9 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!banner) return;
     var mq = window.matchMedia('(max-width: 979px)');
     var dismissButton = document.getElementById('tg-banner-dismiss');
-    var dismissedKey = 'clausulamesta:telegram-banner-dismissed';
-    try {
-      banner.hidden = localStorage.getItem(dismissedKey) === '1';
-    } catch (error) {
-      banner.hidden = false;
-    }
     if (dismissButton) {
       dismissButton.addEventListener('click', function () {
         banner.hidden = true;
-        try {
-          localStorage.setItem(dismissedKey, '1');
-        } catch (error) {
-          // Keep the banner dismissed for the current page when storage is unavailable.
-        }
       });
     }
     var raf = 0;
