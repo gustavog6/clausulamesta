@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:25:09.780Z",
+  "updated_at": "2026-12-08T11:43:45.163Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-09T19:00Z",
     "datesParam": "20261209-20261209",
-    "updatedAt": "2026-12-08T01:25:09.777Z",
+    "updatedAt": "2026-12-08T11:43:45.160Z",
     "matches": [
       {
         "id": "401882849",
@@ -2416,7 +2416,7 @@
         "goals": 7,
         "assists": 1,
         "saves": 0,
-        "appearances": 10
+        "appearances": 11
       },
       {
         "espnId": "207236",
@@ -2515,6 +2515,18 @@
         "appearances": 16
       },
       {
+        "espnId": "365821",
+        "name": "Isaac Romero",
+        "team": "Sevilla",
+        "teamAbbr": "SEV",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "position": "DEL",
+        "goals": 5,
+        "assists": 2,
+        "saves": 0,
+        "appearances": 13
+      },
+      {
         "espnId": "267591",
         "name": "Roger Brugué",
         "team": "Levante",
@@ -2561,18 +2573,6 @@
         "assists": 5,
         "saves": 0,
         "appearances": 15
-      },
-      {
-        "espnId": "365821",
-        "name": "Isaac Romero",
-        "team": "Sevilla",
-        "teamAbbr": "SEV",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "position": "DEL",
-        "goals": 4,
-        "assists": 2,
-        "saves": 0,
-        "appearances": 12
       }
     ],
     "assists": [
@@ -2829,6 +2829,30 @@
         "appearances": 16
       },
       {
+        "espnId": "288900",
+        "name": "Felix Correia",
+        "team": "Sevilla",
+        "teamAbbr": "SEV",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "position": "DEL",
+        "goals": 3,
+        "assists": 3,
+        "saves": 0,
+        "appearances": 11
+      },
+      {
+        "espnId": "277307",
+        "name": "Youssouf Fofana",
+        "team": "Sevilla",
+        "teamAbbr": "SEV",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "position": "MED",
+        "goals": 3,
+        "assists": 3,
+        "saves": 0,
+        "appearances": 12
+      },
+      {
         "espnId": "214412",
         "name": "Iñaki Williams",
         "team": "Athletic",
@@ -2851,30 +2875,6 @@
         "assists": 3,
         "saves": 0,
         "appearances": 16
-      },
-      {
-        "espnId": "277307",
-        "name": "Youssouf Fofana",
-        "team": "Sevilla",
-        "teamAbbr": "SEV",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "position": "MED",
-        "goals": 2,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 11
-      },
-      {
-        "espnId": "252107",
-        "name": "Vinícius Júnior",
-        "team": "Real Madrid",
-        "teamAbbr": "RMA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "position": "DEL",
-        "goals": 2,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 12
       }
     ],
     "saves": [
@@ -2939,6 +2939,18 @@
         "appearances": 15
       },
       {
+        "espnId": "240624",
+        "name": "Alfonso Herrero",
+        "team": "Málaga",
+        "teamAbbr": "MCF",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 53,
+        "appearances": 15
+      },
+      {
         "espnId": "217319",
         "name": "Álex Remiro",
         "team": "Real Sociedad",
@@ -2949,18 +2961,6 @@
         "assists": 0,
         "saves": 52,
         "appearances": 15
-      },
-      {
-        "espnId": "240624",
-        "name": "Alfonso Herrero",
-        "team": "Málaga",
-        "teamAbbr": "MCF",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 50,
-        "appearances": 14
       },
       {
         "espnId": "196339",
@@ -2987,6 +2987,18 @@
         "appearances": 15
       },
       {
+        "espnId": "159135",
+        "name": "Odisseas Vlachodimos",
+        "team": "Sevilla",
+        "teamAbbr": "SEV",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 44,
+        "appearances": 15
+      },
+      {
         "espnId": "200910",
         "name": "Antonio Sivera",
         "team": "Alavés",
@@ -2997,18 +3009,6 @@
         "assists": 1,
         "saves": 44,
         "appearances": 15
-      },
-      {
-        "espnId": "159135",
-        "name": "Odisseas Vlachodimos",
-        "team": "Sevilla",
-        "teamAbbr": "SEV",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 43,
-        "appearances": 14
       },
       {
         "espnId": "149622",
@@ -4188,8 +4188,8 @@
     "sevilla::odisseas vlachodimos": {
       "goals": 0,
       "assists": 0,
-      "saves": 43,
-      "appearances": 14,
+      "saves": 44,
+      "appearances": 15,
       "minutes": 1350,
       "starts": 15
     },
@@ -4212,10 +4212,10 @@
       "appearances": 0
     },
     "sevilla::gabriel suazo": {
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1347,
       "starts": 15
     },
@@ -4229,9 +4229,9 @@
     },
     "sevilla::juan iglesias": {
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1326,
       "starts": 15
     },
@@ -4239,7 +4239,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 363,
       "starts": 5
     },
@@ -4247,15 +4247,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1126,
       "starts": 12
     },
     "sevilla::enrique salas": {
       "goals": 2,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1168,
       "starts": 13
     },
@@ -4291,23 +4291,23 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 426,
       "starts": 4
     },
     "sevilla::ruben vargas": {
-      "goals": 1,
+      "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 395,
       "starts": 5
     },
     "sevilla::youssouf fofana": {
-      "goals": 2,
+      "goals": 3,
       "assists": 3,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 978,
       "starts": 11
     },
@@ -4315,7 +4315,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1310,
       "starts": 15
     },
@@ -4355,9 +4355,9 @@
     },
     "sevilla::chidera ejuke": {
       "goals": 1,
-      "assists": 0,
+      "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 513,
       "starts": 3
     },
@@ -4371,9 +4371,9 @@
     },
     "sevilla::felix correia": {
       "goals": 3,
-      "assists": 2,
+      "assists": 3,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 815,
       "starts": 11
     },
@@ -4381,31 +4381,31 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 619,
       "starts": 6
     },
     "sevilla::lucas stassin": {
       "goals": 1,
-      "assists": 1,
+      "assists": 2,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 667,
       "starts": 8
     },
     "sevilla::peque": {
-      "goals": 1,
+      "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 250,
       "starts": 3
     },
     "sevilla::isaac romero": {
-      "goals": 4,
+      "goals": 5,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 480,
       "starts": 5
     },
@@ -7850,8 +7850,8 @@
     "malaga::alfonso herrero": {
       "goals": 0,
       "assists": 0,
-      "saves": 50,
-      "appearances": 14,
+      "saves": 53,
+      "appearances": 15,
       "minutes": 1350,
       "starts": 15
     },
@@ -7871,7 +7871,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 614,
       "starts": 7
     },
@@ -7895,7 +7895,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 115,
       "starts": 1
     },
@@ -7911,7 +7911,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1136,
       "starts": 13
     },
@@ -7919,7 +7919,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 795,
       "starts": 9
     },
@@ -7927,7 +7927,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 2,
+      "appearances": 3,
       "minutes": 270,
       "starts": 3
     },
@@ -7957,7 +7957,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 283,
       "starts": 3
     },
@@ -7965,7 +7965,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 698,
       "starts": 7
     },
@@ -7973,7 +7973,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 159,
       "starts": 2
     },
@@ -7981,7 +7981,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 466,
       "starts": 3
     },
@@ -7997,7 +7997,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 884,
       "starts": 10
     },
@@ -8013,7 +8013,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 618,
       "starts": 8
     },
@@ -8033,7 +8033,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 673,
       "starts": 9
     },
@@ -8049,7 +8049,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1211,
       "starts": 13
     },
@@ -8073,7 +8073,7 @@
       "goals": 7,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 730,
       "starts": 7
     },
@@ -8081,7 +8081,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1025,
       "starts": 10
     },
