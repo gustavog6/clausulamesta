@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T09:36:13.807Z",
+  "updated_at": "2026-12-08T01:25:09.780Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -459,24 +459,24 @@
       "abbr": "SEV",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "general": {
-        "pj": 14,
-        "pts": 22,
-        "v": 6,
+        "pj": 15,
+        "pts": 25,
+        "v": 7,
         "e": 4,
         "d": 4,
-        "gf": 22,
-        "gc": 22,
-        "dg": 0
+        "gf": 28,
+        "gc": 23,
+        "dg": 5
       },
       "home": {
-        "pj": 7,
-        "pts": 11,
-        "v": 3,
+        "pj": 8,
+        "pts": 14,
+        "v": 4,
         "e": 2,
         "d": 2,
-        "gf": 8,
-        "gc": 8,
-        "dg": 0
+        "gf": 14,
+        "gc": 9,
+        "dg": 5
       },
       "away": {
         "pj": 7,
@@ -489,14 +489,6 @@
         "dg": 0
       },
       "form": [
-        {
-          "date": "2026-10-26T20:00Z",
-          "res": "V",
-          "loc": "L",
-          "opp": "Osasuna",
-          "oppAbbr": "OSA",
-          "score": "2-0"
-        },
         {
           "date": "2026-11-01T13:00Z",
           "res": "D",
@@ -528,15 +520,17 @@
           "opp": "Real Sociedad",
           "oppAbbr": "RSO",
           "score": "4-2"
+        },
+        {
+          "date": "2026-12-07T20:00Z",
+          "res": "V",
+          "loc": "L",
+          "opp": "Málaga",
+          "oppAbbr": "MCF",
+          "score": "6-1"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-07T20:00Z",
-          "loc": "L",
-          "opp": "Málaga",
-          "oppAbbr": "MCF"
-        },
         {
           "date": "2026-12-11T20:00Z",
           "loc": "V",
@@ -560,6 +554,12 @@
           "loc": "L",
           "opp": "Celta",
           "oppAbbr": "CEL"
+        },
+        {
+          "date": "2027-01-17T20:00Z",
+          "loc": "V",
+          "opp": "Rayo Vallecano",
+          "oppAbbr": "RAY"
         }
       ]
     },
@@ -2139,14 +2139,14 @@
       "abbr": "MCF",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
       "general": {
-        "pj": 14,
+        "pj": 15,
         "pts": 5,
         "v": 0,
         "e": 5,
-        "d": 9,
-        "gf": 12,
-        "gc": 28,
-        "dg": -16
+        "d": 10,
+        "gf": 13,
+        "gc": 34,
+        "dg": -21
       },
       "home": {
         "pj": 7,
@@ -2159,24 +2159,16 @@
         "dg": -7
       },
       "away": {
-        "pj": 7,
+        "pj": 8,
         "pts": 2,
         "v": 0,
         "e": 2,
-        "d": 5,
-        "gf": 3,
-        "gc": 12,
-        "dg": -9
+        "d": 6,
+        "gf": 4,
+        "gc": 18,
+        "dg": -14
       },
       "form": [
-        {
-          "date": "2026-10-23T19:00Z",
-          "res": "E",
-          "loc": "V",
-          "opp": "Alavés",
-          "oppAbbr": "ALA",
-          "score": "1-1"
-        },
         {
           "date": "2026-10-31T17:30Z",
           "res": "D",
@@ -2208,15 +2200,17 @@
           "opp": "Athletic",
           "oppAbbr": "ATH",
           "score": "3-4"
+        },
+        {
+          "date": "2026-12-07T20:00Z",
+          "res": "D",
+          "loc": "V",
+          "opp": "Sevilla",
+          "oppAbbr": "SEV",
+          "score": "1-6"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-07T20:00Z",
-          "loc": "V",
-          "opp": "Sevilla",
-          "oppAbbr": "SEV"
-        },
         {
           "date": "2026-12-12T17:30Z",
           "loc": "L",
@@ -2240,222 +2234,39 @@
           "loc": "V",
           "opp": "Valencia",
           "oppAbbr": "VAL"
+        },
+        {
+          "date": "2027-01-17T20:00Z",
+          "loc": "L",
+          "opp": "Real Madrid",
+          "oppAbbr": "RMA"
         }
       ]
     }
   ],
   "matchday": {
-    "firstKickoffUtc": "2026-12-04T20:00Z",
-    "datesParam": "20261204-20261207",
-    "updatedAt": "2026-12-07T09:36:13.804Z",
+    "firstKickoffUtc": "2026-12-09T19:00Z",
+    "datesParam": "20261209-20261209",
+    "updatedAt": "2026-12-08T01:25:09.777Z",
     "matches": [
       {
-        "id": "401882786",
-        "date": "2026-12-04T20:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+12'",
-        "home": {
-          "id": "96",
-          "team": "Alavés",
-          "abbr": "ALA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": 2
-        },
-        "away": {
-          "id": "88",
-          "team": "Espanyol",
-          "abbr": "ESP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "score": 2
-        }
-      },
-      {
-        "id": "401882780",
-        "date": "2026-12-05T13:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+6'",
-        "home": {
-          "id": "87",
-          "team": "Racing",
-          "abbr": "RAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "score": 1
-        },
-        "away": {
-          "id": "90",
-          "team": "Deportivo",
-          "abbr": "DEP",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "score": 2
-        }
-      },
-      {
-        "id": "401882779",
-        "date": "2026-12-05T15:15Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+8'",
+        "id": "401882849",
+        "date": "2026-12-09T19:00Z",
+        "state": "pre",
+        "statusDetail": "12/9 - 2:00 PM EST",
+        "clock": "0'",
         "home": {
           "id": "101",
           "team": "Rayo Vallecano",
           "abbr": "RAY",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": 2
+          "score": null
         },
         "away": {
-          "id": "1538",
-          "team": "Levante",
-          "abbr": "LEV",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": 1
-        }
-      },
-      {
-        "id": "401882777",
-        "date": "2026-12-05T17:30Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+5'",
-        "home": {
-          "id": "102",
-          "team": "Villarreal",
-          "abbr": "VIL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": 3
-        },
-        "away": {
-          "id": "89",
-          "team": "Real Sociedad",
-          "abbr": "RSO",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": 1
-        }
-      },
-      {
-        "id": "401882783",
-        "date": "2026-12-05T20:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+4'",
-        "home": {
-          "id": "83",
-          "team": "Barcelona",
-          "abbr": "BAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "score": 4
-        },
-        "away": {
-          "id": "85",
-          "team": "Celta",
-          "abbr": "CEL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "score": 1
-        }
-      },
-      {
-        "id": "401882781",
-        "date": "2026-12-06T13:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+4'",
-        "home": {
-          "id": "97",
-          "team": "Osasuna",
-          "abbr": "OSA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": 2
-        },
-        "away": {
-          "id": "3751",
-          "team": "Elche",
-          "abbr": "ELC",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": 0
-        }
-      },
-      {
-        "id": "401882785",
-        "date": "2026-12-06T15:15Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+5'",
-        "home": {
           "id": "93",
           "team": "Athletic",
           "abbr": "ATH",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "score": 1
-        },
-        "away": {
-          "id": "86",
-          "team": "Real Madrid",
-          "abbr": "RMA",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "score": 1
-        }
-      },
-      {
-        "id": "401882782",
-        "date": "2026-12-06T17:30Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+6'",
-        "home": {
-          "id": "2922",
-          "team": "Getafe",
-          "abbr": "GET",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "score": 0
-        },
-        "away": {
-          "id": "94",
-          "team": "Valencia",
-          "abbr": "VAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": 3
-        }
-      },
-      {
-        "id": "401882784",
-        "date": "2026-12-06T20:00Z",
-        "state": "post",
-        "statusDetail": "FT",
-        "clock": "90'+10'",
-        "home": {
-          "id": "1068",
-          "team": "Atlético",
-          "abbr": "ATM",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": 5
-        },
-        "away": {
-          "id": "244",
-          "team": "Betis",
-          "abbr": "BET",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "score": 6
-        }
-      },
-      {
-        "id": "401882778",
-        "date": "2026-12-07T20:00Z",
-        "state": "pre",
-        "statusDetail": "12/7 - 3:00 PM EST",
-        "clock": "0'",
-        "home": {
-          "id": "243",
-          "team": "Sevilla",
-          "abbr": "SEV",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": null
-        },
-        "away": {
-          "id": "99",
-          "team": "Málaga",
-          "abbr": "MCF",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
           "score": null
         }
       }
@@ -4379,8 +4190,8 @@
       "assists": 0,
       "saves": 43,
       "appearances": 14,
-      "minutes": 1260,
-      "starts": 14
+      "minutes": 1350,
+      "starts": 15
     },
     "sevilla::fran gonzalez": {
       "goals": 0,
@@ -4405,8 +4216,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1257,
-      "starts": 14
+      "minutes": 1347,
+      "starts": 15
     },
     "sevilla::jose angel carmona": {
       "goals": 0,
@@ -4421,15 +4232,15 @@
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1242,
-      "starts": 14
+      "minutes": 1326,
+      "starts": 15
     },
     "sevilla::arouna sangante": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 6,
-      "minutes": 357,
+      "minutes": 363,
       "starts": 5
     },
     "sevilla::andres castrin": {
@@ -4437,16 +4248,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1036,
-      "starts": 11
+      "minutes": 1126,
+      "starts": 12
     },
     "sevilla::enrique salas": {
       "goals": 2,
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 1078,
-      "starts": 12
+      "minutes": 1168,
+      "starts": 13
     },
     "sevilla::julio diaz": {
       "goals": 0,
@@ -4481,32 +4292,32 @@
       "assists": 1,
       "saves": 0,
       "appearances": 9,
-      "minutes": 336,
-      "starts": 3
+      "minutes": 426,
+      "starts": 4
     },
     "sevilla::ruben vargas": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 7,
-      "minutes": 321,
-      "starts": 4
+      "minutes": 395,
+      "starts": 5
     },
     "sevilla::youssouf fofana": {
       "goals": 2,
       "assists": 3,
       "saves": 0,
       "appearances": 11,
-      "minutes": 888,
-      "starts": 10
+      "minutes": 978,
+      "starts": 11
     },
     "sevilla::lucien agoume": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1236,
-      "starts": 14
+      "minutes": 1310,
+      "starts": 15
     },
     "sevilla::manu bueno": {
       "goals": 1,
@@ -4547,7 +4358,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 488,
+      "minutes": 513,
       "starts": 3
     },
     "sevilla::alfonso gonzalez": {
@@ -4563,15 +4374,15 @@
       "assists": 2,
       "saves": 0,
       "appearances": 10,
-      "minutes": 750,
-      "starts": 10
+      "minutes": 815,
+      "starts": 11
     },
     "sevilla::robbie ure": {
       "goals": 1,
       "assists": 2,
       "saves": 0,
       "appearances": 13,
-      "minutes": 603,
+      "minutes": 619,
       "starts": 6
     },
     "sevilla::lucas stassin": {
@@ -4579,15 +4390,15 @@
       "assists": 1,
       "saves": 0,
       "appearances": 9,
-      "minutes": 602,
-      "starts": 7
+      "minutes": 667,
+      "starts": 8
     },
     "sevilla::peque": {
       "goals": 1,
       "assists": 1,
       "saves": 0,
       "appearances": 6,
-      "minutes": 234,
+      "minutes": 250,
       "starts": 3
     },
     "sevilla::isaac romero": {
@@ -4595,7 +4406,7 @@
       "assists": 2,
       "saves": 0,
       "appearances": 12,
-      "minutes": 455,
+      "minutes": 480,
       "starts": 5
     },
     "sevilla::ibrahima sow": {
@@ -8041,8 +7852,8 @@
       "assists": 0,
       "saves": 50,
       "appearances": 14,
-      "minutes": 1260,
-      "starts": 14
+      "minutes": 1350,
+      "starts": 15
     },
     "malaga::carlos lopez": {
       "goals": 0,
@@ -8061,7 +7872,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 11,
-      "minutes": 580,
+      "minutes": 614,
       "starts": 7
     },
     "malaga::einar galilea": {
@@ -8085,7 +7896,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 3,
-      "minutes": 105,
+      "minutes": 115,
       "starts": 1
     },
     "malaga::alex pastor": {
@@ -8101,24 +7912,24 @@
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 1080,
-      "starts": 12
+      "minutes": 1136,
+      "starts": 13
     },
     "malaga::carlos puga": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 715,
-      "starts": 8
+      "minutes": 795,
+      "starts": 9
     },
     "malaga::diego murillo": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 2,
-      "minutes": 180,
-      "starts": 2
+      "minutes": 270,
+      "starts": 3
     },
     "malaga::oscar gonzalez": {
       "goals": 0,
@@ -8147,7 +7958,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 9,
-      "minutes": 263,
+      "minutes": 283,
       "starts": 3
     },
     "malaga::pablo martinez": {
@@ -8155,23 +7966,23 @@
       "assists": 2,
       "saves": 0,
       "appearances": 10,
-      "minutes": 608,
-      "starts": 6
+      "minutes": 698,
+      "starts": 7
     },
     "malaga::jens cajuste": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 4,
-      "minutes": 89,
-      "starts": 1
+      "minutes": 159,
+      "starts": 2
     },
     "malaga::ramon enriquez": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 432,
+      "minutes": 466,
       "starts": 3
     },
     "malaga::carlos dotor": {
@@ -8187,7 +7998,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 864,
+      "minutes": 884,
       "starts": 10
     },
     "malaga::rafa rodriguez": {
@@ -8203,8 +8014,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 9,
-      "minutes": 548,
-      "starts": 7
+      "minutes": 618,
+      "starts": 8
     },
     "malaga::aaron moloney": {
       "goals": 0,
@@ -8223,8 +8034,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 617,
-      "starts": 8
+      "minutes": 673,
+      "starts": 9
     },
     "malaga::eneko jauregui": {
       "goals": 0,
@@ -8239,8 +8050,8 @@
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1121,
-      "starts": 12
+      "minutes": 1211,
+      "starts": 13
     },
     "malaga::julen lobete": {
       "goals": 0,
@@ -8263,16 +8074,16 @@
       "assists": 1,
       "saves": 0,
       "appearances": 10,
-      "minutes": 640,
-      "starts": 6
+      "minutes": 730,
+      "starts": 7
     },
     "malaga::chupete": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 935,
-      "starts": 9
+      "minutes": 1025,
+      "starts": 10
     },
     "malaga::juani": {
       "goals": 0,
