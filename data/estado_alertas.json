@@ -1,6 +1,7 @@
 {
   "notifications": {
-    "match:401882778:started": "2026-12-07T21:28:56.697Z"
+    "match:401882778:started": "2026-12-07T21:28:56.697Z",
+    "matchday:401882786:finished": "2026-12-08T07:15:24.883Z"
   },
   "matchday_snapshots": [
     {
