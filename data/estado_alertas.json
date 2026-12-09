@@ -1,7 +1,9 @@
 {
   "notifications": {
     "match:401882778:started": "2026-12-07T21:28:56.697Z",
-    "matchday:401882786:finished": "2026-12-08T07:15:24.883Z"
+    "matchday:401882786:finished": "2026-12-08T07:15:24.883Z",
+    "match:401882849:closed": "2026-12-09T23:09:38.737Z",
+    "matchday:401882849:finished": "2026-12-09T23:09:38.737Z"
   },
   "matchday_snapshots": [
     {
@@ -116,6 +118,23 @@
           },
           "away": {
             "team": "Málaga"
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882849",
+      "captured_at": "2026-12-09T23:09:38.737Z",
+      "matches": [
+        {
+          "id": "401882849",
+          "date": "2026-12-09T19:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Rayo Vallecano"
+          },
+          "away": {
+            "team": "Athletic"
           }
         }
       ]
