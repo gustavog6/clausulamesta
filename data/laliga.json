@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:11:49.048Z",
+  "updated_at": "2026-12-12T05:15:19.970Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -459,10 +459,10 @@
       "abbr": "SEV",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "general": {
-        "pj": 15,
-        "pts": 25,
+        "pj": 16,
+        "pts": 26,
         "v": 7,
-        "e": 4,
+        "e": 5,
         "d": 4,
         "gf": 28,
         "gc": 23,
@@ -479,24 +479,16 @@
         "dg": 5
       },
       "away": {
-        "pj": 7,
-        "pts": 11,
+        "pj": 8,
+        "pts": 12,
         "v": 3,
-        "e": 2,
+        "e": 3,
         "d": 2,
         "gf": 14,
         "gc": 14,
         "dg": 0
       },
       "form": [
-        {
-          "date": "2026-11-01T13:00Z",
-          "res": "D",
-          "loc": "V",
-          "opp": "Getafe",
-          "oppAbbr": "GET",
-          "score": "1-3"
-        },
         {
           "date": "2026-11-06T20:00Z",
           "res": "E",
@@ -528,15 +520,17 @@
           "opp": "Málaga",
           "oppAbbr": "MCF",
           "score": "6-1"
+        },
+        {
+          "date": "2026-12-11T20:00Z",
+          "res": "E",
+          "loc": "V",
+          "opp": "Elche",
+          "oppAbbr": "ELC",
+          "score": "0-0"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-11T20:00Z",
-          "loc": "V",
-          "opp": "Elche",
-          "oppAbbr": "ELC"
-        },
         {
           "date": "2026-12-19T13:00Z",
           "loc": "L",
@@ -560,6 +554,12 @@
           "loc": "V",
           "opp": "Rayo Vallecano",
           "oppAbbr": "RAY"
+        },
+        {
+          "date": "2027-01-24T20:00Z",
+          "loc": "V",
+          "opp": "Valencia",
+          "oppAbbr": "VAL"
         }
       ]
     },
@@ -2027,20 +2027,20 @@
       "abbr": "ELC",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
       "general": {
-        "pj": 15,
-        "pts": 11,
+        "pj": 16,
+        "pts": 12,
         "v": 2,
-        "e": 5,
+        "e": 6,
         "d": 8,
         "gf": 17,
         "gc": 26,
         "dg": -9
       },
       "home": {
-        "pj": 7,
-        "pts": 1,
+        "pj": 8,
+        "pts": 2,
         "v": 0,
-        "e": 1,
+        "e": 2,
         "d": 6,
         "gf": 6,
         "gc": 17,
@@ -2057,14 +2057,6 @@
         "dg": 2
       },
       "form": [
-        {
-          "date": "2026-11-01T17:30Z",
-          "res": "D",
-          "loc": "L",
-          "opp": "Valencia",
-          "oppAbbr": "VAL",
-          "score": "0-1"
-        },
         {
           "date": "2026-11-08T13:00Z",
           "res": "D",
@@ -2096,15 +2088,17 @@
           "opp": "Osasuna",
           "oppAbbr": "OSA",
           "score": "0-2"
+        },
+        {
+          "date": "2026-12-11T20:00Z",
+          "res": "E",
+          "loc": "L",
+          "opp": "Sevilla",
+          "oppAbbr": "SEV",
+          "score": "0-0"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-11T20:00Z",
-          "loc": "L",
-          "opp": "Sevilla",
-          "oppAbbr": "SEV"
-        },
         {
           "date": "2026-12-20T17:30Z",
           "loc": "V",
@@ -2128,6 +2122,12 @@
           "loc": "V",
           "opp": "Barcelona",
           "oppAbbr": "BAR"
+        },
+        {
+          "date": "2027-01-24T20:00Z",
+          "loc": "L",
+          "opp": "Rayo Vallecano",
+          "oppAbbr": "RAY"
         }
       ]
     },
@@ -2247,27 +2247,27 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-11T20:00Z",
     "datesParam": "20261211-20261214",
-    "updatedAt": "2026-12-11T16:11:49.044Z",
+    "updatedAt": "2026-12-12T05:15:19.967Z",
     "matches": [
       {
         "id": "401882773",
         "date": "2026-12-11T20:00Z",
-        "state": "pre",
-        "statusDetail": "12/11 - 3:00 PM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+4'",
         "home": {
           "id": "3751",
           "team": "Elche",
           "abbr": "ELC",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "score": null
+          "score": 0
         },
         "away": {
           "id": "243",
           "team": "Sevilla",
           "abbr": "SEV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "score": null
+          "score": 0
         }
       },
       {
@@ -4379,8 +4379,8 @@
       "assists": 0,
       "saves": 44,
       "appearances": 15,
-      "minutes": 1350,
-      "starts": 15
+      "minutes": 1440,
+      "starts": 16
     },
     "sevilla::fran gonzalez": {
       "goals": 0,
@@ -4405,8 +4405,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1347,
-      "starts": 15
+      "minutes": 1437,
+      "starts": 16
     },
     "sevilla::jose angel carmona": {
       "goals": 0,
@@ -4421,8 +4421,8 @@
       "assists": 2,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1326,
-      "starts": 15
+      "minutes": 1416,
+      "starts": 16
     },
     "sevilla::arouna sangante": {
       "goals": 0,
@@ -4437,16 +4437,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1126,
-      "starts": 12
+      "minutes": 1216,
+      "starts": 13
     },
     "sevilla::enrique salas": {
       "goals": 2,
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1168,
-      "starts": 13
+      "minutes": 1258,
+      "starts": 14
     },
     "sevilla::julio diaz": {
       "goals": 0,
@@ -4473,7 +4473,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 10,
-      "minutes": 475,
+      "minutes": 493,
       "starts": 7
     },
     "sevilla::giorgi kochorashvili": {
@@ -4481,32 +4481,32 @@
       "assists": 1,
       "saves": 0,
       "appearances": 10,
-      "minutes": 426,
-      "starts": 4
+      "minutes": 498,
+      "starts": 5
     },
     "sevilla::ruben vargas": {
       "goals": 3,
       "assists": 0,
       "saves": 0,
       "appearances": 8,
-      "minutes": 395,
-      "starts": 5
+      "minutes": 468,
+      "starts": 6
     },
     "sevilla::youssouf fofana": {
       "goals": 3,
       "assists": 3,
       "saves": 0,
       "appearances": 12,
-      "minutes": 978,
-      "starts": 11
+      "minutes": 1068,
+      "starts": 12
     },
     "sevilla::lucien agoume": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1310,
-      "starts": 15
+      "minutes": 1400,
+      "starts": 16
     },
     "sevilla::manu bueno": {
       "goals": 1,
@@ -4547,7 +4547,7 @@
       "assists": 2,
       "saves": 0,
       "appearances": 13,
-      "minutes": 513,
+      "minutes": 530,
       "starts": 3
     },
     "sevilla::alfonso gonzalez": {
@@ -4563,8 +4563,8 @@
       "assists": 3,
       "saves": 0,
       "appearances": 11,
-      "minutes": 815,
-      "starts": 11
+      "minutes": 897,
+      "starts": 12
     },
     "sevilla::robbie ure": {
       "goals": 1,
@@ -4579,15 +4579,15 @@
       "assists": 2,
       "saves": 0,
       "appearances": 10,
-      "minutes": 667,
-      "starts": 8
+      "minutes": 728,
+      "starts": 9
     },
     "sevilla::peque": {
       "goals": 2,
       "assists": 1,
       "saves": 0,
       "appearances": 7,
-      "minutes": 250,
+      "minutes": 258,
       "starts": 3
     },
     "sevilla::isaac romero": {
@@ -4595,7 +4595,7 @@
       "assists": 2,
       "saves": 0,
       "appearances": 13,
-      "minutes": 480,
+      "minutes": 509,
       "starts": 5
     },
     "sevilla::ibrahima sow": {
@@ -7807,8 +7807,8 @@
       "assists": 0,
       "saves": 41,
       "appearances": 15,
-      "minutes": 1350,
-      "starts": 15
+      "minutes": 1440,
+      "starts": 16
     },
     "elche::alejandro iturbe": {
       "goals": 0,
@@ -7821,16 +7821,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 6,
-      "minutes": 211,
-      "starts": 2
+      "minutes": 256,
+      "starts": 3
     },
     "elche::victor chust": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1350,
-      "starts": 15
+      "minutes": 1440,
+      "starts": 16
     },
     "elche::bambo diaby": {
       "goals": 0,
@@ -7857,16 +7857,16 @@
       "assists": 2,
       "saves": 0,
       "appearances": 12,
-      "minutes": 959,
-      "starts": 11
+      "minutes": 1049,
+      "starts": 12
     },
     "elche::buba sangare": {
       "goals": 2,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1051,
-      "starts": 13
+      "minutes": 1124,
+      "starts": 14
     },
     "elche::matia barzic": {
       "goals": 0,
@@ -7889,7 +7889,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 5,
-      "minutes": 46,
+      "minutes": 63,
       "starts": 0
     },
     "elche::gonzalo villar": {
@@ -7897,23 +7897,23 @@
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1094,
-      "starts": 14
+      "minutes": 1152,
+      "starts": 15
     },
     "elche::marc aguado": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 7,
-      "minutes": 382,
-      "starts": 6
+      "minutes": 462,
+      "starts": 7
     },
     "elche::federico redondo": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 915,
+      "minutes": 960,
       "starts": 11
     },
     "elche::facundo buonanotte": {
@@ -7929,15 +7929,15 @@
       "assists": 0,
       "saves": 0,
       "appearances": 11,
-      "minutes": 472,
-      "starts": 5
+      "minutes": 562,
+      "starts": 6
     },
     "elche::javier morcillo": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 984,
+      "minutes": 1016,
       "starts": 11
     },
     "elche::ezequiel ponce": {
@@ -7953,7 +7953,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 5,
-      "minutes": 117,
+      "minutes": 127,
       "starts": 0
     },
     "elche::jose antonio morente": {
@@ -7961,24 +7961,24 @@
       "assists": 3,
       "saves": 0,
       "appearances": 13,
-      "minutes": 552,
-      "starts": 5
+      "minutes": 642,
+      "starts": 6
     },
     "elche::german valera": {
       "goals": 2,
       "assists": 1,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1249,
-      "starts": 15
+      "minutes": 1339,
+      "starts": 16
     },
     "elche::fer nino": {
       "goals": 6,
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1051,
-      "starts": 13
+      "minutes": 1124,
+      "starts": 14
     },
     "elche::lucas cepeda": {
       "goals": 0,
@@ -7999,7 +7999,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 11,
-      "minutes": 393,
+      "minutes": 410,
       "starts": 3
     },
     "elche::adam boayar": {
