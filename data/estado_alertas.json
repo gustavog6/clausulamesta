@@ -3,7 +3,8 @@
     "match:401882778:started": "2026-12-07T21:28:56.697Z",
     "matchday:401882786:finished": "2026-12-08T07:15:24.883Z",
     "match:401882849:closed": "2026-12-09T23:09:38.737Z",
-    "matchday:401882849:finished": "2026-12-09T23:09:38.737Z"
+    "matchday:401882849:finished": "2026-12-09T23:09:38.737Z",
+    "match:401882773:closed": "2026-12-12T01:14:13.569Z"
   },
   "matchday_snapshots": [
     {
@@ -135,6 +136,122 @@
           },
           "away": {
             "team": "Athletic"
+          }
+        }
+      ]
+    },
+    {
+      "id": "401882773",
+      "captured_at": "2026-12-12T01:14:13.569Z",
+      "matches": [
+        {
+          "id": "401882773",
+          "date": "2026-12-11T20:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Elche"
+          },
+          "away": {
+            "team": "Sevilla"
+          }
+        },
+        {
+          "id": "401882771",
+          "date": "2026-12-12T13:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Levante"
+          },
+          "away": {
+            "team": "Alavés"
+          }
+        },
+        {
+          "id": "401882767",
+          "date": "2026-12-12T15:15Z",
+          "state": "pre",
+          "home": {
+            "team": "Villarreal"
+          },
+          "away": {
+            "team": "Rayo Vallecano"
+          }
+        },
+        {
+          "id": "401882770",
+          "date": "2026-12-12T17:30Z",
+          "state": "pre",
+          "home": {
+            "team": "Málaga"
+          },
+          "away": {
+            "team": "Barcelona"
+          }
+        },
+        {
+          "id": "401882775",
+          "date": "2026-12-12T20:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Betis"
+          },
+          "away": {
+            "team": "Racing"
+          }
+        },
+        {
+          "id": "401882776",
+          "date": "2026-12-13T13:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Atlético"
+          },
+          "away": {
+            "team": "Valencia"
+          }
+        },
+        {
+          "id": "401882774",
+          "date": "2026-12-13T15:15Z",
+          "state": "pre",
+          "home": {
+            "team": "Deportivo"
+          },
+          "away": {
+            "team": "Athletic"
+          }
+        },
+        {
+          "id": "401882768",
+          "date": "2026-12-13T17:30Z",
+          "state": "pre",
+          "home": {
+            "team": "Real Sociedad"
+          },
+          "away": {
+            "team": "Getafe"
+          }
+        },
+        {
+          "id": "401882769",
+          "date": "2026-12-13T20:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Real Madrid"
+          },
+          "away": {
+            "team": "Osasuna"
+          }
+        },
+        {
+          "id": "401882772",
+          "date": "2026-12-14T20:00Z",
+          "state": "pre",
+          "home": {
+            "team": "Espanyol"
+          },
+          "away": {
+            "team": "Celta"
           }
         }
       ]
