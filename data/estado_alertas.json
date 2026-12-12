@@ -4,7 +4,8 @@
     "matchday:401882786:finished": "2026-12-08T07:15:24.883Z",
     "match:401882849:closed": "2026-12-09T23:09:38.737Z",
     "matchday:401882849:finished": "2026-12-09T23:09:38.737Z",
-    "match:401882773:closed": "2026-12-12T01:14:13.569Z"
+    "match:401882773:closed": "2026-12-12T01:14:13.569Z",
+    "match:401882775:closed": "2026-12-12T23:45:47.379Z"
   },
   "matchday_snapshots": [
     {
@@ -142,12 +143,12 @@
     },
     {
       "id": "401882773",
-      "captured_at": "2026-12-12T01:14:13.569Z",
+      "captured_at": "2026-12-12T23:45:47.379Z",
       "matches": [
         {
           "id": "401882773",
           "date": "2026-12-11T20:00Z",
-          "state": "pre",
+          "state": "post",
           "home": {
             "team": "Elche"
           },
@@ -158,7 +159,7 @@
         {
           "id": "401882771",
           "date": "2026-12-12T13:00Z",
-          "state": "pre",
+          "state": "post",
           "home": {
             "team": "Levante"
           },
@@ -169,7 +170,7 @@
         {
           "id": "401882767",
           "date": "2026-12-12T15:15Z",
-          "state": "pre",
+          "state": "in",
           "home": {
             "team": "Villarreal"
           },
