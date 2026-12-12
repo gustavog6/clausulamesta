@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:15:19.970Z",
+  "updated_at": "2026-12-12T15:27:56.986Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -907,13 +907,13 @@
       "abbr": "ALA",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
       "general": {
-        "pj": 15,
-        "pts": 20,
+        "pj": 16,
+        "pts": 21,
         "v": 5,
-        "e": 5,
+        "e": 6,
         "d": 5,
-        "gf": 22,
-        "gc": 21,
+        "gf": 25,
+        "gc": 24,
         "dg": 1
       },
       "home": {
@@ -927,24 +927,16 @@
         "dg": 7
       },
       "away": {
-        "pj": 7,
-        "pts": 6,
+        "pj": 8,
+        "pts": 7,
         "v": 1,
-        "e": 3,
+        "e": 4,
         "d": 3,
-        "gf": 6,
-        "gc": 12,
+        "gf": 9,
+        "gc": 15,
         "dg": -6
       },
       "form": [
-        {
-          "date": "2026-10-31T20:00Z",
-          "res": "D",
-          "loc": "V",
-          "opp": "Barcelona",
-          "oppAbbr": "BAR",
-          "score": "1-6"
-        },
         {
           "date": "2026-11-06T20:00Z",
           "res": "E",
@@ -976,15 +968,17 @@
           "opp": "Espanyol",
           "oppAbbr": "ESP",
           "score": "2-2"
+        },
+        {
+          "date": "2026-12-12T13:00Z",
+          "res": "E",
+          "loc": "V",
+          "opp": "Levante",
+          "oppAbbr": "LEV",
+          "score": "3-3"
         }
       ],
       "upcoming": [
-        {
-          "date": "2026-12-12T13:00Z",
-          "loc": "V",
-          "opp": "Levante",
-          "oppAbbr": "LEV"
-        },
         {
           "date": "2026-12-20T17:30Z",
           "loc": "L",
@@ -1008,6 +1002,12 @@
           "loc": "V",
           "opp": "Villarreal",
           "oppAbbr": "VIL"
+        },
+        {
+          "date": "2027-01-24T20:00Z",
+          "loc": "L",
+          "opp": "Barcelona",
+          "oppAbbr": "BAR"
         }
       ]
     },
@@ -1796,8 +1796,120 @@
       ]
     },
     {
-      "id": "2922",
+      "id": "1538",
       "rank": 17,
+      "team": "Levante",
+      "espnName": "Levante",
+      "abbr": "LEV",
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+      "general": {
+        "pj": 16,
+        "pts": 13,
+        "v": 2,
+        "e": 7,
+        "d": 7,
+        "gf": 22,
+        "gc": 30,
+        "dg": -8
+      },
+      "home": {
+        "pj": 8,
+        "pts": 9,
+        "v": 2,
+        "e": 3,
+        "d": 3,
+        "gf": 18,
+        "gc": 19,
+        "dg": -1
+      },
+      "away": {
+        "pj": 8,
+        "pts": 4,
+        "v": 0,
+        "e": 4,
+        "d": 4,
+        "gf": 4,
+        "gc": 11,
+        "dg": -7
+      },
+      "form": [
+        {
+          "date": "2026-11-08T17:30Z",
+          "res": "E",
+          "loc": "V",
+          "opp": "Celta",
+          "oppAbbr": "CEL",
+          "score": "0-0"
+        },
+        {
+          "date": "2026-11-23T20:00Z",
+          "res": "E",
+          "loc": "L",
+          "opp": "Elche",
+          "oppAbbr": "ELC",
+          "score": "1-1"
+        },
+        {
+          "date": "2026-11-27T20:00Z",
+          "res": "D",
+          "loc": "L",
+          "opp": "Racing",
+          "oppAbbr": "RAC",
+          "score": "1-3"
+        },
+        {
+          "date": "2026-12-05T15:15Z",
+          "res": "D",
+          "loc": "V",
+          "opp": "Rayo Vallecano",
+          "oppAbbr": "RAY",
+          "score": "1-2"
+        },
+        {
+          "date": "2026-12-12T13:00Z",
+          "res": "E",
+          "loc": "L",
+          "opp": "Alavés",
+          "oppAbbr": "ALA",
+          "score": "3-3"
+        }
+      ],
+      "upcoming": [
+        {
+          "date": "2026-12-20T17:30Z",
+          "loc": "V",
+          "opp": "Getafe",
+          "oppAbbr": "GET"
+        },
+        {
+          "date": "2027-01-02T15:15Z",
+          "loc": "L",
+          "opp": "Valencia",
+          "oppAbbr": "VAL"
+        },
+        {
+          "date": "2027-01-10T20:00Z",
+          "loc": "V",
+          "opp": "Real Madrid",
+          "oppAbbr": "RMA"
+        },
+        {
+          "date": "2027-01-17T20:00Z",
+          "loc": "L",
+          "opp": "Espanyol",
+          "oppAbbr": "ESP"
+        },
+        {
+          "date": "2027-01-24T20:00Z",
+          "loc": "V",
+          "opp": "Athletic",
+          "oppAbbr": "ATH"
+        }
+      ]
+    },
+    {
+      "id": "2922",
+      "rank": 18,
       "team": "Getafe",
       "espnName": "Getafe",
       "abbr": "GET",
@@ -1904,118 +2016,6 @@
           "loc": "L",
           "opp": "Athletic",
           "oppAbbr": "ATH"
-        }
-      ]
-    },
-    {
-      "id": "1538",
-      "rank": 18,
-      "team": "Levante",
-      "espnName": "Levante",
-      "abbr": "LEV",
-      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-      "general": {
-        "pj": 15,
-        "pts": 12,
-        "v": 2,
-        "e": 6,
-        "d": 7,
-        "gf": 19,
-        "gc": 27,
-        "dg": -8
-      },
-      "home": {
-        "pj": 7,
-        "pts": 8,
-        "v": 2,
-        "e": 2,
-        "d": 3,
-        "gf": 15,
-        "gc": 16,
-        "dg": -1
-      },
-      "away": {
-        "pj": 8,
-        "pts": 4,
-        "v": 0,
-        "e": 4,
-        "d": 4,
-        "gf": 4,
-        "gc": 11,
-        "dg": -7
-      },
-      "form": [
-        {
-          "date": "2026-10-31T13:00Z",
-          "res": "D",
-          "loc": "L",
-          "opp": "Atlético",
-          "oppAbbr": "ATM",
-          "score": "0-2"
-        },
-        {
-          "date": "2026-11-08T17:30Z",
-          "res": "E",
-          "loc": "V",
-          "opp": "Celta",
-          "oppAbbr": "CEL",
-          "score": "0-0"
-        },
-        {
-          "date": "2026-11-23T20:00Z",
-          "res": "E",
-          "loc": "L",
-          "opp": "Elche",
-          "oppAbbr": "ELC",
-          "score": "1-1"
-        },
-        {
-          "date": "2026-11-27T20:00Z",
-          "res": "D",
-          "loc": "L",
-          "opp": "Racing",
-          "oppAbbr": "RAC",
-          "score": "1-3"
-        },
-        {
-          "date": "2026-12-05T15:15Z",
-          "res": "D",
-          "loc": "V",
-          "opp": "Rayo Vallecano",
-          "oppAbbr": "RAY",
-          "score": "1-2"
-        }
-      ],
-      "upcoming": [
-        {
-          "date": "2026-12-12T13:00Z",
-          "loc": "L",
-          "opp": "Alavés",
-          "oppAbbr": "ALA"
-        },
-        {
-          "date": "2026-12-20T17:30Z",
-          "loc": "V",
-          "opp": "Getafe",
-          "oppAbbr": "GET"
-        },
-        {
-          "date": "2027-01-02T15:15Z",
-          "loc": "L",
-          "opp": "Valencia",
-          "oppAbbr": "VAL"
-        },
-        {
-          "date": "2027-01-10T20:00Z",
-          "loc": "V",
-          "opp": "Real Madrid",
-          "oppAbbr": "RMA"
-        },
-        {
-          "date": "2027-01-17T20:00Z",
-          "loc": "L",
-          "opp": "Espanyol",
-          "oppAbbr": "ESP"
         }
       ]
     },
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-11T20:00Z",
     "datesParam": "20261211-20261214",
-    "updatedAt": "2026-12-12T05:15:19.967Z",
+    "updatedAt": "2026-12-12T15:27:56.983Z",
     "matches": [
       {
         "id": "401882773",
@@ -2273,43 +2273,43 @@
       {
         "id": "401882771",
         "date": "2026-12-12T13:00Z",
-        "state": "pre",
-        "statusDetail": "12/12 - 8:00 AM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+15'",
         "home": {
           "id": "1538",
           "team": "Levante",
           "abbr": "LEV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": null
+          "score": 3
         },
         "away": {
           "id": "96",
           "team": "Alavés",
           "abbr": "ALA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "score": null
+          "score": 3
         }
       },
       {
         "id": "401882767",
         "date": "2026-12-12T15:15Z",
-        "state": "pre",
-        "statusDetail": "12/12 - 10:15 AM EST",
-        "clock": "0'",
+        "state": "in",
+        "statusDetail": "3'",
+        "clock": "3'",
         "home": {
           "id": "102",
           "team": "Villarreal",
           "abbr": "VIL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "score": null
+          "score": 0
         },
         "away": {
           "id": "101",
           "team": "Rayo Vallecano",
           "abbr": "RAY",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": null
+          "score": 0
         }
       },
       {
@@ -2665,7 +2665,7 @@
         "goals": 6,
         "assists": 0,
         "saves": 0,
-        "appearances": 15
+        "appearances": 16
       },
       {
         "espnId": "291281",
@@ -2713,7 +2713,7 @@
         "goals": 5,
         "assists": 2,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "267591",
@@ -3039,7 +3039,7 @@
         "goals": 3,
         "assists": 3,
         "saves": 0,
-        "appearances": 11
+        "appearances": 12
       },
       {
         "espnId": "277307",
@@ -3051,7 +3051,7 @@
         "goals": 3,
         "assists": 3,
         "saves": 0,
-        "appearances": 12
+        "appearances": 13
       },
       {
         "espnId": "402479",
@@ -3196,8 +3196,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 44,
-        "appearances": 15
+        "saves": 46,
+        "appearances": 16
       },
       {
         "espnId": "200910",
@@ -3210,6 +3210,18 @@
         "assists": 1,
         "saves": 44,
         "appearances": 15
+      },
+      {
+        "espnId": "173749",
+        "name": "Matías Dituro",
+        "team": "Elche",
+        "teamAbbr": "ELC",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 44,
+        "appearances": 16
       },
       {
         "espnId": "149622",
@@ -3233,18 +3245,6 @@
         "goals": 0,
         "assists": 0,
         "saves": 42,
-        "appearances": 15
-      },
-      {
-        "espnId": "173749",
-        "name": "Matías Dituro",
-        "team": "Elche",
-        "teamAbbr": "ELC",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 41,
         "appearances": 15
       },
       {
@@ -4377,8 +4377,8 @@
     "sevilla::odisseas vlachodimos": {
       "goals": 0,
       "assists": 0,
-      "saves": 44,
-      "appearances": 15,
+      "saves": 46,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -4404,7 +4404,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1437,
       "starts": 16
     },
@@ -4420,7 +4420,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1416,
       "starts": 16
     },
@@ -4436,7 +4436,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1216,
       "starts": 13
     },
@@ -4444,7 +4444,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1258,
       "starts": 14
     },
@@ -4472,7 +4472,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 493,
       "starts": 7
     },
@@ -4480,7 +4480,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 498,
       "starts": 5
     },
@@ -4488,7 +4488,7 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 468,
       "starts": 6
     },
@@ -4496,7 +4496,7 @@
       "goals": 3,
       "assists": 3,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1068,
       "starts": 12
     },
@@ -4504,7 +4504,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1400,
       "starts": 16
     },
@@ -4546,7 +4546,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 530,
       "starts": 3
     },
@@ -4562,7 +4562,7 @@
       "goals": 3,
       "assists": 3,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 897,
       "starts": 12
     },
@@ -4578,7 +4578,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 728,
       "starts": 9
     },
@@ -4586,7 +4586,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 258,
       "starts": 3
     },
@@ -4594,7 +4594,7 @@
       "goals": 5,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 509,
       "starts": 5
     },
@@ -5377,8 +5377,8 @@
       "assists": 1,
       "saves": 44,
       "appearances": 15,
-      "minutes": 1350,
-      "starts": 15
+      "minutes": 1440,
+      "starts": 16
     },
     "alaves::gregoire swiderski": {
       "goals": 0,
@@ -5397,15 +5397,15 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1269,
-      "starts": 14
+      "minutes": 1359,
+      "starts": 15
     },
     "alaves::jonny": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1027,
+      "minutes": 1072,
       "starts": 12
     },
     "alaves::facundo garces": {
@@ -5419,24 +5419,24 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1305,
-      "starts": 15
+      "minutes": 1395,
+      "starts": 16
     },
     "alaves::nicolas valentini": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 9,
-      "minutes": 567,
-      "starts": 6
+      "minutes": 624,
+      "starts": 7
     },
     "alaves::angel perez": {
       "goals": 2,
       "assists": 4,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1012,
-      "starts": 13
+      "minutes": 1102,
+      "starts": 14
     },
     "alaves::carlos ballestero": {
       "goals": 0,
@@ -5449,8 +5449,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 416,
-      "starts": 2
+      "minutes": 461,
+      "starts": 3
     },
     "alaves::xanet olaiz": {
       "goals": 0,
@@ -5479,15 +5479,15 @@
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 716,
-      "starts": 8
+      "minutes": 806,
+      "starts": 9
     },
     "alaves::carles alena": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 8,
-      "minutes": 222,
+      "minutes": 267,
       "starts": 3
     },
     "alaves::carlos protesoni": {
@@ -5503,16 +5503,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 10,
-      "minutes": 342,
-      "starts": 3
+      "minutes": 387,
+      "starts": 4
     },
     "alaves::antonio blanco": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1110,
-      "starts": 13
+      "minutes": 1195,
+      "starts": 14
     },
     "alaves::selu diallo": {
       "goals": 0,
@@ -5535,7 +5535,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 4,
-      "minutes": 15,
+      "minutes": 48,
       "starts": 0
     },
     "alaves::toni martinez": {
@@ -5543,16 +5543,16 @@
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 874,
-      "starts": 10
+      "minutes": 964,
+      "starts": 11
     },
     "alaves::mariano diaz": {
       "goals": 4,
       "assists": 5,
       "saves": 0,
       "appearances": 15,
-      "minutes": 636,
-      "starts": 5
+      "minutes": 681,
+      "starts": 6
     },
     "alaves::lucas boye": {
       "goals": 7,
@@ -5575,7 +5575,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1079,
+      "minutes": 1124,
       "starts": 14
     },
     "alaves::aitor manas": {
@@ -5583,7 +5583,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 10,
-      "minutes": 169,
+      "minutes": 174,
       "starts": 1
     },
     "alaves::izei hernandez": {
@@ -7284,6 +7284,242 @@
       "saves": 0,
       "appearances": 0
     },
+    "levante::mathew ryan": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 55,
+      "appearances": 15,
+      "minutes": 1440,
+      "starts": 16
+    },
+    "levante::pablo cunat": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::alejandro primo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::ihor galdin": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::aissa mandi": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 1233,
+      "starts": 14
+    },
+    "levante::jeremy toljan": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 634,
+      "starts": 7
+    },
+    "levante::victor garcia": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 542,
+      "starts": 5
+    },
+    "levante::adrian de la fuente": {
+      "goals": 2,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1125,
+      "starts": 12
+    },
+    "levante::manu sanchez": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 11,
+      "minutes": 937,
+      "starts": 11
+    },
+    "levante::jorge cabello": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::axel tape": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 1,
+      "minutes": 28,
+      "starts": 0
+    },
+    "levante::ifeanyi ndukwe": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 8,
+      "minutes": 541,
+      "starts": 6
+    },
+    "levante::nacho perez": {
+      "goals": 1,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 958,
+      "starts": 11
+    },
+    "levante::huseini nakoha": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::alejandro moya grediaga": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::marc santos gavilan": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 6,
+      "minutes": 352,
+      "starts": 3
+    },
+    "levante::roger brugue": {
+      "goals": 5,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 14,
+      "minutes": 1200,
+      "starts": 14
+    },
+    "levante::orio rey": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 821,
+      "starts": 9
+    },
+    "levante::jon ander olasagasti": {
+      "goals": 1,
+      "assists": 2,
+      "saves": 0,
+      "appearances": 15,
+      "minutes": 1336,
+      "starts": 15
+    },
+    "levante::hugo sotelo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 5,
+      "minutes": 169,
+      "starts": 2
+    },
+    "levante::enzo bardeli": {
+      "goals": 1,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 10,
+      "minutes": 563,
+      "starts": 6
+    },
+    "levante::dani requena": {
+      "goals": 2,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 12,
+      "minutes": 904,
+      "starts": 10
+    },
+    "levante::manel usedo domingo": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::alberto calatrava ragull": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::ivan romero": {
+      "goals": 4,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 15,
+      "minutes": 1117,
+      "starts": 14
+    },
+    "levante::thiago fernandez": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 13,
+      "minutes": 977,
+      "starts": 12
+    },
+    "levante::petar ratkov": {
+      "goals": 0,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 9,
+      "minutes": 377,
+      "starts": 4
+    },
+    "levante::etta eyong": {
+      "goals": 2,
+      "assists": 1,
+      "saves": 0,
+      "appearances": 10,
+      "minutes": 304,
+      "starts": 2
+    },
+    "levante::paco cortes": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 7,
+      "minutes": 103,
+      "starts": 1
+    },
+    "levante::yanis kasonga musuayi": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 5,
+      "minutes": 125,
+      "starts": 1
+    },
+    "levante::aldiyar nurgali": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "levante::luis miguel perez garcia": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "getafe::david soria": {
       "goals": 0,
       "assists": 0,
@@ -7566,247 +7802,11 @@
       "saves": 0,
       "appearances": 0
     },
-    "levante::mathew ryan": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 55,
-      "appearances": 15,
-      "minutes": 1350,
-      "starts": 15
-    },
-    "levante::pablo cunat": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::alejandro primo": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::ihor galdin": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::aissa mandi": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 1143,
-      "starts": 13
-    },
-    "levante::jeremy toljan": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 634,
-      "starts": 7
-    },
-    "levante::victor garcia": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 535,
-      "starts": 5
-    },
-    "levante::adrian de la fuente": {
-      "goals": 2,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 1035,
-      "starts": 11
-    },
-    "levante::manu sanchez": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 11,
-      "minutes": 937,
-      "starts": 11
-    },
-    "levante::jorge cabello": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::axel tape": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 1,
-      "minutes": 28,
-      "starts": 0
-    },
-    "levante::ifeanyi ndukwe": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 8,
-      "minutes": 541,
-      "starts": 6
-    },
-    "levante::nacho perez": {
-      "goals": 1,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 875,
-      "starts": 10
-    },
-    "levante::huseini nakoha": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::alejandro moya grediaga": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::marc santos gavilan": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 6,
-      "minutes": 262,
-      "starts": 2
-    },
-    "levante::roger brugue": {
-      "goals": 5,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 14,
-      "minutes": 1116,
-      "starts": 13
-    },
-    "levante::orio rey": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 821,
-      "starts": 9
-    },
-    "levante::jon ander olasagasti": {
-      "goals": 1,
-      "assists": 2,
-      "saves": 0,
-      "appearances": 15,
-      "minutes": 1246,
-      "starts": 14
-    },
-    "levante::hugo sotelo": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 5,
-      "minutes": 144,
-      "starts": 2
-    },
-    "levante::enzo bardeli": {
-      "goals": 1,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 10,
-      "minutes": 498,
-      "starts": 5
-    },
-    "levante::dani requena": {
-      "goals": 2,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 12,
-      "minutes": 814,
-      "starts": 9
-    },
-    "levante::manel usedo domingo": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::alberto calatrava ragull": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::ivan romero": {
-      "goals": 4,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 15,
-      "minutes": 1045,
-      "starts": 13
-    },
-    "levante::thiago fernandez": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 13,
-      "minutes": 959,
-      "starts": 12
-    },
-    "levante::petar ratkov": {
-      "goals": 0,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 9,
-      "minutes": 312,
-      "starts": 3
-    },
-    "levante::etta eyong": {
-      "goals": 2,
-      "assists": 1,
-      "saves": 0,
-      "appearances": 10,
-      "minutes": 279,
-      "starts": 2
-    },
-    "levante::paco cortes": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 7,
-      "minutes": 97,
-      "starts": 1
-    },
-    "levante::yanis kasonga musuayi": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 5,
-      "minutes": 125,
-      "starts": 1
-    },
-    "levante::aldiyar nurgali": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
-    "levante::luis miguel perez garcia": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
     "elche::matias dituro": {
       "goals": 0,
       "assists": 0,
-      "saves": 41,
-      "appearances": 15,
+      "saves": 44,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -7820,7 +7820,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 256,
       "starts": 3
     },
@@ -7828,7 +7828,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -7856,7 +7856,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1049,
       "starts": 12
     },
@@ -7864,7 +7864,7 @@
       "goals": 2,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1124,
       "starts": 14
     },
@@ -7888,7 +7888,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 63,
       "starts": 0
     },
@@ -7896,7 +7896,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1152,
       "starts": 15
     },
@@ -7904,7 +7904,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 462,
       "starts": 7
     },
@@ -7912,7 +7912,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 960,
       "starts": 11
     },
@@ -7928,7 +7928,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 562,
       "starts": 6
     },
@@ -7936,7 +7936,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1016,
       "starts": 11
     },
@@ -7952,7 +7952,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 127,
       "starts": 0
     },
@@ -7960,7 +7960,7 @@
       "goals": 0,
       "assists": 3,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 642,
       "starts": 6
     },
@@ -7968,7 +7968,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1339,
       "starts": 16
     },
@@ -7976,7 +7976,7 @@
       "goals": 6,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1124,
       "starts": 14
     },
@@ -7998,7 +7998,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 410,
       "starts": 3
     },
