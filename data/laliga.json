@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T03:58:55.839Z",
+  "updated_at": "2026-12-13T14:15:54.182Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-11T20:00Z",
     "datesParam": "20261211-20261214",
-    "updatedAt": "2026-12-13T03:58:55.835Z",
+    "updatedAt": "2026-12-13T14:15:54.180Z",
     "matches": [
       {
         "id": "401882773",
@@ -2357,22 +2357,22 @@
       {
         "id": "401882776",
         "date": "2026-12-13T13:00Z",
-        "state": "pre",
-        "statusDetail": "12/13 - 8:00 AM EST",
-        "clock": "0'",
+        "state": "in",
+        "statusDetail": "52'",
+        "clock": "52'",
         "home": {
           "id": "1068",
           "team": "Atlético",
           "abbr": "ATM",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": null
+          "score": 2
         },
         "away": {
           "id": "94",
           "team": "Valencia",
           "abbr": "VAL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": null
+          "score": 2
         }
       },
       {
@@ -2470,10 +2470,10 @@
         "teamAbbr": "BAR",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "position": "DEL",
-        "goals": 21,
-        "assists": 3,
+        "goals": 22,
+        "assists": 4,
         "saves": 0,
-        "appearances": 15
+        "appearances": 16
       },
       {
         "espnId": "231388",
@@ -2484,6 +2484,18 @@
         "position": "DEL",
         "goals": 14,
         "assists": 3,
+        "saves": 0,
+        "appearances": 16
+      },
+      {
+        "espnId": "390389",
+        "name": "Yassir Zabiri",
+        "team": "Racing",
+        "teamAbbr": "RAC",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+        "position": "DEL",
+        "goals": 13,
+        "assists": 0,
         "saves": 0,
         "appearances": 16
       },
@@ -2500,16 +2512,16 @@
         "appearances": 15
       },
       {
-        "espnId": "390389",
-        "name": "Yassir Zabiri",
-        "team": "Racing",
-        "teamAbbr": "RAC",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-        "position": "DEL",
-        "goals": 12,
-        "assists": 0,
+        "espnId": "354334",
+        "name": "Fermín López",
+        "team": "Barcelona",
+        "teamAbbr": "BAR",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "position": "MED",
+        "goals": 10,
+        "assists": 6,
         "saves": 0,
-        "appearances": 15
+        "appearances": 14
       },
       {
         "espnId": "207288",
@@ -2522,18 +2534,6 @@
         "assists": 0,
         "saves": 0,
         "appearances": 15
-      },
-      {
-        "espnId": "354334",
-        "name": "Fermín López",
-        "team": "Barcelona",
-        "teamAbbr": "BAR",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "position": "MED",
-        "goals": 8,
-        "assists": 6,
-        "saves": 0,
-        "appearances": 13
       },
       {
         "espnId": "318773",
@@ -2572,24 +2572,24 @@
         "appearances": 12
       },
       {
-        "espnId": "276652",
-        "name": "Sergio Camello",
-        "team": "Rayo Vallecano",
-        "teamAbbr": "RAY",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "position": "DEL",
-        "goals": 7,
-        "assists": 2,
-        "saves": 0,
-        "appearances": 14
-      },
-      {
         "espnId": "166396",
         "name": "Alejandro Grimaldo",
         "team": "Atlético",
         "teamAbbr": "ATM",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
         "position": "DEF",
+        "goals": 7,
+        "assists": 2,
+        "saves": 0,
+        "appearances": 15
+      },
+      {
+        "espnId": "276652",
+        "name": "Sergio Camello",
+        "team": "Rayo Vallecano",
+        "teamAbbr": "RAY",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "position": "DEL",
         "goals": 7,
         "assists": 2,
         "saves": 0,
@@ -2605,7 +2605,7 @@
         "goals": 7,
         "assists": 1,
         "saves": 0,
-        "appearances": 11
+        "appearances": 12
       },
       {
         "espnId": "207236",
@@ -2641,7 +2641,7 @@
         "goals": 6,
         "assists": 1,
         "saves": 0,
-        "appearances": 15
+        "appearances": 16
       },
       {
         "espnId": "306263",
@@ -2716,6 +2716,18 @@
         "appearances": 14
       },
       {
+        "espnId": "217289",
+        "name": "Gabriel Jesus",
+        "team": "Barcelona",
+        "teamAbbr": "BAR",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "position": "DEL",
+        "goals": 5,
+        "assists": 1,
+        "saves": 0,
+        "appearances": 10
+      },
+      {
         "espnId": "267591",
         "name": "Roger Brugué",
         "team": "Levante",
@@ -2725,7 +2737,7 @@
         "goals": 5,
         "assists": 1,
         "saves": 0,
-        "appearances": 14
+        "appearances": 15
       },
       {
         "espnId": "300912",
@@ -2737,29 +2749,17 @@
         "goals": 5,
         "assists": 0,
         "saves": 0,
-        "appearances": 12
+        "appearances": 13
       },
       {
-        "espnId": "310452",
-        "name": "Arda Güler",
-        "team": "Real Madrid",
-        "teamAbbr": "RMA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "position": "MED",
-        "goals": 4,
-        "assists": 6,
-        "saves": 0,
-        "appearances": 16
-      },
-      {
-        "espnId": "198832",
-        "name": "Mariano Díaz",
+        "espnId": "181757",
+        "name": "Toni Martínez",
         "team": "Alavés",
         "teamAbbr": "ALA",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
         "position": "DEL",
-        "goals": 4,
-        "assists": 5,
+        "goals": 5,
+        "assists": 0,
         "saves": 0,
         "appearances": 15
       }
@@ -2776,6 +2776,18 @@
         "assists": 11,
         "saves": 0,
         "appearances": 15
+      },
+      {
+        "espnId": "307390",
+        "name": "Alberto Moleiro",
+        "team": "Villarreal",
+        "teamAbbr": "VIL",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "position": "MED",
+        "goals": 2,
+        "assists": 7,
+        "saves": 0,
+        "appearances": 16
       },
       {
         "espnId": "367946",
@@ -2796,10 +2808,10 @@
         "teamAbbr": "BAR",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "position": "MED",
-        "goals": 8,
+        "goals": 10,
         "assists": 6,
         "saves": 0,
-        "appearances": 13
+        "appearances": 14
       },
       {
         "espnId": "209579",
@@ -2838,18 +2850,6 @@
         "appearances": 12
       },
       {
-        "espnId": "307390",
-        "name": "Alberto Moleiro",
-        "team": "Villarreal",
-        "teamAbbr": "VIL",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-        "position": "MED",
-        "goals": 2,
-        "assists": 6,
-        "saves": 0,
-        "appearances": 15
-      },
-      {
         "espnId": "198832",
         "name": "Mariano Díaz",
         "team": "Alavés",
@@ -2857,6 +2857,18 @@
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
         "position": "DEL",
         "goals": 4,
+        "assists": 5,
+        "saves": 0,
+        "appearances": 16
+      },
+      {
+        "espnId": "229018",
+        "name": "Mikel Oyarzabal",
+        "team": "Real Sociedad",
+        "teamAbbr": "RSO",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "position": "DEL",
+        "goals": 3,
         "assists": 5,
         "saves": 0,
         "appearances": 15
@@ -2871,16 +2883,16 @@
         "goals": 3,
         "assists": 5,
         "saves": 0,
-        "appearances": 15
+        "appearances": 16
       },
       {
-        "espnId": "229018",
-        "name": "Mikel Oyarzabal",
-        "team": "Real Sociedad",
-        "teamAbbr": "RSO",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-        "position": "DEL",
-        "goals": 3,
+        "espnId": "374621",
+        "name": "Ángel Pérez",
+        "team": "Alavés",
+        "teamAbbr": "ALA",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "position": "DEF",
+        "goals": 2,
         "assists": 5,
         "saves": 0,
         "appearances": 15
@@ -2896,6 +2908,30 @@
         "assists": 5,
         "saves": 0,
         "appearances": 15
+      },
+      {
+        "espnId": "284699",
+        "name": "Iñigo Vicente",
+        "team": "Racing",
+        "teamAbbr": "RAC",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+        "position": "DEL",
+        "goals": 0,
+        "assists": 5,
+        "saves": 0,
+        "appearances": 16
+      },
+      {
+        "espnId": "231050",
+        "name": "Raphinha",
+        "team": "Barcelona",
+        "teamAbbr": "BAR",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "position": "DEL",
+        "goals": 22,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 16
       },
       {
         "espnId": "297373",
@@ -2934,24 +2970,24 @@
         "appearances": 15
       },
       {
+        "espnId": "274913",
+        "name": "Karim Adeyemi",
+        "team": "Barcelona",
+        "teamAbbr": "BAR",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+        "position": "DEL",
+        "goals": 3,
+        "assists": 4,
+        "saves": 0,
+        "appearances": 17
+      },
+      {
         "espnId": "227765",
         "name": "Dani Olmo",
         "team": "Barcelona",
         "teamAbbr": "BAR",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
         "position": "MED",
-        "goals": 2,
-        "assists": 4,
-        "saves": 0,
-        "appearances": 13
-      },
-      {
-        "espnId": "374621",
-        "name": "Ángel Pérez",
-        "team": "Alavés",
-        "teamAbbr": "ALA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-        "position": "DEF",
         "goals": 2,
         "assists": 4,
         "saves": 0,
@@ -2968,30 +3004,6 @@
         "assists": 4,
         "saves": 0,
         "appearances": 16
-      },
-      {
-        "espnId": "284699",
-        "name": "Iñigo Vicente",
-        "team": "Racing",
-        "teamAbbr": "RAC",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-        "position": "DEL",
-        "goals": 0,
-        "assists": 4,
-        "saves": 0,
-        "appearances": 15
-      },
-      {
-        "espnId": "231050",
-        "name": "Raphinha",
-        "team": "Barcelona",
-        "teamAbbr": "BAR",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-        "position": "DEL",
-        "goals": 21,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 15
       },
       {
         "espnId": "231388",
@@ -3052,33 +3064,9 @@
         "assists": 3,
         "saves": 0,
         "appearances": 13
-      },
-      {
-        "espnId": "402479",
-        "name": "Yan Diomande",
-        "team": "Real Madrid",
-        "teamAbbr": "RMA",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-        "position": "DEL",
-        "goals": 3,
-        "assists": 3,
-        "saves": 0,
-        "appearances": 16
       }
     ],
     "saves": [
-      {
-        "espnId": "283892",
-        "name": "Álvaro Valles",
-        "team": "Betis",
-        "teamAbbr": "BET",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 57,
-        "appearances": 15
-      },
       {
         "espnId": "323970",
         "name": "Julen Agirrezabala",
@@ -3088,8 +3076,32 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 57,
-        "appearances": 15
+        "saves": 62,
+        "appearances": 16
+      },
+      {
+        "espnId": "283892",
+        "name": "Álvaro Valles",
+        "team": "Betis",
+        "teamAbbr": "BET",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 60,
+        "appearances": 16
+      },
+      {
+        "espnId": "240624",
+        "name": "Alfonso Herrero",
+        "team": "Málaga",
+        "teamAbbr": "MCF",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 58,
+        "appearances": 16
       },
       {
         "espnId": "165334",
@@ -3112,8 +3124,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 55,
-        "appearances": 15
+        "saves": 56,
+        "appearances": 16
       },
       {
         "espnId": "300926",
@@ -3121,18 +3133,6 @@
         "team": "Deportivo",
         "teamAbbr": "DEP",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 53,
-        "appearances": 15
-      },
-      {
-        "espnId": "240624",
-        "name": "Alfonso Herrero",
-        "team": "Málaga",
-        "teamAbbr": "MCF",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
         "position": "POR",
         "goals": 0,
         "assists": 0,
@@ -3208,8 +3208,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 1,
-        "saves": 44,
-        "appearances": 15
+        "saves": 45,
+        "appearances": 16
       },
       {
         "espnId": "173749",
@@ -3248,16 +3248,16 @@
         "appearances": 15
       },
       {
-        "espnId": "307419",
-        "name": "Ángel Fortuño",
-        "team": "Espanyol",
-        "teamAbbr": "ESP",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+        "espnId": "207834",
+        "name": "Emil Audero",
+        "team": "Rayo Vallecano",
+        "teamAbbr": "RAY",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 36,
-        "appearances": 8
+        "saves": 37,
+        "appearances": 12
       },
       {
         "espnId": "297362",
@@ -3268,20 +3268,20 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 35,
-        "appearances": 15
+        "saves": 37,
+        "appearances": 16
       },
       {
-        "espnId": "207834",
-        "name": "Emil Audero",
-        "team": "Rayo Vallecano",
-        "teamAbbr": "RAY",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "espnId": "307419",
+        "name": "Ángel Fortuño",
+        "team": "Espanyol",
+        "teamAbbr": "ESP",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 33,
-        "appearances": 11
+        "saves": 36,
+        "appearances": 8
       },
       {
         "espnId": "119620",
@@ -3364,8 +3364,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 6,
-        "appearances": 4
+        "saves": 8,
+        "appearances": 5
       }
     ]
   },
@@ -3389,8 +3389,8 @@
     "barcelona::joan garcia": {
       "goals": 0,
       "assists": 0,
-      "saves": 35,
-      "appearances": 15,
+      "saves": 37,
+      "appearances": 16,
       "minutes": 1395,
       "starts": 16
     },
@@ -3416,15 +3416,15 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 997,
       "starts": 12
     },
     "barcelona::joao cancelo": {
       "goals": 1,
-      "assists": 2,
+      "assists": 3,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 691,
       "starts": 8
     },
@@ -3440,23 +3440,23 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 648,
       "starts": 6
     },
     "barcelona::gerard martin": {
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1137,
       "starts": 13
     },
     "barcelona::alejandro balde": {
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 132,
       "starts": 0
     },
@@ -3464,7 +3464,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1142,
       "starts": 13
     },
@@ -3500,7 +3500,7 @@
       "goals": 2,
       "assists": 4,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 615,
       "starts": 6
     },
@@ -3508,7 +3508,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 927,
       "starts": 11
     },
@@ -3524,15 +3524,15 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 278,
       "starts": 3
     },
     "barcelona::fermin lopez": {
-      "goals": 8,
+      "goals": 10,
       "assists": 6,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 992,
       "starts": 12
     },
@@ -3540,7 +3540,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 565,
       "starts": 5
     },
@@ -3565,18 +3565,18 @@
       "appearances": 0
     },
     "barcelona::gabriel jesus": {
-      "goals": 3,
+      "goals": 5,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 319,
       "starts": 3
     },
     "barcelona::raphinha": {
-      "goals": 21,
-      "assists": 3,
+      "goals": 22,
+      "assists": 4,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1191,
       "starts": 14
     },
@@ -3584,15 +3584,15 @@
       "goals": 3,
       "assists": 5,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1005,
       "starts": 12
     },
     "barcelona::karim adeyemi": {
-      "goals": 2,
-      "assists": 3,
+      "goals": 3,
+      "assists": 4,
       "saves": 0,
-      "appearances": 16,
+      "appearances": 17,
       "minutes": 704,
       "starts": 7
     },
@@ -4125,8 +4125,8 @@
     "betis::alvaro valles": {
       "goals": 0,
       "assists": 0,
-      "saves": 57,
-      "appearances": 15,
+      "saves": 60,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -4158,7 +4158,7 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 895,
       "starts": 10
     },
@@ -4166,7 +4166,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1107,
       "starts": 12
     },
@@ -4174,7 +4174,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 467,
       "starts": 6
     },
@@ -4182,7 +4182,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1156,
       "starts": 12
     },
@@ -4214,7 +4214,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 306,
       "starts": 4
     },
@@ -4222,15 +4222,15 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 550,
       "starts": 7
     },
     "betis::isco": {
-      "goals": 3,
+      "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 942,
       "starts": 12
     },
@@ -4262,7 +4262,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1136,
       "starts": 13
     },
@@ -4270,7 +4270,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 77,
       "starts": 0
     },
@@ -4278,7 +4278,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 646,
       "starts": 6
     },
@@ -4304,9 +4304,9 @@
     },
     "betis::aitor ruibal": {
       "goals": 0,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 155,
       "starts": 1
     },
@@ -4314,7 +4314,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 473,
       "starts": 4
     },
@@ -4336,7 +4336,7 @@
       "goals": 5,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1023,
       "starts": 12
     },
@@ -4344,7 +4344,7 @@
       "goals": 3,
       "assists": 2,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 801,
       "starts": 10
     },
@@ -4641,8 +4641,8 @@
     "villarreal::luiz junior": {
       "goals": 0,
       "assists": 0,
-      "saves": 6,
-      "appearances": 4,
+      "saves": 8,
+      "appearances": 5,
       "minutes": 450,
       "starts": 5
     },
@@ -4662,15 +4662,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 496,
       "starts": 6
     },
     "villarreal::alex freeman": {
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 980,
       "starts": 10
     },
@@ -4678,7 +4678,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 533,
       "starts": 6
     },
@@ -4686,7 +4686,7 @@
       "goals": 2,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 877,
       "starts": 9
     },
@@ -4694,7 +4694,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 632,
       "starts": 7
     },
@@ -4702,7 +4702,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 804,
       "starts": 9
     },
@@ -4732,23 +4732,23 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 851,
       "starts": 11
     },
     "villarreal::pape gueye": {
-      "goals": 3,
+      "goals": 4,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1094,
       "starts": 12
     },
     "villarreal::alberto moleiro": {
       "goals": 2,
-      "assists": 6,
+      "assists": 7,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 962,
       "starts": 12
     },
@@ -4770,7 +4770,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 641,
       "starts": 7
     },
@@ -4798,7 +4798,7 @@
       "goals": 2,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 470,
       "starts": 5
     },
@@ -4806,15 +4806,15 @@
       "goals": 2,
       "assists": 3,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 687,
       "starts": 8
     },
     "villarreal::nicolas pepe": {
-      "goals": 2,
+      "goals": 3,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 613,
       "starts": 6
     },
@@ -4838,7 +4838,7 @@
       "goals": 6,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 984,
       "starts": 10
     },
@@ -4846,7 +4846,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 389,
       "starts": 5
     },
@@ -5381,8 +5381,8 @@
     "alaves::antonio sivera": {
       "goals": 0,
       "assists": 1,
-      "saves": 44,
-      "appearances": 15,
+      "saves": 45,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -5402,7 +5402,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1359,
       "starts": 15
     },
@@ -5410,7 +5410,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1072,
       "starts": 12
     },
@@ -5423,8 +5423,8 @@
     "alaves::nahuel tenaglia": {
       "goals": 1,
       "assists": 0,
-      "saves": 0,
-      "appearances": 15,
+      "saves": 1,
+      "appearances": 16,
       "minutes": 1395,
       "starts": 16
     },
@@ -5432,15 +5432,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 624,
       "starts": 7
     },
     "alaves::angel perez": {
       "goals": 2,
-      "assists": 4,
+      "assists": 5,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1102,
       "starts": 14
     },
@@ -5454,7 +5454,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 461,
       "starts": 3
     },
@@ -5484,7 +5484,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 806,
       "starts": 9
     },
@@ -5492,7 +5492,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 267,
       "starts": 3
     },
@@ -5508,7 +5508,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 387,
       "starts": 4
     },
@@ -5516,7 +5516,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1195,
       "starts": 14
     },
@@ -5540,15 +5540,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 48,
       "starts": 0
     },
     "alaves::toni martinez": {
-      "goals": 2,
+      "goals": 5,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 964,
       "starts": 11
     },
@@ -5556,7 +5556,7 @@
       "goals": 4,
       "assists": 5,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 681,
       "starts": 6
     },
@@ -5580,7 +5580,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1124,
       "starts": 14
     },
@@ -5588,7 +5588,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 174,
       "starts": 1
     },
@@ -5601,8 +5601,8 @@
     "racing::julen agirrezabala": {
       "goals": 0,
       "assists": 0,
-      "saves": 57,
-      "appearances": 15,
+      "saves": 62,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -5628,7 +5628,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1257,
       "starts": 14
     },
@@ -5636,7 +5636,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 345,
       "starts": 3
     },
@@ -5668,7 +5668,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 929,
       "starts": 10
     },
@@ -5676,7 +5676,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 566,
       "starts": 7
     },
@@ -5684,7 +5684,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 334,
       "starts": 4
     },
@@ -5698,7 +5698,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 983,
       "starts": 12
     },
@@ -5706,7 +5706,7 @@
       "goals": 3,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1201,
       "starts": 15
     },
@@ -5714,7 +5714,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 123,
       "starts": 1
     },
@@ -5722,7 +5722,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 415,
       "starts": 4
     },
@@ -5730,7 +5730,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1071,
       "starts": 12
     },
@@ -5780,15 +5780,15 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 300,
       "starts": 3
     },
     "racing::inigo vicente": {
       "goals": 0,
-      "assists": 4,
+      "assists": 5,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1326,
       "starts": 15
     },
@@ -5809,10 +5809,10 @@
       "starts": 1
     },
     "racing::yassir zabiri": {
-      "goals": 12,
+      "goals": 13,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1160,
       "starts": 13
     },
@@ -5828,7 +5828,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 653,
       "starts": 7
     },
@@ -5836,7 +5836,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 2,
+      "appearances": 3,
       "minutes": 63,
       "starts": 0
     },
@@ -6321,8 +6321,8 @@
     "rayo vallecano::emil audero": {
       "goals": 0,
       "assists": 0,
-      "saves": 33,
-      "appearances": 11,
+      "saves": 37,
+      "appearances": 12,
       "minutes": 1080,
       "starts": 12
     },
@@ -6336,7 +6336,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1433,
       "starts": 16
     },
@@ -6364,7 +6364,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 617,
       "starts": 8
     },
@@ -6378,7 +6378,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1009,
       "starts": 11
     },
@@ -6386,7 +6386,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 1136,
       "starts": 12
     },
@@ -6394,7 +6394,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 260,
       "starts": 3
     },
@@ -6416,7 +6416,7 @@
       "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1049,
       "starts": 13
     },
@@ -6432,7 +6432,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 806,
       "starts": 9
     },
@@ -6440,7 +6440,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 572,
       "starts": 7
     },
@@ -6448,7 +6448,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 566,
       "starts": 6
     },
@@ -6456,7 +6456,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 300,
       "starts": 2
     },
@@ -6464,7 +6464,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1350,
       "starts": 15
     },
@@ -6484,7 +6484,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 493,
       "starts": 4
     },
@@ -6504,7 +6504,7 @@
       "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1019,
       "starts": 13
     },
@@ -6512,7 +6512,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 597,
       "starts": 5
     },
@@ -6520,7 +6520,7 @@
       "goals": 7,
       "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1080,
       "starts": 14
     },
@@ -7293,8 +7293,8 @@
     "levante::mathew ryan": {
       "goals": 0,
       "assists": 0,
-      "saves": 55,
-      "appearances": 15,
+      "saves": 56,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -7320,7 +7320,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1233,
       "starts": 14
     },
@@ -7336,15 +7336,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 542,
       "starts": 5
     },
     "levante::adrian de la fuente": {
       "goals": 2,
-      "assists": 1,
+      "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1125,
       "starts": 12
     },
@@ -7380,9 +7380,9 @@
     },
     "levante::nacho perez": {
       "goals": 1,
-      "assists": 0,
+      "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 958,
       "starts": 11
     },
@@ -7402,7 +7402,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 6,
+      "appearances": 7,
       "minutes": 352,
       "starts": 3
     },
@@ -7410,7 +7410,7 @@
       "goals": 5,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1200,
       "starts": 14
     },
@@ -7426,7 +7426,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1336,
       "starts": 15
     },
@@ -7434,7 +7434,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 169,
       "starts": 2
     },
@@ -7442,7 +7442,7 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 563,
       "starts": 6
     },
@@ -7450,7 +7450,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 904,
       "starts": 10
     },
@@ -7470,7 +7470,7 @@
       "goals": 4,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1117,
       "starts": 14
     },
@@ -7478,15 +7478,15 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 977,
       "starts": 12
     },
     "levante::petar ratkov": {
-      "goals": 0,
+      "goals": 3,
       "assists": 1,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 377,
       "starts": 4
     },
@@ -7494,7 +7494,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 304,
       "starts": 2
     },
@@ -7502,7 +7502,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 103,
       "starts": 1
     },
@@ -8045,8 +8045,8 @@
     "malaga::alfonso herrero": {
       "goals": 0,
       "assists": 0,
-      "saves": 53,
-      "appearances": 15,
+      "saves": 58,
+      "appearances": 16,
       "minutes": 1440,
       "starts": 16
     },
@@ -8090,7 +8090,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 4,
+      "appearances": 5,
       "minutes": 205,
       "starts": 2
     },
@@ -8106,7 +8106,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1226,
       "starts": 14
     },
@@ -8114,7 +8114,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 885,
       "starts": 10
     },
@@ -8130,7 +8130,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 0,
+      "appearances": 1,
       "minutes": 90,
       "starts": 1
     },
@@ -8154,7 +8154,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 338,
       "starts": 4
     },
@@ -8162,7 +8162,7 @@
       "goals": 1,
       "assists": 2,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 777,
       "starts": 8
     },
@@ -8170,7 +8170,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 194,
       "starts": 2
     },
@@ -8194,7 +8194,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 929,
       "starts": 11
     },
@@ -8202,7 +8202,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 408,
       "starts": 5
     },
@@ -8210,7 +8210,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 629,
       "starts": 8
     },
@@ -8230,7 +8230,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 718,
       "starts": 9
     },
@@ -8238,7 +8238,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 77,
       "starts": 1
     },
@@ -8246,7 +8246,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1246,
       "starts": 13
     },
@@ -8270,7 +8270,7 @@
       "goals": 7,
       "assists": 1,
       "saves": 0,
-      "appearances": 11,
+      "appearances": 12,
       "minutes": 802,
       "starts": 8
     },
@@ -8278,7 +8278,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1115,
       "starts": 11
     },
