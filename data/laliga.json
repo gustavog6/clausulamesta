@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T09:35:15.439Z",
+  "updated_at": "2026-12-15T20:06:53.681Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-19T13:00Z",
     "datesParam": "20261219-20261221",
-    "updatedAt": "2026-12-15T09:35:15.436Z",
+    "updatedAt": "2026-12-15T20:06:53.679Z",
     "matches": [
       {
         "id": "401882758",
@@ -2923,11 +2923,11 @@
       },
       {
         "espnId": "16340",
-        "name": "Javier Guerra",
+        "name": "Javi Guerra",
         "team": "Valencia",
         "teamAbbr": "VAL",
         "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-        "position": "DEF",
+        "position": "MED",
         "goals": 0,
         "assists": 5,
         "saves": 0,
@@ -6918,7 +6918,7 @@
       "saves": 0,
       "appearances": 0
     },
-    "valencia::javier guerra": {
+    "valencia::javi guerra": {
       "goals": 0,
       "assists": 5,
       "saves": 0,
