@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T12:09:41.006Z",
+  "updated_at": "2026-12-16T20:50:16.231Z",
   "source": "https://fantasybrain-production.up.railway.app/players",
-  "count": 658,
+  "count": 654,
   "players": [
     {
       "id": "552",
@@ -588,37 +588,6 @@
       ],
       "photo_url": "/static/ff_players/9987.png",
       "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "586",
-      "name": "Dean Huijsen",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 76299009,
-      "price_increment": 825447,
-      "price_history": {
-        "0": 76299009,
-        "1": 75473562,
-        "2": 74616530,
-        "3": 74118763,
-        "7": 71882154,
-        "14": 67959039,
-        "30": 53382874
-      },
-      "points": 102,
-      "avg_points": 6.8,
-      "last_points": 10,
-      "games_played": 15,
-      "points_last_season": 169,
-      "fitness": [
-        6,
-        6,
-        9,
-        12,
-        10
-      ],
-      "photo_url": "/static/ff_players/11830.png",
-      "team_crest_url": "/static/ff_teams/15.png"
     },
     {
       "id": "630",
@@ -2686,6 +2655,37 @@
       "team_crest_url": "/static/ff_teams/28.png"
     },
     {
+      "id": "710",
+      "name": "Antonio Rüdiger",
+      "team": "Real Madrid",
+      "position": "DEF",
+      "price": 13142720,
+      "price_increment": 147614,
+      "price_history": {
+        "0": 13142720,
+        "1": 12995106,
+        "2": 12958859,
+        "3": 13057579,
+        "7": 12969477,
+        "14": 12372265,
+        "30": 17197508
+      },
+      "points": 62,
+      "avg_points": 8.9,
+      "last_points": 8,
+      "games_played": 7,
+      "points_last_season": 93,
+      "fitness": [
+        9,
+        9,
+        14,
+        5,
+        8
+      ],
+      "photo_url": "/static/ff_players/2536.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
       "id": "779",
       "name": "Roy Revivo",
       "team": "Elche",
@@ -3424,6 +3424,37 @@
       ],
       "photo_url": "/static/ff_players/11678.png",
       "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "729",
+      "name": "Florian Lejeune",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 16976163,
+      "price_increment": -422293,
+      "price_history": {
+        "0": 16976163,
+        "1": 17398456,
+        "2": 17839935,
+        "3": 18217844,
+        "7": 17439184,
+        "14": 15554241,
+        "30": 14570871
+      },
+      "points": 63,
+      "avg_points": 3.9,
+      "last_points": 3,
+      "games_played": 16,
+      "points_last_season": 242,
+      "fitness": [
+        5,
+        9,
+        10,
+        -2,
+        3
+      ],
+      "photo_url": "/static/ff_players/863.png",
+      "team_crest_url": "/static/ff_teams/14.png"
     },
     {
       "id": "1061",
@@ -4883,6 +4914,37 @@
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
+      "id": "590",
+      "name": "Omar El Hilali",
+      "team": "Espanyol",
+      "position": "DEF",
+      "price": 28924174,
+      "price_increment": -421728,
+      "price_history": {
+        "0": 28924174,
+        "1": 29345902,
+        "2": 29926839,
+        "3": 30480258,
+        "7": 33336719,
+        "14": 33889272,
+        "30": 22004374
+      },
+      "points": 71,
+      "avg_points": 5.1,
+      "last_points": 1,
+      "games_played": 14,
+      "points_last_season": 101,
+      "fitness": [
+        9,
+        9,
+        10,
+        7,
+        1
+      ],
+      "photo_url": "/static/ff_players/10220.png",
+      "team_crest_url": "/static/ff_teams/7.png"
+    },
+    {
       "id": "775",
       "name": "Pol Lozano",
       "team": "Espanyol",
@@ -5283,6 +5345,37 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
+      "id": "927",
+      "name": "Aurélien Tchouaméni",
+      "team": "Real Madrid",
+      "position": "MED",
+      "price": 28991399,
+      "price_increment": -222561,
+      "price_history": {
+        "0": 28991399,
+        "1": 29213960,
+        "2": 29519901,
+        "3": 29977896,
+        "7": 32645670,
+        "14": 36161415,
+        "30": 35668463
+      },
+      "points": 51,
+      "avg_points": 4.6,
+      "last_points": -1,
+      "games_played": 11,
+      "points_last_season": 181,
+      "fitness": [
+        8,
+        8,
+        2,
+        6,
+        -1
+      ],
+      "photo_url": "/static/ff_players/9669.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
       "id": "796",
       "name": "Javi Morcillo",
       "team": "Elche",
@@ -5681,35 +5774,34 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "710",
-      "name": "Antonio Rüdiger",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 13142720,
-      "price_increment": 147614,
+      "id": "873",
+      "name": "Beñat Gerenabarrena",
+      "team": "Athletic",
+      "position": "MED",
+      "price": 1435378,
+      "price_increment": -17349,
       "price_history": {
-        "0": 13142720,
-        "1": 12995106,
-        "2": 12958859,
-        "3": 13057579,
-        "7": 12969477,
-        "14": 12372265,
-        "30": 17197508
+        "0": 1435378,
+        "1": 1452727,
+        "2": 1482507,
+        "3": 1511230,
+        "7": 1618602,
+        "14": 1764852,
+        "30": 2005354
       },
-      "points": 62,
-      "avg_points": 8.9,
-      "last_points": 8,
-      "games_played": 7,
-      "points_last_season": 93,
+      "points": 50,
+      "avg_points": 3.8,
+      "last_points": 12,
+      "games_played": 13,
       "fitness": [
-        9,
-        9,
-        14,
         5,
-        8
+        2,
+        3,
+        1,
+        12
       ],
-      "photo_url": "/static/ff_players/2536.png",
-      "team_crest_url": "/static/ff_teams/15.png"
+      "photo_url": "/static/ff_players/10213.png",
+      "team_crest_url": "/static/ff_teams/1.png"
     },
     {
       "id": "622",
@@ -5926,37 +6018,6 @@
       "team_crest_url": "/static/ff_teams/13.png"
     },
     {
-      "id": "729",
-      "name": "Florian Lejeune",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 16976163,
-      "price_increment": -422293,
-      "price_history": {
-        "0": 16976163,
-        "1": 17398456,
-        "2": 17839935,
-        "3": 18217844,
-        "7": 17439184,
-        "14": 15554241,
-        "30": 14570871
-      },
-      "points": 63,
-      "avg_points": 3.9,
-      "last_points": 3,
-      "games_played": 16,
-      "points_last_season": 242,
-      "fitness": [
-        5,
-        9,
-        10,
-        -2,
-        3
-      ],
-      "photo_url": "/static/ff_players/863.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
       "id": "692",
       "name": "Jon Aramburu",
       "team": "Real Sociedad",
@@ -5986,37 +6047,6 @@
       ],
       "photo_url": "/static/ff_players/12538.png",
       "team_crest_url": "/static/ff_teams/16.png"
-    },
-    {
-      "id": "590",
-      "name": "Omar El Hilali",
-      "team": "Espanyol",
-      "position": "DEF",
-      "price": 28924174,
-      "price_increment": -421728,
-      "price_history": {
-        "0": 28924174,
-        "1": 29345902,
-        "2": 29926839,
-        "3": 30480258,
-        "7": 33336719,
-        "14": 33889272,
-        "30": 22004374
-      },
-      "points": 71,
-      "avg_points": 5.1,
-      "last_points": 1,
-      "games_played": 14,
-      "points_last_season": 101,
-      "fitness": [
-        9,
-        9,
-        10,
-        7,
-        1
-      ],
-      "photo_url": "/static/ff_players/10220.png",
-      "team_crest_url": "/static/ff_teams/7.png"
     },
     {
       "id": "1040",
@@ -6109,37 +6139,6 @@
       ],
       "photo_url": "/static/ff_players/13036.png",
       "team_crest_url": "/static/ff_teams/5.png"
-    },
-    {
-      "id": "927",
-      "name": "Aurélien Tchouaméni",
-      "team": "Real Madrid",
-      "position": "MED",
-      "price": 28991399,
-      "price_increment": -222561,
-      "price_history": {
-        "0": 28991399,
-        "1": 29213960,
-        "2": 29519901,
-        "3": 29977896,
-        "7": 32645670,
-        "14": 36161415,
-        "30": 35668463
-      },
-      "points": 51,
-      "avg_points": 4.6,
-      "last_points": -1,
-      "games_played": 11,
-      "points_last_season": 181,
-      "fitness": [
-        8,
-        8,
-        2,
-        6,
-        -1
-      ],
-      "photo_url": "/static/ff_players/9669.png",
-      "team_crest_url": "/static/ff_teams/15.png"
     },
     {
       "id": "817",
@@ -6507,6 +6506,36 @@
       "team_crest_url": "/static/ff_teams/8.png"
     },
     {
+      "id": "699",
+      "name": "Ibrahima Konaté",
+      "team": "Real Madrid",
+      "position": "DEF",
+      "price": 39892197,
+      "price_increment": -781015,
+      "price_history": {
+        "0": 39892197,
+        "1": 40673212,
+        "2": 41358582,
+        "3": 41633723,
+        "7": 42300282,
+        "14": 49733307,
+        "30": 46592434
+      },
+      "points": 56,
+      "avg_points": 4.3,
+      "last_points": 1,
+      "games_played": 13,
+      "fitness": [
+        4,
+        7,
+        9,
+        5,
+        1
+      ],
+      "photo_url": "/static/ff_players/4884.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
       "id": "1125",
       "name": "Williot Swedberg",
       "team": "Celta",
@@ -6659,36 +6688,6 @@
       ],
       "photo_url": "/static/ff_players/9823.png",
       "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "873",
-      "name": "Beñat Gerenabarrena",
-      "team": "Athletic",
-      "position": "MED",
-      "price": 1435378,
-      "price_increment": -17349,
-      "price_history": {
-        "0": 1435378,
-        "1": 1452727,
-        "2": 1482507,
-        "3": 1511230,
-        "7": 1618602,
-        "14": 1764852,
-        "30": 2005354
-      },
-      "points": 50,
-      "avg_points": 3.8,
-      "last_points": 12,
-      "games_played": 13,
-      "fitness": [
-        5,
-        2,
-        3,
-        1,
-        12
-      ],
-      "photo_url": "/static/ff_players/10213.png",
-      "team_crest_url": "/static/ff_teams/1.png"
     },
     {
       "id": "812",
@@ -7123,36 +7122,6 @@
       "team_crest_url": "/static/ff_teams/1.png"
     },
     {
-      "id": "837",
-      "name": "Mujaid Sadick",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 1386833,
-      "price_increment": -26476,
-      "price_history": {
-        "0": 1386833,
-        "1": 1413309,
-        "2": 1440931,
-        "3": 1470149,
-        "7": 1590608,
-        "14": 1821561,
-        "30": 1988490
-      },
-      "points": 34,
-      "avg_points": 3.4,
-      "last_points": 1,
-      "games_played": 10,
-      "fitness": [
-        9,
-        2,
-        5,
-        2,
-        1
-      ],
-      "photo_url": "/static/ff_players/5228.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
       "id": "1158",
       "name": "Marc Aguado",
       "team": "Elche",
@@ -7578,34 +7547,76 @@
       "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "1225",
-      "name": "Álex Laso",
-      "team": "Racing",
-      "position": "DEL",
-      "price": 900000,
+      "id": "847",
+      "name": "Dani Mesonero",
+      "team": "Real Madrid",
+      "position": "MED",
+      "price": 702606,
       "price_increment": 0,
       "price_history": {
-        "0": 900000,
-        "1": 900000,
-        "2": 900000,
-        "3": 900000,
-        "7": 900000,
-        "14": 900000,
-        "30": 900000
+        "0": 702606,
+        "1": 702606,
+        "2": 702606,
+        "3": 702606,
+        "7": 702606,
+        "14": 702606,
+        "30": 702606
       },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "1162",
+      "name": "Jorge Castellanos",
+      "team": "Racing",
+      "position": "MED",
+      "price": 704174,
+      "price_increment": -502,
+      "price_history": {
+        "0": 704174,
+        "1": 704676,
+        "2": 704926,
+        "3": 704398,
+        "7": 706870,
+        "14": 703471,
+        "30": 639807
+      },
+      "points": 0,
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
-      "id": "868",
-      "name": "Raúl Jiménez",
-      "team": "Valencia",
-      "position": "POR",
-      "price": 1561503,
+      "id": "1025",
+      "name": "Pablo Meixús",
+      "team": "Celta",
+      "position": "DEF",
+      "price": 485372,
       "price_increment": 0,
       "price_history": {
-        "0": 1561503,
+        "0": 485372,
+        "1": 485372,
+        "2": 485372,
+        "3": 485372,
+        "7": 485372,
+        "14": 485372,
+        "30": 485372
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/16801.png",
+      "team_crest_url": "/static/ff_teams/5.png"
+    },
+    {
+      "id": "1152",
+      "name": "Coke Carrillo",
+      "team": "Celta",
+      "position": "POR",
+      "price": 1567556,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1567556,
         "1": 0,
         "2": 0,
         "3": 0,
@@ -7614,72 +7625,159 @@
         "30": 0
       },
       "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/9638.png",
+      "team_crest_url": "/static/ff_teams/5.png"
+    },
+    {
+      "id": "1102",
+      "name": "Miguel Cubo",
+      "team": "Atlético",
+      "position": "DEL",
+      "price": 700750,
+      "price_increment": -359,
+      "price_history": {
+        "0": 700750,
+        "1": 701109,
+        "2": 701210,
+        "3": 700528,
+        "7": 702312,
+        "14": 697407,
+        "30": 638737
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/17529.png",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "998",
+      "name": "Marc Jurado",
+      "team": "Valencia",
+      "position": "DEF",
+      "price": 602292,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602292,
+        "1": 602292,
+        "2": 602292,
+        "3": 602292,
+        "7": 602292,
+        "14": 602292,
+        "30": 602292
+      },
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/18.png"
     },
     {
-      "id": "874",
-      "name": "Edu Altozano",
-      "team": "Sevilla",
-      "position": "MED",
-      "price": 700530,
-      "price_increment": -350,
+      "id": "1131",
+      "name": "Huseini Nakoha",
+      "team": "Levante",
+      "position": "DEF",
+      "price": 501874,
+      "price_increment": 0,
       "price_history": {
-        "0": 700530,
-        "1": 700880,
-        "2": 700972,
-        "3": 700280,
-        "7": 702020,
-        "14": 697017,
-        "30": 637989
+        "0": 501874,
+        "1": 501874,
+        "2": 501874,
+        "3": 501874,
+        "7": 501874,
+        "14": 501874,
+        "30": 501874
       },
       "points": 0,
       "games_played": 0,
       "points_last_season": 0,
       "photo_url": "",
-      "team_crest_url": "/static/ff_teams/17.png"
+      "team_crest_url": "/static/ff_teams/10.png"
     },
     {
-      "id": "864",
-      "name": "Carlos Giménez",
-      "team": "Atlético",
-      "position": "DEF",
-      "price": 1718547,
+      "id": "1210",
+      "name": "Jesús Martínez",
+      "team": "Getafe",
+      "position": "MED",
+      "price": 800000,
       "price_increment": 0,
       "price_history": {
-        "0": 1718547,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "1054",
-      "name": "Jorge Cestero",
-      "team": "Real Madrid",
-      "position": "MED",
-      "price": 701015,
-      "price_increment": -370,
-      "price_history": {
-        "0": 701015,
-        "1": 701385,
-        "2": 701498,
-        "3": 700828,
-        "7": 702665,
-        "14": 697875,
-        "30": 639639
+        "0": 800000,
+        "1": 800000,
+        "2": 800000,
+        "3": 800000,
+        "7": 800000,
+        "14": 800000,
+        "30": 800000
       },
       "points": 0,
       "games_played": 0,
-      "points_last_season": 2,
-      "photo_url": "/static/ff_players/16948.png",
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/8.png"
+    },
+    {
+      "id": "1015",
+      "name": "Selton Sánchez",
+      "team": "Athletic",
+      "position": "MED",
+      "price": 602257,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602257,
+        "1": 602257,
+        "2": 602257,
+        "3": 602257,
+        "7": 602257,
+        "14": 602257,
+        "30": 602257
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 15,
+      "photo_url": "/static/ff_players/16810.png",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "878",
+      "name": "Javi Navarro",
+      "team": "Real Madrid",
+      "position": "POR",
+      "price": 714905,
+      "price_increment": -949,
+      "price_history": {
+        "0": 714905,
+        "1": 715854,
+        "2": 716569,
+        "3": 716527,
+        "7": 721149,
+        "14": 722473,
+        "30": 686906
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/16735.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "890",
+      "name": "Sergio Mestre",
+      "team": "Real Madrid",
+      "position": "POR",
+      "price": 677860,
+      "price_increment": 0,
+      "price_history": {
+        "0": 677860,
+        "1": 677860,
+        "2": 677860,
+        "3": 677860,
+        "7": 677860,
+        "14": 677860,
+        "30": 677860
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/10767.png",
       "team_crest_url": "/static/ff_teams/15.png"
     },
     {
@@ -7704,20 +7802,62 @@
       "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "847",
-      "name": "Dani Mesonero",
-      "team": "Real Madrid",
-      "position": "MED",
-      "price": 702606,
+      "id": "997",
+      "name": "Andrés Céspedes",
+      "team": "Málaga",
+      "position": "POR",
+      "price": 696473,
+      "price_increment": -181,
+      "price_history": {
+        "0": 696473,
+        "1": 696654,
+        "2": 696570,
+        "3": 695694,
+        "7": 696621,
+        "14": 689832,
+        "30": 624183
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/14177.png",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "852",
+      "name": "Arkaitz Mariezkurrena",
+      "team": "Real Sociedad",
+      "position": "DEL",
+      "price": 677966,
       "price_increment": 0,
       "price_history": {
-        "0": 702606,
-        "1": 702606,
-        "2": 702606,
-        "3": 702606,
-        "7": 702606,
-        "14": 702606,
-        "30": 702606
+        "0": 677966,
+        "1": 677966,
+        "2": 677966,
+        "3": 677966,
+        "7": 677966,
+        "14": 677966,
+        "30": 677966
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/14020.png",
+      "team_crest_url": "/static/ff_teams/16.png"
+    },
+    {
+      "id": "922",
+      "name": "Lamini Fati",
+      "team": "Real Madrid",
+      "position": "DEF",
+      "price": 677955,
+      "price_increment": 0,
+      "price_history": {
+        "0": 677955,
+        "1": 677955,
+        "2": 677955,
+        "3": 677955,
+        "7": 677955,
+        "14": 677955,
+        "30": 677955
       },
       "games_played": 0,
       "points_last_season": 0,
@@ -7725,149 +7865,151 @@
       "team_crest_url": "/static/ff_teams/15.png"
     },
     {
-      "id": "884",
-      "name": "Juan Hernández",
-      "team": "Barcelona",
-      "position": "MED",
-      "price": 581760,
+      "id": "1225",
+      "name": "Álex Laso",
+      "team": "Racing",
+      "position": "DEL",
+      "price": 900000,
       "price_increment": 0,
       "price_history": {
-        "0": 581760,
-        "1": 581760,
-        "2": 581760,
-        "3": 581760,
-        "7": 581760,
-        "14": 581760,
-        "30": 581760
+        "0": 900000,
+        "1": 900000,
+        "2": 900000,
+        "3": 900000,
+        "7": 900000,
+        "14": 900000,
+        "30": 900000
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/42.png"
+    },
+    {
+      "id": "831",
+      "name": "Alejandro Panach",
+      "team": "Valencia",
+      "position": "DEF",
+      "price": 701094,
+      "price_increment": -373,
+      "price_history": {
+        "0": 701094,
+        "1": 701467,
+        "2": 701583,
+        "3": 700916,
+        "7": 702769,
+        "14": 698015,
+        "30": 639905
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/18.png"
+    },
+    {
+      "id": "835",
+      "name": "Albert Niculaesei",
+      "team": "Elche",
+      "position": "DEF",
+      "price": 803099,
+      "price_increment": 0,
+      "price_history": {
+        "0": 803099,
+        "1": 803099,
+        "2": 803099,
+        "3": 803099,
+        "7": 803099,
+        "14": 803099,
+        "30": 803099
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/14832.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "1031",
+      "name": "Jorge Benito",
+      "team": "Getafe",
+      "position": "POR",
+      "price": 602319,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602319,
+        "1": 602319,
+        "2": 602319,
+        "3": 602319,
+        "7": 602319,
+        "14": 602319,
+        "30": 602319
       },
       "games_played": 0,
       "points_last_season": 0,
       "photo_url": "",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1197",
-      "name": "Javier Gil",
-      "team": "Atlético",
-      "position": "DEF",
-      "price": 715817,
-      "price_increment": -987,
-      "price_history": {
-        "0": 715817,
-        "1": 716804,
-        "2": 717559,
-        "3": 717558,
-        "7": 722363,
-        "14": 724089,
-        "30": 690009
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "1238",
-      "name": "Tamiou Kpebane",
-      "team": "Sevilla",
-      "position": "DEF",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "861",
-      "name": "Djordjije Medenica",
-      "team": "Getafe",
-      "position": "POR",
-      "price": 1560264,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1560264,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/12695.png",
       "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "1226",
-      "name": "Ilya Voloshyn",
-      "team": "Real Madrid",
-      "position": "POR",
-      "price": 732323,
-      "price_increment": -1675,
-      "price_history": {
-        "0": 732323,
-        "1": 733998,
-        "2": 735470,
-        "3": 736215,
-        "7": 744329,
-        "14": 753321,
-        "30": 746181
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "986",
-      "name": "Ferran Gómez",
-      "team": "Espanyol",
-      "position": "MED",
-      "price": 602248,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602248,
-        "1": 602248,
-        "2": 602248,
-        "3": 602248,
-        "7": 602248,
-        "14": 602248,
-        "30": 602248
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "832",
-      "name": "Marco Román",
+      "id": "830",
+      "name": "Iván Alonso",
       "team": "Rayo Vallecano",
-      "position": "MED",
-      "price": 701864,
-      "price_increment": -405,
+      "position": "DEL",
+      "price": 700267,
+      "price_increment": -339,
       "price_history": {
-        "0": 701864,
-        "1": 702269,
-        "2": 702418,
-        "3": 701786,
-        "7": 703792,
-        "14": 699374,
-        "30": 642516
+        "0": 700267,
+        "1": 700606,
+        "2": 700686,
+        "3": 699982,
+        "7": 701670,
+        "14": 696553,
+        "30": 637096
       },
       "points": 0,
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "836",
+      "name": "Mario Rivas",
+      "team": "Real Madrid",
+      "position": "DEF",
+      "price": 720854,
+      "price_increment": -1197,
+      "price_history": {
+        "0": 720854,
+        "1": 722051,
+        "2": 723025,
+        "3": 723252,
+        "7": 729066,
+        "14": 733009,
+        "30": 707151
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/15227.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "921",
+      "name": "Rubén López",
+      "team": "Deportivo",
+      "position": "MED",
+      "price": 501880,
+      "price_increment": 0,
+      "price_history": {
+        "0": 501880,
+        "1": 501880,
+        "2": 501880,
+        "3": 501880,
+        "7": 501880,
+        "14": 501880,
+        "30": 501880
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/13973.png",
+      "team_crest_url": "/static/ff_teams/6.png"
     },
     {
       "id": "829",
@@ -7891,14 +8033,266 @@
       "team_crest_url": "/static/ff_teams/10.png"
     },
     {
-      "id": "858",
-      "name": "Jon Balda",
-      "team": "Real Sociedad",
-      "position": "DEF",
-      "price": 1718912,
+      "id": "915",
+      "name": "Rúben Montero",
+      "team": "Alavés",
+      "position": "POR",
+      "price": 602316,
       "price_increment": 0,
       "price_history": {
-        "0": 1718912,
+        "0": 602316,
+        "1": 602316,
+        "2": 602316,
+        "3": 602316,
+        "7": 602316,
+        "14": 602316,
+        "30": 602316
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/12479.png",
+      "team_crest_url": "/static/ff_teams/28.png"
+    },
+    {
+      "id": "1014",
+      "name": "David Delgado",
+      "team": "Elche",
+      "position": "DEF",
+      "price": 602324,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602324,
+        "1": 602324,
+        "2": 602324,
+        "3": 602324,
+        "7": 602324,
+        "14": 602324,
+        "30": 602324
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "874",
+      "name": "Edu Altozano",
+      "team": "Sevilla",
+      "position": "MED",
+      "price": 700530,
+      "price_increment": -350,
+      "price_history": {
+        "0": 700530,
+        "1": 700880,
+        "2": 700972,
+        "3": 700280,
+        "7": 702020,
+        "14": 697017,
+        "30": 637989
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "650",
+      "name": "Álvaro García",
+      "team": "Villarreal",
+      "position": "DEL",
+      "price": 971436,
+      "price_increment": -11638,
+      "price_history": {
+        "0": 971436,
+        "1": 983074,
+        "2": 994924,
+        "3": 1006480,
+        "7": 1062532,
+        "14": 1158184,
+        "30": 1158184
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "985",
+      "name": "Adrián Rodríguez",
+      "team": "Alavés",
+      "position": "POR",
+      "price": 703509,
+      "price_increment": -474,
+      "price_history": {
+        "0": 703509,
+        "1": 703983,
+        "2": 704204,
+        "3": 703646,
+        "7": 705983,
+        "14": 702290,
+        "30": 648121
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/9897.png",
+      "team_crest_url": "/static/ff_teams/28.png"
+    },
+    {
+      "id": "1017",
+      "name": "Mikel Santos",
+      "team": "Athletic",
+      "position": "POR",
+      "price": 702606,
+      "price_increment": 0,
+      "price_history": {
+        "0": 702606,
+        "1": 702606,
+        "2": 702606,
+        "3": 702606,
+        "7": 702606,
+        "14": 702606,
+        "30": 702606
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/14016.png",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "838",
+      "name": "Sergio José Lozano",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 701065,
+      "price_increment": -372,
+      "price_history": {
+        "0": 701065,
+        "1": 701437,
+        "2": 701552,
+        "3": 700884,
+        "7": 702731,
+        "14": 697964,
+        "30": 639807
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "827",
+      "name": "Ibrahima Sow",
+      "team": "Sevilla",
+      "position": "DEL",
+      "price": 701864,
+      "price_increment": -405,
+      "price_history": {
+        "0": 701864,
+        "1": 702269,
+        "2": 702418,
+        "3": 701786,
+        "7": 703792,
+        "14": 699374,
+        "30": 642516
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/12590.png",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "869",
+      "name": "Miguel Ángel Santaella",
+      "team": "Málaga",
+      "position": "DEF",
+      "price": 401498,
+      "price_increment": 0,
+      "price_history": {
+        "0": 401498,
+        "1": 401498,
+        "2": 401498,
+        "3": 401498,
+        "7": 401498,
+        "14": 401498,
+        "30": 401498
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "1222",
+      "name": "Guillem Víctor",
+      "team": "Barcelona",
+      "position": "DEF",
+      "price": 1000000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1000000,
+        "1": 1000000,
+        "2": 1000000,
+        "3": 1000000,
+        "7": 1000000,
+        "14": 1000000,
+        "30": 1000000
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "1239",
+      "name": "Beñat Larrea",
+      "team": "Athletic",
+      "position": "DEF",
+      "price": 1000000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1000000,
+        "1": 1000000,
+        "2": 1000000,
+        "3": 1000000,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "832",
+      "name": "Marco Román",
+      "team": "Rayo Vallecano",
+      "position": "MED",
+      "price": 701864,
+      "price_increment": -405,
+      "price_history": {
+        "0": 701864,
+        "1": 702269,
+        "2": 702418,
+        "3": 701786,
+        "7": 703792,
+        "14": 699374,
+        "30": 642516
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "864",
+      "name": "Carlos Giménez",
+      "team": "Atlético",
+      "position": "DEF",
+      "price": 1718547,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1718547,
         "1": 0,
         "2": 0,
         "3": 0,
@@ -7907,8 +8301,72 @@
         "30": 0
       },
       "games_played": 0,
-      "photo_url": "/static/ff_players/13040.png",
-      "team_crest_url": "/static/ff_teams/16.png"
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "986",
+      "name": "Ferran Gómez",
+      "team": "Espanyol",
+      "position": "MED",
+      "price": 602248,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602248,
+        "1": 602248,
+        "2": 602248,
+        "3": 602248,
+        "7": 602248,
+        "14": 602248,
+        "30": 602248
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/7.png"
+    },
+    {
+      "id": "933",
+      "name": "Joselillo Gaitán",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 602292,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602292,
+        "1": 602292,
+        "2": 602292,
+        "3": 602292,
+        "7": 602292,
+        "14": 602292,
+        "30": 602292
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "919",
+      "name": "Jorge Castillo",
+      "team": "Atlético",
+      "position": "MED",
+      "price": 743621,
+      "price_increment": -2145,
+      "price_history": {
+        "0": 743621,
+        "1": 745766,
+        "2": 747728,
+        "3": 748984,
+        "7": 759363,
+        "14": 773327,
+        "30": 784619
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/18214.png",
+      "team_crest_url": "/static/ff_teams/2.png"
     },
     {
       "id": "839",
@@ -7932,21 +8390,296 @@
       "team_crest_url": "/static/ff_teams/15.png"
     },
     {
-      "id": "1047",
-      "name": "Quique Teijo",
-      "team": "Deportivo",
+      "id": "939",
+      "name": "Alexis Ciria",
+      "team": "Real Madrid",
+      "position": "DEL",
+      "price": 703914,
+      "price_increment": -491,
+      "price_history": {
+        "0": 703914,
+        "1": 704405,
+        "2": 704643,
+        "3": 704104,
+        "7": 706522,
+        "14": 703010,
+        "30": 649506
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "866",
+      "name": "Antal Yaakobishvili",
+      "team": "Atlético",
       "position": "DEF",
-      "price": 602257,
+      "price": 1722526,
       "price_increment": 0,
       "price_history": {
-        "0": 602257,
-        "1": 602257,
-        "2": 602257,
-        "3": 602257,
-        "7": 602257,
-        "14": 602257,
-        "30": 602257
+        "0": 1722526,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
       },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/11701.png",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "929",
+      "name": "Iker Muñoz",
+      "team": "Sevilla",
+      "position": "DEF",
+      "price": 700530,
+      "price_increment": -350,
+      "price_history": {
+        "0": 700530,
+        "1": 700880,
+        "2": 700972,
+        "3": 700280,
+        "7": 702020,
+        "14": 697017,
+        "30": 637989
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "913",
+      "name": "Jesús Fortea",
+      "team": "Real Madrid",
+      "position": "DEF",
+      "price": 802099,
+      "price_increment": 0,
+      "price_history": {
+        "0": 802099,
+        "1": 802099,
+        "2": 802099,
+        "3": 802099,
+        "7": 802099,
+        "14": 802099,
+        "30": 802099
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/15961.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "910",
+      "name": "Antonio Martínez Bastida",
+      "team": "Elche",
+      "position": "MED",
+      "price": 602324,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602324,
+        "1": 602324,
+        "2": 602324,
+        "3": 602324,
+        "7": 602324,
+        "14": 602324,
+        "30": 602324
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/16014.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "1087",
+      "name": "Lander Pinillos",
+      "team": "Alavés",
+      "position": "MED",
+      "price": 501929,
+      "price_increment": 0,
+      "price_history": {
+        "0": 501929,
+        "1": 501929,
+        "2": 501929,
+        "3": 501929,
+        "7": 501929,
+        "14": 501929,
+        "30": 501929
+      },
+      "games_played": 0,
+      "points_last_season": 1,
+      "photo_url": "/static/ff_players/15423.png",
+      "team_crest_url": "/static/ff_teams/28.png"
+    },
+    {
+      "id": "975",
+      "name": "Taufik Seidu",
+      "team": "Atlético",
+      "position": "MED",
+      "price": 602316,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602316,
+        "1": 602316,
+        "2": 602316,
+        "3": 602316,
+        "7": 602316,
+        "14": 602316,
+        "30": 602316
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/13871.png",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "983",
+      "name": "Pol Fortuny",
+      "team": "Real Madrid",
+      "position": "MED",
+      "price": 602234,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602234,
+        "1": 602234,
+        "2": 602234,
+        "3": 602234,
+        "7": 602234,
+        "14": 602234,
+        "30": 602234
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "905",
+      "name": "Mahamoud Barry",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 602292,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602292,
+        "1": 602292,
+        "2": 602292,
+        "3": 602292,
+        "7": 602292,
+        "14": 602292,
+        "30": 602292
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "848",
+      "name": "Adrián Riquelme",
+      "team": "Getafe",
+      "position": "MED",
+      "price": 602324,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602324,
+        "1": 602324,
+        "2": 602324,
+        "3": 602324,
+        "7": 602324,
+        "14": 602324,
+        "30": 602324
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/8.png"
+    },
+    {
+      "id": "868",
+      "name": "Raúl Jiménez",
+      "team": "Valencia",
+      "position": "POR",
+      "price": 1561503,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1561503,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/18.png"
+    },
+    {
+      "id": "1072",
+      "name": "Adama Timera",
+      "team": "Espanyol",
+      "position": "DEF",
+      "price": 701065,
+      "price_increment": -372,
+      "price_history": {
+        "0": 701065,
+        "1": 701437,
+        "2": 701552,
+        "3": 700884,
+        "7": 702731,
+        "14": 697964,
+        "30": 639807
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/17445.png",
+      "team_crest_url": "/static/ff_teams/7.png"
+    },
+    {
+      "id": "1054",
+      "name": "Jorge Cestero",
+      "team": "Real Madrid",
+      "position": "MED",
+      "price": 701015,
+      "price_increment": -370,
+      "price_history": {
+        "0": 701015,
+        "1": 701385,
+        "2": 701498,
+        "3": 700828,
+        "7": 702665,
+        "14": 697875,
+        "30": 639639
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 2,
+      "photo_url": "/static/ff_players/16948.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "1235",
+      "name": "Martín Ochoa",
+      "team": "Deportivo",
+      "position": "DEL",
+      "price": 1000000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1000000,
+        "1": 1000000,
+        "2": 1000000,
+        "3": 1000000,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "points": 0,
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/6.png"
@@ -7993,466 +8726,6 @@
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
-      "id": "1222",
-      "name": "Guillem Víctor",
-      "team": "Barcelona",
-      "position": "DEF",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 1000000,
-        "14": 1000000,
-        "30": 1000000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1218",
-      "name": "Mauro Roca",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 850000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 850000,
-        "1": 850000,
-        "2": 850000,
-        "3": 850000,
-        "7": 850000,
-        "14": 850000,
-        "30": 850000
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "1221",
-      "name": "Álex Campos",
-      "team": "Barcelona",
-      "position": "DEF",
-      "price": 850000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 850000,
-        "1": 850000,
-        "2": 850000,
-        "3": 850000,
-        "7": 850000,
-        "14": 850000,
-        "30": 850000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1219",
-      "name": "Sergio Barrera",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 900000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 900000,
-        "1": 900000,
-        "2": 900000,
-        "3": 900000,
-        "7": 900000,
-        "14": 900000,
-        "30": 900000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "1217",
-      "name": "Orian Goren",
-      "team": "Barcelona",
-      "position": "MED",
-      "price": 761685,
-      "price_increment": -2898,
-      "price_history": {
-        "0": 761685,
-        "1": 764583,
-        "2": 767329,
-        "3": 769402,
-        "7": 783402,
-        "14": 805317,
-        "30": 846095
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1216",
-      "name": "Ebrima Tunkara",
-      "team": "Barcelona",
-      "position": "MED",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 1000000,
-        "14": 1000000,
-        "30": 1000000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1211",
-      "name": "Víctor Mullerat",
-      "team": "Espanyol",
-      "position": "DEL",
-      "price": 699935,
-      "price_increment": -325,
-      "price_history": {
-        "0": 699935,
-        "1": 700260,
-        "2": 700326,
-        "3": 699607,
-        "7": 701228,
-        "14": 695963,
-        "30": 635965
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "878",
-      "name": "Javi Navarro",
-      "team": "Real Madrid",
-      "position": "POR",
-      "price": 714905,
-      "price_increment": -949,
-      "price_history": {
-        "0": 714905,
-        "1": 715854,
-        "2": 716569,
-        "3": 716527,
-        "7": 721149,
-        "14": 722473,
-        "30": 686906
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/16735.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "998",
-      "name": "Marc Jurado",
-      "team": "Valencia",
-      "position": "DEF",
-      "price": 602292,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602292,
-        "1": 602292,
-        "2": 602292,
-        "3": 602292,
-        "7": 602292,
-        "14": 602292,
-        "30": 602292
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "917",
-      "name": "Joseph Otu",
-      "team": "Málaga",
-      "position": "MED",
-      "price": 705001,
-      "price_increment": -536,
-      "price_history": {
-        "0": 705001,
-        "1": 705537,
-        "2": 705823,
-        "3": 705333,
-        "7": 707970,
-        "14": 704935,
-        "30": 653203
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/18378.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "1232",
-      "name": "Aldiyar Nurgali",
-      "team": "Levante",
-      "position": "MED",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "997",
-      "name": "Andrés Céspedes",
-      "team": "Málaga",
-      "position": "POR",
-      "price": 696473,
-      "price_increment": -181,
-      "price_history": {
-        "0": 696473,
-        "1": 696654,
-        "2": 696570,
-        "3": 695694,
-        "7": 696621,
-        "14": 689832,
-        "30": 624183
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/14177.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "890",
-      "name": "Sergio Mestre",
-      "team": "Real Madrid",
-      "position": "POR",
-      "price": 677860,
-      "price_increment": 0,
-      "price_history": {
-        "0": 677860,
-        "1": 677860,
-        "2": 677860,
-        "3": 677860,
-        "7": 677860,
-        "14": 677860,
-        "30": 677860
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/10767.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "913",
-      "name": "Jesús Fortea",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 802099,
-      "price_increment": 0,
-      "price_history": {
-        "0": 802099,
-        "1": 802099,
-        "2": 802099,
-        "3": 802099,
-        "7": 802099,
-        "14": 802099,
-        "30": 802099
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/15961.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "933",
-      "name": "Joselillo Gaitán",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 602292,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602292,
-        "1": 602292,
-        "2": 602292,
-        "3": 602292,
-        "7": 602292,
-        "14": 602292,
-        "30": 602292
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "1014",
-      "name": "David Delgado",
-      "team": "Elche",
-      "position": "DEF",
-      "price": 602324,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602324,
-        "1": 602324,
-        "2": 602324,
-        "3": 602324,
-        "7": 602324,
-        "14": 602324,
-        "30": 602324
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/21.png"
-    },
-    {
-      "id": "1087",
-      "name": "Lander Pinillos",
-      "team": "Alavés",
-      "position": "MED",
-      "price": 501929,
-      "price_increment": 0,
-      "price_history": {
-        "0": 501929,
-        "1": 501929,
-        "2": 501929,
-        "3": 501929,
-        "7": 501929,
-        "14": 501929,
-        "30": 501929
-      },
-      "games_played": 0,
-      "points_last_season": 1,
-      "photo_url": "/static/ff_players/15423.png",
-      "team_crest_url": "/static/ff_teams/28.png"
-    },
-    {
-      "id": "857",
-      "name": "Hugo de Llanos",
-      "team": "Real Madrid",
-      "position": "MED",
-      "price": 1622168,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1622168,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "921",
-      "name": "Rubén López",
-      "team": "Deportivo",
-      "position": "MED",
-      "price": 501880,
-      "price_increment": 0,
-      "price_history": {
-        "0": 501880,
-        "1": 501880,
-        "2": 501880,
-        "3": 501880,
-        "7": 501880,
-        "14": 501880,
-        "30": 501880
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/13973.png",
-      "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "1210",
-      "name": "Jesús Martínez",
-      "team": "Getafe",
-      "position": "MED",
-      "price": 800000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 800000,
-        "1": 800000,
-        "2": 800000,
-        "3": 800000,
-        "7": 800000,
-        "14": 800000,
-        "30": 800000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/8.png"
-    },
-    {
-      "id": "859",
-      "name": "Ian Forns",
-      "team": "Betis",
-      "position": "DEF",
-      "price": 500000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 500000,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/4.png"
-    },
-    {
-      "id": "1239",
-      "name": "Beñat Larrea",
-      "team": "Athletic",
-      "position": "DEF",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
       "id": "902",
       "name": "Jordi Pesquer",
       "team": "Barcelona",
@@ -8474,425 +8747,45 @@
       "team_crest_url": "/static/ff_teams/3.png"
     },
     {
-      "id": "1095",
-      "name": "Álvaro de Pablo",
-      "team": "Betis",
-      "position": "POR",
-      "price": 700000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 700000,
-        "1": 700000,
-        "2": 700000,
-        "3": 700000,
-        "7": 700000,
-        "14": 700000,
-        "30": 700000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/4.png"
-    },
-    {
-      "id": "922",
-      "name": "Lamini Fati",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 677955,
-      "price_increment": 0,
-      "price_history": {
-        "0": 677955,
-        "1": 677955,
-        "2": 677955,
-        "3": 677955,
-        "7": 677955,
-        "14": 677955,
-        "30": 677955
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "836",
-      "name": "Mario Rivas",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 720854,
-      "price_increment": -1197,
-      "price_history": {
-        "0": 720854,
-        "1": 722051,
-        "2": 723025,
-        "3": 723252,
-        "7": 729066,
-        "14": 733009,
-        "30": 707151
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/15227.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "915",
-      "name": "Rúben Montero",
-      "team": "Alavés",
-      "position": "POR",
-      "price": 602316,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602316,
-        "1": 602316,
-        "2": 602316,
-        "3": 602316,
-        "7": 602316,
-        "14": 602316,
-        "30": 602316
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/12479.png",
-      "team_crest_url": "/static/ff_teams/28.png"
-    },
-    {
-      "id": "650",
-      "name": "Álvaro García",
-      "team": "Villarreal",
+      "id": "1220",
+      "name": "Aritz Conde",
+      "team": "Athletic",
       "position": "DEL",
-      "price": 971436,
-      "price_increment": -11638,
+      "price": 900000,
+      "price_increment": 0,
       "price_history": {
-        "0": 971436,
-        "1": 983074,
-        "2": 994924,
-        "3": 1006480,
-        "7": 1062532,
-        "14": 1158184,
-        "30": 1158184
+        "0": 900000,
+        "1": 900000,
+        "2": 900000,
+        "3": 900000,
+        "7": 900000,
+        "14": 900000,
+        "30": 900000
       },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "1198",
+      "name": "César Bonafé",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 1057681,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1057681,
+        "1": 1057681,
+        "2": 1057681,
+        "3": 1057681,
+        "7": 1057681,
+        "14": 1057681,
+        "30": 1057681
+      },
+      "points": 0,
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "1072",
-      "name": "Adama Timera",
-      "team": "Espanyol",
-      "position": "DEF",
-      "price": 701065,
-      "price_increment": -372,
-      "price_history": {
-        "0": 701065,
-        "1": 701437,
-        "2": 701552,
-        "3": 700884,
-        "7": 702731,
-        "14": 697964,
-        "30": 639807
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/17445.png",
-      "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "985",
-      "name": "Adrián Rodríguez",
-      "team": "Alavés",
-      "position": "POR",
-      "price": 703509,
-      "price_increment": -474,
-      "price_history": {
-        "0": 703509,
-        "1": 703983,
-        "2": 704204,
-        "3": 703646,
-        "7": 705983,
-        "14": 702290,
-        "30": 648121
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/9897.png",
-      "team_crest_url": "/static/ff_teams/28.png"
-    },
-    {
-      "id": "831",
-      "name": "Alejandro Panach",
-      "team": "Valencia",
-      "position": "DEF",
-      "price": 701094,
-      "price_increment": -373,
-      "price_history": {
-        "0": 701094,
-        "1": 701467,
-        "2": 701583,
-        "3": 700916,
-        "7": 702769,
-        "14": 698015,
-        "30": 639905
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "912",
-      "name": "Óscar Marcos",
-      "team": "Celta",
-      "position": "DEL",
-      "price": 602257,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602257,
-        "1": 602257,
-        "2": 602257,
-        "3": 602257,
-        "7": 602257,
-        "14": 602257,
-        "30": 602257
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/16156.png",
-      "team_crest_url": "/static/ff_teams/5.png"
-    },
-    {
-      "id": "929",
-      "name": "Iker Muñoz",
-      "team": "Sevilla",
-      "position": "DEF",
-      "price": 700530,
-      "price_increment": -350,
-      "price_history": {
-        "0": 700530,
-        "1": 700880,
-        "2": 700972,
-        "3": 700280,
-        "7": 702020,
-        "14": 697017,
-        "30": 637989
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "1235",
-      "name": "Martín Ochoa",
-      "team": "Deportivo",
-      "position": "DEL",
-      "price": 1000000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1000000,
-        "1": 1000000,
-        "2": 1000000,
-        "3": 1000000,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "919",
-      "name": "Jorge Castillo",
-      "team": "Atlético",
-      "position": "MED",
-      "price": 743621,
-      "price_increment": -2145,
-      "price_history": {
-        "0": 743621,
-        "1": 745766,
-        "2": 747728,
-        "3": 748984,
-        "7": 759363,
-        "14": 773327,
-        "30": 784619
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/18214.png",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "939",
-      "name": "Alexis Ciria",
-      "team": "Real Madrid",
-      "position": "DEL",
-      "price": 703914,
-      "price_increment": -491,
-      "price_history": {
-        "0": 703914,
-        "1": 704405,
-        "2": 704643,
-        "3": 704104,
-        "7": 706522,
-        "14": 703010,
-        "30": 649506
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "866",
-      "name": "Antal Yaakobishvili",
-      "team": "Atlético",
-      "position": "DEF",
-      "price": 1722526,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1722526,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/11701.png",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "1162",
-      "name": "Jorge Castellanos",
-      "team": "Racing",
-      "position": "MED",
-      "price": 704174,
-      "price_increment": -502,
-      "price_history": {
-        "0": 704174,
-        "1": 704676,
-        "2": 704926,
-        "3": 704398,
-        "7": 706870,
-        "14": 703471,
-        "30": 639807
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/42.png"
-    },
-    {
-      "id": "1155",
-      "name": "Adrián Molina",
-      "team": "Rayo Vallecano",
-      "position": "POR",
-      "price": 701687,
-      "price_increment": -398,
-      "price_history": {
-        "0": 701687,
-        "1": 702085,
-        "2": 702227,
-        "3": 701587,
-        "7": 703560,
-        "14": 699067,
-        "30": 641925
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/13813.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "1223",
-      "name": "Jesús Cruz",
-      "team": "Sevilla",
-      "position": "DEL",
-      "price": 800000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 800000,
-        "1": 800000,
-        "2": 800000,
-        "3": 800000,
-        "7": 800000,
-        "14": 800000,
-        "30": 800000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "1152",
-      "name": "Coke Carrillo",
-      "team": "Celta",
-      "position": "POR",
-      "price": 1567556,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1567556,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/9638.png",
-      "team_crest_url": "/static/ff_teams/5.png"
-    },
-    {
-      "id": "983",
-      "name": "Pol Fortuny",
-      "team": "Real Madrid",
-      "position": "MED",
-      "price": 602234,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602234,
-        "1": 602234,
-        "2": 602234,
-        "3": 602234,
-        "7": 602234,
-        "14": 602234,
-        "30": 602234
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "975",
-      "name": "Taufik Seidu",
-      "team": "Atlético",
-      "position": "MED",
-      "price": 602316,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602316,
-        "1": 602316,
-        "2": 602316,
-        "3": 602316,
-        "7": 602316,
-        "14": 602316,
-        "30": 602316
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/13871.png",
-      "team_crest_url": "/static/ff_teams/2.png"
     },
     {
       "id": "896",
@@ -8913,111 +8806,6 @@
       "games_played": 0,
       "photo_url": "",
       "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "905",
-      "name": "Mahamoud Barry",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 602292,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602292,
-        "1": 602292,
-        "2": 602292,
-        "3": 602292,
-        "7": 602292,
-        "14": 602292,
-        "30": 602292
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "1237",
-      "name": "Bafode Gassama",
-      "team": "Getafe",
-      "position": "DEF",
-      "price": 900000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 900000,
-        "1": 900000,
-        "2": 900000,
-        "3": 900000,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/8.png"
-    },
-    {
-      "id": "1017",
-      "name": "Mikel Santos",
-      "team": "Athletic",
-      "position": "POR",
-      "price": 702606,
-      "price_increment": 0,
-      "price_history": {
-        "0": 702606,
-        "1": 702606,
-        "2": 702606,
-        "3": 702606,
-        "7": 702606,
-        "14": 702606,
-        "30": 702606
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/14016.png",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
-      "id": "1015",
-      "name": "Selton Sánchez",
-      "team": "Athletic",
-      "position": "MED",
-      "price": 602257,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602257,
-        "1": 602257,
-        "2": 602257,
-        "3": 602257,
-        "7": 602257,
-        "14": 602257,
-        "30": 602257
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 15,
-      "photo_url": "/static/ff_players/16810.png",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
-      "id": "1191",
-      "name": "Mario González",
-      "team": "Valencia",
-      "position": "MED",
-      "price": 760408,
-      "price_increment": 0,
-      "price_history": {
-        "0": 760408,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/18.png"
     },
     {
       "id": "1055",
@@ -9041,49 +8829,6 @@
       "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "1102",
-      "name": "Miguel Cubo",
-      "team": "Atlético",
-      "position": "DEL",
-      "price": 700750,
-      "price_increment": -359,
-      "price_history": {
-        "0": 700750,
-        "1": 701109,
-        "2": 701210,
-        "3": 700528,
-        "7": 702312,
-        "14": 697407,
-        "30": 638737
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/17529.png",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "838",
-      "name": "Sergio José Lozano",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 701065,
-      "price_increment": -372,
-      "price_history": {
-        "0": 701065,
-        "1": 701437,
-        "2": 701552,
-        "3": 700884,
-        "7": 702731,
-        "14": 697964,
-        "30": 639807
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
       "id": "1110",
       "name": "Aitor Crespo",
       "team": "Racing",
@@ -9104,24 +8849,167 @@
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
-      "id": "869",
-      "name": "Miguel Ángel Santaella",
-      "team": "Málaga",
-      "position": "DEF",
-      "price": 401498,
+      "id": "1156",
+      "name": "Moha Hamdoune",
+      "team": "Getafe",
+      "position": "MED",
+      "price": 800000,
       "price_increment": 0,
       "price_history": {
-        "0": 401498,
-        "1": 401498,
-        "2": 401498,
-        "3": 401498,
-        "7": 401498,
-        "14": 401498,
-        "30": 401498
+        "0": 800000,
+        "1": 800000,
+        "2": 800000,
+        "3": 800000,
+        "7": 800000,
+        "14": 800000,
+        "30": 800000
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/8.png"
+    },
+    {
+      "id": "865",
+      "name": "Eneko Ortiz",
+      "team": "Villarreal",
+      "position": "DEF",
+      "price": 1718986,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1718986,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/8986.png",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "1234",
+      "name": "Adrián Pérez",
+      "team": "Sevilla",
+      "position": "DEF",
+      "price": 700000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 700000,
+        "1": 700000,
+        "2": 700000,
+        "3": 700000,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "861",
+      "name": "Djordjije Medenica",
+      "team": "Getafe",
+      "position": "POR",
+      "price": 1560264,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1560264,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/12695.png",
+      "team_crest_url": "/static/ff_teams/8.png"
+    },
+    {
+      "id": "858",
+      "name": "Jon Balda",
+      "team": "Real Sociedad",
+      "position": "DEF",
+      "price": 1718912,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1718912,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/13040.png",
+      "team_crest_url": "/static/ff_teams/16.png"
+    },
+    {
+      "id": "1095",
+      "name": "Álvaro de Pablo",
+      "team": "Betis",
+      "position": "POR",
+      "price": 700000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 700000,
+        "1": 700000,
+        "2": 700000,
+        "3": 700000,
+        "7": 700000,
+        "14": 700000,
+        "30": 700000
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/4.png"
+    },
+    {
+      "id": "1191",
+      "name": "Mario González",
+      "team": "Valencia",
+      "position": "MED",
+      "price": 760408,
+      "price_increment": 0,
+      "price_history": {
+        "0": 760408,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
       },
       "games_played": 0,
       "photo_url": "",
-      "team_crest_url": "/static/ff_teams/11.png"
+      "team_crest_url": "/static/ff_teams/18.png"
+    },
+    {
+      "id": "1197",
+      "name": "Javier Gil",
+      "team": "Atlético",
+      "position": "DEF",
+      "price": 715817,
+      "price_increment": -987,
+      "price_history": {
+        "0": 715817,
+        "1": 716804,
+        "2": 717559,
+        "3": 717558,
+        "7": 722363,
+        "14": 724089,
+        "30": 690009
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/2.png"
     },
     {
       "id": "900",
@@ -9267,36 +9155,6 @@
       ],
       "photo_url": "/static/ff_players/4511.png",
       "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "699",
-      "name": "Ibrahima Konaté",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 39892197,
-      "price_increment": -781015,
-      "price_history": {
-        "0": 39892197,
-        "1": 40673212,
-        "2": 41358582,
-        "3": 41633723,
-        "7": 42300282,
-        "14": 49733307,
-        "30": 46592434
-      },
-      "points": 56,
-      "avg_points": 4.3,
-      "last_points": 1,
-      "games_played": 13,
-      "fitness": [
-        4,
-        7,
-        9,
-        5,
-        1
-      ],
-      "photo_url": "/static/ff_players/4884.png",
-      "team_crest_url": "/static/ff_teams/15.png"
     },
     {
       "id": "844",
@@ -9914,6 +9772,36 @@
       ],
       "photo_url": "/static/ff_players/3724.png",
       "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "837",
+      "name": "Mujaid Sadick",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 1386833,
+      "price_increment": -26476,
+      "price_history": {
+        "0": 1386833,
+        "1": 1413309,
+        "2": 1440931,
+        "3": 1470149,
+        "7": 1590608,
+        "14": 1821561,
+        "30": 1988490
+      },
+      "points": 34,
+      "avg_points": 3.4,
+      "last_points": 1,
+      "games_played": 10,
+      "fitness": [
+        9,
+        2,
+        5,
+        2,
+        1
+      ],
+      "photo_url": "/static/ff_players/5228.png",
+      "team_crest_url": "/static/ff_teams/14.png"
     },
     {
       "id": "725",
@@ -11586,37 +11474,6 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "749",
-      "name": "Peque",
-      "team": "Sevilla",
-      "position": "DEL",
-      "price": 752370,
-      "price_increment": -2510,
-      "price_history": {
-        "0": 752370,
-        "1": 754880,
-        "2": 757222,
-        "3": 758873,
-        "7": 771007,
-        "14": 788822,
-        "30": 814398
-      },
-      "points": 33,
-      "avg_points": 4.1,
-      "last_points": 2,
-      "games_played": 8,
-      "points_last_season": 72,
-      "fitness": [
-        2,
-        1,
-        8,
-        8,
-        2
-      ],
-      "photo_url": "/static/ff_players/10341.png",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
       "id": "1175",
       "name": "Adama Traoré",
       "team": "Deportivo",
@@ -12278,28 +12135,6 @@
       "team_crest_url": "/static/ff_teams/13.png"
     },
     {
-      "id": "1190",
-      "name": "Diego Ferrer",
-      "team": "Getafe",
-      "position": "POR",
-      "price": 701258,
-      "price_increment": -380,
-      "price_history": {
-        "0": 701258,
-        "1": 701638,
-        "2": 701761,
-        "3": 701101,
-        "7": 702985,
-        "14": 698303,
-        "30": 640458
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/8.png"
-    },
-    {
       "id": "911",
       "name": "Marcos Navarro",
       "team": "Valencia",
@@ -12889,37 +12724,6 @@
       "team_crest_url": "/static/ff_teams/2.png"
     },
     {
-      "id": "1041",
-      "name": "Kiko Femenia",
-      "team": "Getafe",
-      "position": "DEF",
-      "price": 739489,
-      "price_increment": -1973,
-      "price_history": {
-        "0": 739489,
-        "1": 741462,
-        "2": 743245,
-        "3": 744314,
-        "7": 753864,
-        "14": 766008,
-        "30": 770562
-      },
-      "points": 11,
-      "avg_points": 1.2,
-      "last_points": 3,
-      "games_played": 9,
-      "points_last_season": 113,
-      "fitness": [
-        0,
-        0,
-        1,
-        1,
-        3
-      ],
-      "photo_url": "/static/ff_players/3178.png",
-      "team_crest_url": "/static/ff_teams/8.png"
-    },
-    {
       "id": "1069",
       "name": "Jorge Cabello",
       "team": "Levante",
@@ -12992,6 +12796,28 @@
       "games_played": 0,
       "photo_url": "/static/ff_players/16359.png",
       "team_crest_url": "/static/ff_teams/42.png"
+    },
+    {
+      "id": "1190",
+      "name": "Diego Ferrer",
+      "team": "Getafe",
+      "position": "POR",
+      "price": 701258,
+      "price_increment": -380,
+      "price_history": {
+        "0": 701258,
+        "1": 701638,
+        "2": 701761,
+        "3": 701101,
+        "7": 702985,
+        "14": 698303,
+        "30": 640458
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/8.png"
     },
     {
       "id": "661",
@@ -13373,6 +13199,37 @@
       ],
       "photo_url": "/static/ff_players/11230.png",
       "team_crest_url": "/static/ff_teams/13.png"
+    },
+    {
+      "id": "1041",
+      "name": "Kiko Femenia",
+      "team": "Getafe",
+      "position": "DEF",
+      "price": 739489,
+      "price_increment": -1973,
+      "price_history": {
+        "0": 739489,
+        "1": 741462,
+        "2": 743245,
+        "3": 744314,
+        "7": 753864,
+        "14": 766008,
+        "30": 770562
+      },
+      "points": 11,
+      "avg_points": 1.2,
+      "last_points": 3,
+      "games_played": 9,
+      "points_last_season": 113,
+      "fitness": [
+        0,
+        0,
+        1,
+        1,
+        3
+      ],
+      "photo_url": "/static/ff_players/3178.png",
+      "team_crest_url": "/static/ff_teams/8.png"
     },
     {
       "id": "1159",
@@ -13838,6 +13695,37 @@
       "points_last_season": 0,
       "photo_url": "/static/ff_players/16723.png",
       "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "749",
+      "name": "Peque",
+      "team": "Sevilla",
+      "position": "DEL",
+      "price": 752370,
+      "price_increment": -2510,
+      "price_history": {
+        "0": 752370,
+        "1": 754880,
+        "2": 757222,
+        "3": 758873,
+        "7": 771007,
+        "14": 788822,
+        "30": 814398
+      },
+      "points": 33,
+      "avg_points": 4.1,
+      "last_points": 2,
+      "games_played": 8,
+      "points_last_season": 72,
+      "fitness": [
+        2,
+        1,
+        8,
+        8,
+        2
+      ],
+      "photo_url": "/static/ff_players/10341.png",
+      "team_crest_url": "/static/ff_teams/17.png"
     },
     {
       "id": "1077",
@@ -15268,6 +15156,205 @@
       "team_crest_url": "/static/ff_teams/6.png"
     },
     {
+      "id": "846",
+      "name": "Christantus Uche",
+      "team": "Getafe",
+      "position": "DEL",
+      "price": 937833,
+      "price_increment": -10238,
+      "price_history": {
+        "0": 937833,
+        "1": 948071,
+        "2": 958462,
+        "3": 968498,
+        "7": 1017813,
+        "14": 1117264,
+        "30": 1445530
+      },
+      "games_played": 0,
+      "points_last_season": 20,
+      "photo_url": "/static/ff_players/13780.png",
+      "team_crest_url": "/static/ff_teams/8.png"
+    },
+    {
+      "id": "751",
+      "name": "Pedro Díaz",
+      "team": "Rayo Vallecano",
+      "position": "MED",
+      "price": 739647,
+      "price_increment": -1980,
+      "price_history": {
+        "0": 739647,
+        "1": 741627,
+        "2": 743416,
+        "3": 744492,
+        "7": 752702,
+        "14": 764463,
+        "30": 739887
+      },
+      "points": 46,
+      "avg_points": 3.1,
+      "last_points": 2,
+      "games_played": 15,
+      "points_last_season": 98,
+      "fitness": [
+        3,
+        2,
+        5,
+        2,
+        2
+      ],
+      "photo_url": "/static/ff_players/3623.png",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "889",
+      "name": "Marco de la Sías",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 700530,
+      "price_increment": -350,
+      "price_history": {
+        "0": 700530,
+        "1": 700880,
+        "2": 700972,
+        "3": 700280,
+        "7": 702020,
+        "14": 697017,
+        "30": 637989
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "771",
+      "name": "Jeremy Toljan",
+      "team": "Levante",
+      "position": "DEF",
+      "price": 752031,
+      "price_increment": -2496,
+      "price_history": {
+        "0": 752031,
+        "1": 754527,
+        "2": 756854,
+        "3": 758490,
+        "7": 770555,
+        "14": 788221,
+        "30": 813244
+      },
+      "points": 20,
+      "avg_points": 1.7,
+      "last_points": 2,
+      "games_played": 12,
+      "points_last_season": 118,
+      "fitness": [
+        2,
+        0,
+        2,
+        5,
+        2
+      ],
+      "photo_url": "/static/ff_players/4976.png",
+      "team_crest_url": "/static/ff_teams/10.png"
+    },
+    {
+      "id": "758",
+      "name": "Federico Redondo",
+      "team": "Elche",
+      "position": "MED",
+      "price": 3330642,
+      "price_increment": -80100,
+      "price_history": {
+        "0": 3330642,
+        "1": 3410742,
+        "2": 3492495,
+        "3": 3571583,
+        "7": 3697788,
+        "14": 3730436,
+        "30": 2575810
+      },
+      "points": 61,
+      "avg_points": 4.7,
+      "last_points": 3,
+      "games_played": 13,
+      "points_last_season": 18,
+      "fitness": [
+        6,
+        6,
+        0,
+        3,
+        3
+      ],
+      "photo_url": "/static/ff_players/15505.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "1058",
+      "name": "Raúl De Tomás",
+      "team": "Rayo Vallecano",
+      "position": "DEL",
+      "price": 715972,
+      "price_increment": -993,
+      "price_history": {
+        "0": 715972,
+        "1": 716965,
+        "2": 717727,
+        "3": 717733,
+        "7": 722567,
+        "14": 724089,
+        "30": 690009
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/1123.png",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "1128",
+      "name": "Alejandro Primo",
+      "team": "Levante",
+      "position": "POR",
+      "price": 1104126,
+      "price_increment": 0,
+      "price_history": {
+        "0": 1104126,
+        "1": 1104126,
+        "2": 1104126,
+        "3": 1104126,
+        "7": 1104126,
+        "14": 1104126,
+        "30": 1104126
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/10191.png",
+      "team_crest_url": "/static/ff_teams/10.png"
+    },
+    {
+      "id": "883",
+      "name": "Manuel Ángel Castillo",
+      "team": "Sevilla",
+      "position": "MED",
+      "price": 900000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 900000,
+        "1": 900000,
+        "2": 900000,
+        "3": 900000,
+        "7": 900000,
+        "14": 900000,
+        "30": 900000
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
       "id": "1062",
       "name": "Unai Santos",
       "team": "Osasuna",
@@ -15296,193 +15383,159 @@
       "team_crest_url": "/static/ff_teams/13.png"
     },
     {
-      "id": "1063",
-      "name": "Álvaro Djaló",
-      "team": "Athletic",
-      "position": "DEL",
-      "price": 703558,
-      "price_increment": -476,
-      "price_history": {
-        "0": 703558,
-        "1": 704034,
-        "2": 704257,
-        "3": 703702,
-        "7": 706049,
-        "14": 702378,
-        "30": 648291
-      },
-      "points": 1,
-      "avg_points": 1,
-      "last_points": 1,
-      "games_played": 1,
-      "fitness": [
-        1
-      ],
-      "photo_url": "/static/ff_players/11983.png",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
-      "id": "801",
-      "name": "Dani Requena",
-      "team": "Levante",
-      "position": "MED",
-      "price": 910812,
-      "price_increment": -9112,
-      "price_history": {
-        "0": 910812,
-        "1": 919924,
-        "2": 929142,
-        "3": 937957,
-        "7": 944006,
-        "14": 927063,
-        "30": 765533
-      },
-      "points": 45,
-      "avg_points": 3.5,
-      "last_points": 1,
-      "games_played": 13,
-      "fitness": [
-        3,
-        10,
-        1,
-        2,
-        1
-      ],
-      "photo_url": "/static/ff_players/12598.png",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "936",
-      "name": "Pablo Rosón",
-      "team": "Levante",
-      "position": "MED",
-      "price": 602249,
-      "price_increment": 0,
-      "price_history": {
-        "0": 602249,
-        "1": 602249,
-        "2": 602249,
-        "3": 602249,
-        "7": 602249,
-        "14": 602249,
-        "30": 602249
-      },
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "789",
-      "name": "Ryunosuke Sato",
+      "id": "748",
+      "name": "Aliou Dieng",
       "team": "Valencia",
-      "position": "DEL",
-      "price": 945927,
-      "price_increment": -10575,
+      "position": "MED",
+      "price": 744919,
+      "price_increment": -2199,
       "price_history": {
-        "0": 945927,
-        "1": 956502,
-        "2": 967245,
-        "3": 977647,
-        "7": 1028585,
-        "14": 1131598,
-        "30": 1473072
+        "0": 744919,
+        "1": 747118,
+        "2": 749136,
+        "3": 750450,
+        "7": 761089,
+        "14": 775624,
+        "30": 789038
       },
-      "points": 6,
-      "avg_points": 1.2,
+      "points": 14,
+      "avg_points": 2,
       "last_points": 2,
-      "games_played": 5,
+      "games_played": 7,
       "fitness": [
-        0,
         2,
+        1,
+        5,
         2,
-        0,
         2
       ],
-      "photo_url": "/static/ff_players/18031.png",
+      "photo_url": "/static/ff_players/15928.png",
       "team_crest_url": "/static/ff_teams/18.png"
     },
     {
-      "id": "821",
-      "name": "Valentín Gómez",
+      "id": "876",
+      "name": "Iván Corralejo",
       "team": "Betis",
-      "position": "DEF",
-      "price": 3355290,
-      "price_increment": -89070,
+      "position": "MED",
+      "price": 602248,
+      "price_increment": 0,
       "price_history": {
-        "0": 3355290,
-        "1": 3444360,
-        "2": 3533260,
-        "3": 3613474,
-        "7": 3870865,
-        "14": 4513676,
-        "30": 6004902
+        "0": 602248,
+        "1": 602248,
+        "2": 602248,
+        "3": 602248,
+        "7": 602248,
+        "14": 602248,
+        "30": 602248
       },
-      "points": 45,
-      "avg_points": 9,
-      "last_points": 9,
-      "games_played": 5,
-      "points_last_season": 99,
-      "fitness": [
-        13,
-        10,
-        6,
-        7,
-        9
-      ],
-      "photo_url": "/static/ff_players/16203.png",
+      "games_played": 0,
+      "points_last_season": 1,
+      "photo_url": "",
       "team_crest_url": "/static/ff_teams/4.png"
     },
     {
-      "id": "784",
-      "name": "José Ángel Carmona",
-      "team": "Sevilla",
+      "id": "1142",
+      "name": "Davinchi",
+      "team": "Getafe",
       "position": "DEF",
-      "price": 740148,
-      "price_increment": -2001,
+      "price": 725227,
+      "price_increment": -1379,
       "price_history": {
-        "0": 740148,
-        "1": 742149,
-        "2": 743960,
-        "3": 745059,
-        "7": 754741,
-        "14": 767179,
-        "30": 772808
+        "0": 725227,
+        "1": 726606,
+        "2": 727769,
+        "3": 728193,
+        "7": 734883,
+        "14": 740750,
+        "30": 722024
       },
-      "points": 8,
-      "avg_points": 1.6,
-      "last_points": 2,
-      "games_played": 5,
-      "points_last_season": 104,
+      "points": 4,
+      "avg_points": 0.4,
+      "last_points": -4,
+      "games_played": 10,
+      "points_last_season": 27,
       "fitness": [
+        2,
+        0,
         1,
         2,
-        1,
-        2,
-        2
+        -4
       ],
-      "photo_url": "/static/ff_players/9317.png",
-      "team_crest_url": "/static/ff_teams/17.png"
+      "photo_url": "/static/ff_players/16004.png",
+      "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "1177",
-      "name": "Diego López",
-      "team": "Valencia",
-      "position": "DEL",
-      "price": 710854,
-      "price_increment": -780,
+      "id": "860",
+      "name": "Stefan Bajcetic",
+      "team": "Celta",
+      "position": "MED",
+      "price": 1157011,
+      "price_increment": 0,
       "price_history": {
-        "0": 710854,
-        "1": 711634,
-        "2": 712174,
-        "3": 711948,
-        "7": 715757,
-        "14": 715299,
-        "30": 673120
+        "0": 1157011,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
       },
       "games_played": 0,
-      "points_last_season": 121,
-      "photo_url": "/static/ff_players/9304.png",
-      "team_crest_url": "/static/ff_teams/18.png"
+      "photo_url": "/static/ff_players/10495.png",
+      "team_crest_url": "/static/ff_teams/5.png"
+    },
+    {
+      "id": "774",
+      "name": "Tajon Buchanan",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 9095869,
+      "price_increment": -235894,
+      "price_history": {
+        "0": 9095869,
+        "1": 9331763,
+        "2": 9571230,
+        "3": 9812840,
+        "7": 10528551,
+        "14": 9174944,
+        "30": 5969603
+      },
+      "points": 51,
+      "avg_points": 3.9,
+      "last_points": 4,
+      "games_played": 13,
+      "points_last_season": 149,
+      "fitness": [
+        2,
+        13,
+        8,
+        4,
+        4
+      ],
+      "photo_url": "/static/ff_players/10638.png",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "1154",
+      "name": "Luiz Felipe",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 724832,
+      "price_increment": -1362,
+      "price_history": {
+        "0": 724832,
+        "1": 726194,
+        "2": 727340,
+        "3": 727746,
+        "7": 734358,
+        "14": 740052,
+        "30": 720683
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 36,
+      "photo_url": "/static/ff_players/5705.png",
+      "team_crest_url": "/static/ff_teams/14.png"
     },
     {
       "id": "601",
@@ -15516,106 +15569,24 @@
       "team_crest_url": "/static/ff_teams/4.png"
     },
     {
-      "id": "995",
-      "name": "Carlos Puga",
-      "team": "Málaga",
-      "position": "DEF",
-      "price": 845081,
-      "price_increment": -6373,
-      "price_history": {
-        "0": 845081,
-        "1": 851454,
-        "2": 857820,
-        "3": 863663,
-        "7": 894383,
-        "14": 953007,
-        "30": 1128025
-      },
-      "points": 25,
-      "avg_points": 1.8,
-      "last_points": -5,
-      "games_played": 14,
-      "fitness": [
-        2,
-        7,
-        0,
-        -2,
-        -5
-      ],
-      "photo_url": "/static/ff_players/13982.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "991",
-      "name": "Fran González",
-      "team": "Sevilla",
-      "position": "POR",
-      "price": 701168,
-      "price_increment": -376,
-      "price_history": {
-        "0": 701168,
-        "1": 701544,
-        "2": 701663,
-        "3": 700999,
-        "7": 702866,
-        "14": 698144,
-        "30": 640155
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/11554.png",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "654",
-      "name": "Carlos Dotor",
-      "team": "Málaga",
-      "position": "MED",
-      "price": 2542472,
-      "price_increment": -67296,
-      "price_history": {
-        "0": 2542472,
-        "1": 2609768,
-        "2": 2679146,
-        "3": 2748706,
-        "7": 3050116,
-        "14": 3539378,
-        "30": 3903787
-      },
-      "points": 49,
-      "avg_points": 4.1,
-      "last_points": 4,
-      "games_played": 12,
-      "fitness": [
-        3,
-        4,
-        2,
-        8,
-        4
-      ],
-      "photo_url": "/static/ff_players/10860.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "990",
-      "name": "Kayne van Oevelen",
+      "id": "1161",
+      "name": "Rodrigo Gamón",
       "team": "Valencia",
-      "position": "POR",
-      "price": 715960,
-      "price_increment": -993,
+      "position": "DEF",
+      "price": 800000,
+      "price_increment": 0,
       "price_history": {
-        "0": 715960,
-        "1": 716953,
-        "2": 717714,
-        "3": 717719,
-        "7": 722553,
-        "14": 724342,
-        "30": 690493
+        "0": 800000,
+        "1": 800000,
+        "2": 800000,
+        "3": 800000,
+        "7": 800000,
+        "14": 800000,
+        "30": 800000
       },
       "points": 0,
       "games_played": 0,
-      "photo_url": "/static/ff_players/18283.png",
+      "photo_url": "/static/ff_players/18228.png",
       "team_crest_url": "/static/ff_teams/18.png"
     },
     {
@@ -15650,124 +15621,92 @@
       "team_crest_url": "/static/ff_teams/28.png"
     },
     {
-      "id": "989",
-      "name": "Mauro Echegoyen",
-      "team": "Osasuna",
-      "position": "MED",
-      "price": 700708,
-      "price_increment": -357,
+      "id": "770",
+      "name": "Iker Córdoba",
+      "team": "Valencia",
+      "position": "DEF",
+      "price": 714312,
+      "price_increment": -924,
       "price_history": {
-        "0": 700708,
-        "1": 701065,
-        "2": 701164,
-        "3": 700480,
-        "7": 702256,
-        "14": 697333,
-        "30": 638597
+        "0": 714312,
+        "1": 715236,
+        "2": 715926,
+        "3": 715857,
+        "7": 720360,
+        "14": 721424,
+        "30": 684888
       },
-      "points": 1,
+      "points": 3,
       "avg_points": 1,
-      "last_points": 1,
-      "games_played": 1,
-      "points_last_season": 0,
+      "last_points": 3,
+      "games_played": 3,
       "fitness": [
-        1
+        0,
+        0,
+        3
       ],
-      "photo_url": "/static/ff_players/16158.png",
-      "team_crest_url": "/static/ff_teams/13.png"
+      "photo_url": "/static/ff_players/14034.png",
+      "team_crest_url": "/static/ff_teams/18.png"
     },
     {
-      "id": "786",
-      "name": "Maguette Gueye",
-      "team": "Racing",
+      "id": "767",
+      "name": "Gabriel Moscardo",
+      "team": "Espanyol",
       "position": "MED",
-      "price": 739343,
-      "price_increment": -1967,
+      "price": 794856,
+      "price_increment": -4280,
       "price_history": {
-        "0": 739343,
-        "1": 741310,
-        "2": 743086,
-        "3": 744148,
-        "7": 753670,
-        "14": 765751,
-        "30": 770066
+        "0": 794856,
+        "1": 799136,
+        "2": 803322,
+        "3": 806894,
+        "7": 827545,
+        "14": 864062,
+        "30": 958981
       },
       "points": 13,
-      "avg_points": 1.9,
-      "last_points": 2,
-      "games_played": 7,
+      "avg_points": 1.4,
+      "last_points": 3,
+      "games_played": 9,
       "fitness": [
         1,
-        1,
-        4,
-        1,
-        2
+        2,
+        0,
+        2,
+        3
       ],
-      "photo_url": "/static/ff_players/14155.png",
-      "team_crest_url": "/static/ff_teams/42.png"
+      "photo_url": "/static/ff_players/15957.png",
+      "team_crest_url": "/static/ff_teams/7.png"
     },
     {
-      "id": "833",
-      "name": "Samu Becerra",
-      "team": "Rayo Vallecano",
+      "id": "801",
+      "name": "Dani Requena",
+      "team": "Levante",
       "position": "MED",
-      "price": 702811,
-      "price_increment": -445,
+      "price": 910812,
+      "price_increment": -9112,
       "price_history": {
-        "0": 702811,
-        "1": 703256,
-        "2": 703447,
-        "3": 702858,
-        "7": 705056,
-        "14": 701059,
-        "30": 645753
+        "0": 910812,
+        "1": 919924,
+        "2": 929142,
+        "3": 937957,
+        "7": 944006,
+        "14": 927063,
+        "30": 765533
       },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 5,
-      "photo_url": "/static/ff_players/16146.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "834",
-      "name": "Dani Barcia",
-      "team": "Deportivo",
-      "position": "DEF",
-      "price": 705573,
-      "price_increment": -560,
-      "price_history": {
-        "0": 705573,
-        "1": 706133,
-        "2": 706443,
-        "3": 705979,
-        "7": 708730,
-        "14": 705946,
-        "30": 655143
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/13970.png",
-      "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "674",
-      "name": "Pablo García",
-      "team": "Deportivo",
-      "position": "DEF",
-      "price": 468964,
-      "price_increment": 0,
-      "price_history": {
-        "0": 468964,
-        "1": 468964,
-        "2": 468964,
-        "3": 468964,
-        "7": 468964,
-        "14": 468964,
-        "30": 468964
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/14097.png",
-      "team_crest_url": "/static/ff_teams/6.png"
+      "points": 45,
+      "avg_points": 3.5,
+      "last_points": 1,
+      "games_played": 13,
+      "fitness": [
+        3,
+        10,
+        1,
+        2,
+        1
+      ],
+      "photo_url": "/static/ff_players/12598.png",
+      "team_crest_url": "/static/ff_teams/10.png"
     },
     {
       "id": "1089",
@@ -15841,26 +15780,66 @@
       "team_crest_url": "/static/ff_teams/4.png"
     },
     {
-      "id": "894",
-      "name": "Bambo Diaby",
-      "team": "Elche",
+      "id": "1171",
+      "name": "Manu Sánchez",
+      "team": "Levante",
       "position": "DEF",
-      "price": 703780,
-      "price_increment": -485,
+      "price": 1031442,
+      "price_increment": -14138,
       "price_history": {
-        "0": 703780,
-        "1": 704265,
-        "2": 704498,
-        "3": 703953,
-        "7": 706344,
-        "14": 702771,
-        "30": 649045
+        "0": 1031442,
+        "1": 1045580,
+        "2": 1060034,
+        "3": 1074303,
+        "7": 1142385,
+        "14": 1283040,
+        "30": 1725088
       },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 3,
-      "photo_url": "/static/ff_players/5022.png",
-      "team_crest_url": "/static/ff_teams/21.png"
+      "points": 29,
+      "avg_points": 2.6,
+      "last_points": 3,
+      "games_played": 11,
+      "points_last_season": 113,
+      "fitness": [
+        4,
+        2,
+        5,
+        -1,
+        3
+      ],
+      "photo_url": "/static/ff_players/6605.png",
+      "team_crest_url": "/static/ff_teams/10.png"
+    },
+    {
+      "id": "784",
+      "name": "José Ángel Carmona",
+      "team": "Sevilla",
+      "position": "DEF",
+      "price": 740148,
+      "price_increment": -2001,
+      "price_history": {
+        "0": 740148,
+        "1": 742149,
+        "2": 743960,
+        "3": 745059,
+        "7": 754741,
+        "14": 767179,
+        "30": 772808
+      },
+      "points": 8,
+      "avg_points": 1.6,
+      "last_points": 2,
+      "games_played": 5,
+      "points_last_season": 104,
+      "fitness": [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      "photo_url": "/static/ff_players/9317.png",
+      "team_crest_url": "/static/ff_teams/17.png"
     },
     {
       "id": "1124",
@@ -15914,57 +15893,35 @@
       "team_crest_url": "/static/ff_teams/4.png"
     },
     {
-      "id": "711",
-      "name": "Yeray Álvarez",
-      "team": "Athletic",
-      "position": "DEF",
-      "price": 1593254,
-      "price_increment": -37547,
+      "id": "707",
+      "name": "Aleix Febas",
+      "team": "Celta",
+      "position": "MED",
+      "price": 2775829,
+      "price_increment": -72959,
       "price_history": {
-        "0": 1593254,
-        "1": 1630801,
-        "2": 1669639,
-        "3": 1708743,
-        "7": 1851607,
-        "14": 2162057,
-        "30": 2498150
+        "0": 2775829,
+        "1": 2848788,
+        "2": 2918232,
+        "3": 2989972,
+        "7": 3251456,
+        "14": 3830277,
+        "30": 5296156
       },
-      "points": 30,
-      "avg_points": 3.3,
-      "last_points": 2,
-      "games_played": 9,
-      "points_last_season": 28,
+      "points": 21,
+      "avg_points": 2.6,
+      "last_points": 0,
+      "games_played": 8,
+      "points_last_season": 173,
       "fitness": [
+        1,
         5,
+        2,
         1,
-        1,
-        3,
-        2
+        0
       ],
-      "photo_url": "/static/ff_players/1972.png",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
-      "id": "977",
-      "name": "Diego Conde",
-      "team": "Betis",
-      "position": "POR",
-      "price": 721396,
-      "price_increment": -1219,
-      "price_history": {
-        "0": 721396,
-        "1": 722615,
-        "2": 723612,
-        "3": 723863,
-        "7": 729786,
-        "14": 733966,
-        "30": 708988
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/7554.png",
-      "team_crest_url": "/static/ff_teams/4.png"
+      "photo_url": "/static/ff_players/6885.png",
+      "team_crest_url": "/static/ff_teams/5.png"
     },
     {
       "id": "1103",
@@ -15998,34 +15955,35 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "776",
-      "name": "Álvaro Mantilla",
-      "team": "Racing",
-      "position": "DEF",
-      "price": 733197,
-      "price_increment": -1711,
+      "id": "701",
+      "name": "Ademola Lookman",
+      "team": "Atlético",
+      "position": "DEL",
+      "price": 7978403,
+      "price_increment": -207000,
       "price_history": {
-        "0": 733197,
-        "1": 734908,
-        "2": 736417,
-        "3": 737201,
-        "7": 745490,
-        "14": 754867,
-        "30": 749151
+        "0": 7978403,
+        "1": 8185403,
+        "2": 8391072,
+        "3": 8600793,
+        "7": 9521152,
+        "14": 11336388,
+        "30": 16576280
       },
-      "points": 10,
-      "avg_points": 1,
-      "last_points": -2,
-      "games_played": 10,
+      "points": 36,
+      "avg_points": 3.3,
+      "last_points": 2,
+      "games_played": 11,
+      "points_last_season": 57,
       "fitness": [
+        2,
         0,
-        0,
-        -1,
-        7,
-        -2
+        2,
+        2,
+        2
       ],
-      "photo_url": "/static/ff_players/10336.png",
-      "team_crest_url": "/static/ff_teams/42.png"
+      "photo_url": "/static/ff_players/4434.png",
+      "team_crest_url": "/static/ff_teams/2.png"
     },
     {
       "id": "1106",
@@ -16077,138 +16035,35 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "974",
-      "name": "Dani Ceballos",
-      "team": "Betis",
+      "id": "700",
+      "name": "Ander Barrenetxea",
+      "team": "Real Sociedad",
       "position": "MED",
-      "price": 4936490,
-      "price_increment": -128886,
+      "price": 10372144,
+      "price_increment": -274529,
       "price_history": {
-        "0": 4936490,
-        "1": 5065376,
-        "2": 5197576,
-        "3": 5331247,
-        "7": 5783742,
-        "14": 6520414,
-        "30": 8574047
+        "0": 10372144,
+        "1": 10646673,
+        "2": 10924696,
+        "3": 11208032,
+        "7": 12434146,
+        "14": 14863266,
+        "30": 21978566
       },
-      "points": 37,
-      "avg_points": 4.1,
-      "last_points": 5,
-      "games_played": 9,
-      "points_last_season": 46,
+      "points": 58,
+      "avg_points": 5.3,
+      "last_points": 13,
+      "games_played": 11,
+      "points_last_season": 150,
       "fitness": [
-        2,
         7,
         3,
-        11,
-        5
-      ],
-      "photo_url": "/static/ff_players/1062.png",
-      "team_crest_url": "/static/ff_teams/4.png"
-    },
-    {
-      "id": "973",
-      "name": "Raúl Asencio",
-      "team": "Real Madrid",
-      "position": "DEF",
-      "price": 745993,
-      "price_increment": -2244,
-      "price_history": {
-        "0": 745993,
-        "1": 748237,
-        "2": 750302,
-        "3": 751665,
-        "7": 762520,
-        "14": 773909,
-        "30": 785743
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 109,
-      "photo_url": "/static/ff_players/12639.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "771",
-      "name": "Jeremy Toljan",
-      "team": "Levante",
-      "position": "DEF",
-      "price": 752031,
-      "price_increment": -2496,
-      "price_history": {
-        "0": 752031,
-        "1": 754527,
-        "2": 756854,
-        "3": 758490,
-        "7": 770555,
-        "14": 788221,
-        "30": 813244
-      },
-      "points": 20,
-      "avg_points": 1.7,
-      "last_points": 2,
-      "games_played": 12,
-      "points_last_season": 118,
-      "fitness": [
-        2,
-        0,
-        2,
-        5,
-        2
-      ],
-      "photo_url": "/static/ff_players/4976.png",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "1161",
-      "name": "Rodrigo Gamón",
-      "team": "Valencia",
-      "position": "DEF",
-      "price": 800000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 800000,
-        "1": 800000,
-        "2": 800000,
-        "3": 800000,
-        "7": 800000,
-        "14": 800000,
-        "30": 800000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/18228.png",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "940",
-      "name": "Dani Cárdenas",
-      "team": "Rayo Vallecano",
-      "position": "POR",
-      "price": 722973,
-      "price_increment": -1285,
-      "price_history": {
-        "0": 722973,
-        "1": 724258,
-        "2": 725324,
-        "3": 725646,
-        "7": 731885,
-        "14": 736762,
-        "30": 714360
-      },
-      "points": 3,
-      "avg_points": 1,
-      "last_points": 1,
-      "games_played": 3,
-      "points_last_season": 35,
-      "fitness": [
+        4,
         1,
-        1,
-        1
+        13
       ],
-      "photo_url": "/static/ff_players/7570.png",
-      "team_crest_url": "/static/ff_teams/14.png"
+      "photo_url": "/static/ff_players/6363.png",
+      "team_crest_url": "/static/ff_teams/16.png"
     },
     {
       "id": "1114",
@@ -16236,150 +16091,6 @@
       ],
       "photo_url": "/static/ff_players/14876.png",
       "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "734",
-      "name": "Facundo Buonanotte",
-      "team": "Elche",
-      "position": "MED",
-      "price": 848002,
-      "price_increment": -6495,
-      "price_history": {
-        "0": 848002,
-        "1": 854497,
-        "2": 860989,
-        "3": 866964,
-        "7": 898268,
-        "14": 958177,
-        "30": 1139830
-      },
-      "points": 26,
-      "avg_points": 3.3,
-      "last_points": 1,
-      "games_played": 8,
-      "fitness": [
-        11,
-        2,
-        8,
-        0,
-        1
-      ],
-      "photo_url": "/static/ff_players/11214.png",
-      "team_crest_url": "/static/ff_teams/21.png"
-    },
-    {
-      "id": "769",
-      "name": "Hugo Duro",
-      "team": "Valencia",
-      "position": "DEL",
-      "price": 1191821,
-      "price_increment": -20820,
-      "price_history": {
-        "0": 1191821,
-        "1": 1212641,
-        "2": 1234056,
-        "3": 1255575,
-        "7": 1351500,
-        "14": 1492823,
-        "30": 2051719
-      },
-      "points": 30,
-      "avg_points": 2.1,
-      "last_points": -2,
-      "games_played": 14,
-      "points_last_season": 134,
-      "fitness": [
-        2,
-        2,
-        7,
-        1,
-        -2
-      ],
-      "photo_url": "/static/ff_players/5019.png",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "854",
-      "name": "Rubén Gómez",
-      "team": "Villarreal",
-      "position": "POR",
-      "price": 700299,
-      "price_increment": -340,
-      "price_history": {
-        "0": 700299,
-        "1": 700639,
-        "2": 700721,
-        "3": 700018,
-        "7": 701711,
-        "14": 696606,
-        "30": 637198
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/14812.png",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "595",
-      "name": "Álex Baena",
-      "team": "Atlético",
-      "position": "MED",
-      "price": 98407045,
-      "price_increment": -2587583,
-      "price_history": {
-        "0": 98407045,
-        "1": 100994628,
-        "2": 103658403,
-        "3": 106301821,
-        "7": 113973005,
-        "14": 107647773,
-        "30": 91413246
-      },
-      "points": 114,
-      "avg_points": 7.1,
-      "last_points": 4,
-      "games_played": 16,
-      "points_last_season": 133,
-      "fitness": [
-        0,
-        14,
-        7,
-        1,
-        4
-      ],
-      "photo_url": "/static/ff_players/7645.png",
-      "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "856",
-      "name": "Sebastián Cáceres",
-      "team": "Celta",
-      "position": "DEF",
-      "price": 1251162,
-      "price_increment": -23293,
-      "price_history": {
-        "0": 1251162,
-        "1": 1274455,
-        "2": 1298446,
-        "3": 1322648,
-        "7": 1406311,
-        "14": 1570685,
-        "30": 1912012
-      },
-      "points": 30,
-      "avg_points": 4.3,
-      "last_points": -1,
-      "games_played": 7,
-      "fitness": [
-        7,
-        1,
-        10,
-        5,
-        -1
-      ],
-      "photo_url": "/static/ff_players/13608.png",
-      "team_crest_url": "/static/ff_teams/5.png"
     },
     {
       "id": "1242",
@@ -16424,82 +16135,30 @@
       "team_crest_url": "/static/ff_teams/28.png"
     },
     {
-      "id": "625",
-      "name": "José María Giménez",
-      "team": "Deportivo",
+      "id": "1193",
+      "name": "Jorge Domínguez",
+      "team": "Atlético",
       "position": "DEF",
-      "price": 22924147,
-      "price_increment": -576216,
+      "price": 742708,
+      "price_increment": -2107,
       "price_history": {
-        "0": 22924147,
-        "1": 23500363,
-        "2": 24083284,
-        "3": 24529039,
-        "7": 25501983,
-        "14": 28008171,
-        "30": 31031814
-      },
-      "points": 61,
-      "avg_points": 4.1,
-      "last_points": 5,
-      "games_played": 15,
-      "points_last_season": 89,
-      "fitness": [
-        12,
-        0,
-        0,
-        4,
-        5
-      ],
-      "photo_url": "/static/ff_players/775.png",
-      "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "840",
-      "name": "Manel Usedo",
-      "team": "Levante",
-      "position": "MED",
-      "price": 701864,
-      "price_increment": -405,
-      "price_history": {
-        "0": 701864,
-        "1": 702269,
-        "2": 702418,
-        "3": 701786,
-        "7": 703792,
-        "14": 699374,
-        "30": 642516
+        "0": 742708,
+        "1": 744815,
+        "2": 746737,
+        "3": 747952,
+        "7": 758149,
+        "14": 771712,
+        "30": 781520
       },
       "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/18241.png",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "728",
-      "name": "Julen Lobete",
-      "team": "Málaga",
-      "position": "DEL",
-      "price": 701720,
-      "price_increment": -399,
-      "price_history": {
-        "0": 701720,
-        "1": 702119,
-        "2": 702262,
-        "3": 701623,
-        "7": 703601,
-        "14": 699121,
-        "30": 642033
-      },
-      "points": 2,
-      "avg_points": 2,
-      "last_points": 2,
+      "avg_points": 0,
+      "last_points": 0,
       "games_played": 1,
       "fitness": [
-        2
+        0
       ],
-      "photo_url": "/static/ff_players/7686.png",
-      "team_crest_url": "/static/ff_teams/11.png"
+      "photo_url": "/static/ff_players/18213.png",
+      "team_crest_url": "/static/ff_teams/2.png"
     },
     {
       "id": "1126",
@@ -16533,78 +16192,85 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "1051",
-      "name": "Pablo López",
+      "id": "647",
+      "name": "Dani Lorenzo",
+      "team": "Málaga",
+      "position": "MED",
+      "price": 4578056,
+      "price_increment": -121372,
+      "price_history": {
+        "0": 4578056,
+        "1": 4699428,
+        "2": 4815006,
+        "3": 4932877,
+        "7": 5361874,
+        "14": 6165903,
+        "30": 7809999
+      },
+      "points": 47,
+      "avg_points": 3.1,
+      "last_points": 0,
+      "games_played": 15,
+      "fitness": [
+        3,
+        3,
+        1,
+        1,
+        0
+      ],
+      "photo_url": "/static/ff_players/16286.png",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "1177",
+      "name": "Diego López",
       "team": "Valencia",
       "position": "DEL",
-      "price": 441041,
-      "price_increment": 0,
+      "price": 710854,
+      "price_increment": -780,
       "price_history": {
-        "0": 441041,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
+        "0": 710854,
+        "1": 711634,
+        "2": 712174,
+        "3": 711948,
+        "7": 715757,
+        "14": 715299,
+        "30": 673120
       },
       "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/15000.png",
+      "points_last_season": 121,
+      "photo_url": "/static/ff_players/9304.png",
       "team_crest_url": "/static/ff_teams/18.png"
     },
     {
-      "id": "961",
-      "name": "Julio Díaz",
-      "team": "Sevilla",
-      "position": "DEF",
-      "price": 699569,
-      "price_increment": -310,
+      "id": "654",
+      "name": "Carlos Dotor",
+      "team": "Málaga",
+      "position": "MED",
+      "price": 2542472,
+      "price_increment": -67296,
       "price_history": {
-        "0": 699569,
-        "1": 699879,
-        "2": 699929,
-        "3": 699193,
-        "7": 700740,
-        "14": 695313,
-        "30": 634713
+        "0": 2542472,
+        "1": 2609768,
+        "2": 2679146,
+        "3": 2748706,
+        "7": 3050116,
+        "14": 3539378,
+        "30": 3903787
       },
-      "points": 6,
-      "avg_points": 1,
-      "last_points": 1,
-      "games_played": 6,
-      "points_last_season": 22,
+      "points": 49,
+      "avg_points": 4.1,
+      "last_points": 4,
+      "games_played": 12,
       "fitness": [
-        0,
+        3,
+        4,
         2,
-        2,
-        -1,
-        1
+        8,
+        4
       ],
-      "photo_url": "/static/ff_players/17129.png",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "992",
-      "name": "Juan Musso",
-      "team": "Atlético",
-      "position": "POR",
-      "price": 744605,
-      "price_increment": -2186,
-      "price_history": {
-        "0": 744605,
-        "1": 746791,
-        "2": 748796,
-        "3": 750096,
-        "7": 760673,
-        "14": 775071,
-        "30": 787975
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 48,
-      "photo_url": "/static/ff_players/5942.png",
-      "team_crest_url": "/static/ff_teams/2.png"
+      "photo_url": "/static/ff_players/10860.png",
+      "team_crest_url": "/static/ff_teams/11.png"
     },
     {
       "id": "1133",
@@ -16628,56 +16294,35 @@
       "team_crest_url": "/static/ff_teams/6.png"
     },
     {
-      "id": "707",
-      "name": "Aleix Febas",
-      "team": "Celta",
-      "position": "MED",
-      "price": 2775829,
-      "price_increment": -72959,
+      "id": "711",
+      "name": "Yeray Álvarez",
+      "team": "Athletic",
+      "position": "DEF",
+      "price": 1593254,
+      "price_increment": -37547,
       "price_history": {
-        "0": 2775829,
-        "1": 2848788,
-        "2": 2918232,
-        "3": 2989972,
-        "7": 3251456,
-        "14": 3830277,
-        "30": 5296156
+        "0": 1593254,
+        "1": 1630801,
+        "2": 1669639,
+        "3": 1708743,
+        "7": 1851607,
+        "14": 2162057,
+        "30": 2498150
       },
-      "points": 21,
-      "avg_points": 2.6,
-      "last_points": 0,
-      "games_played": 8,
-      "points_last_season": 173,
+      "points": 30,
+      "avg_points": 3.3,
+      "last_points": 2,
+      "games_played": 9,
+      "points_last_season": 28,
       "fitness": [
-        1,
         5,
-        2,
         1,
-        0
+        1,
+        3,
+        2
       ],
-      "photo_url": "/static/ff_players/6885.png",
-      "team_crest_url": "/static/ff_teams/5.png"
-    },
-    {
-      "id": "909",
-      "name": "Roony Bardghji",
-      "team": "Barcelona",
-      "position": "DEL",
-      "price": 717342,
-      "price_increment": -1050,
-      "price_history": {
-        "0": 717342,
-        "1": 718392,
-        "2": 719213,
-        "3": 719281,
-        "7": 724392,
-        "14": 726789,
-        "30": 695195
-      },
-      "games_played": 0,
-      "points_last_season": 72,
-      "photo_url": "/static/ff_players/10658.png",
-      "team_crest_url": "/static/ff_teams/3.png"
+      "photo_url": "/static/ff_players/1972.png",
+      "team_crest_url": "/static/ff_teams/1.png"
     },
     {
       "id": "1140",
@@ -16706,183 +16351,64 @@
       "team_crest_url": "/static/ff_teams/5.png"
     },
     {
-      "id": "988",
-      "name": "Andriy Lunin",
-      "team": "Real Madrid",
-      "position": "POR",
-      "price": 723414,
-      "price_increment": -1303,
-      "price_history": {
-        "0": 723414,
-        "1": 724717,
-        "2": 725802,
-        "3": 726144,
-        "7": 732472,
-        "14": 737542,
-        "30": 715862
-      },
-      "points": 6,
-      "avg_points": 6,
-      "last_points": -1,
-      "games_played": 1,
-      "points_last_season": 39,
-      "fitness": [
-        7,
-        -1
-      ],
-      "photo_url": "/static/ff_players/5526.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "1142",
-      "name": "Davinchi",
-      "team": "Getafe",
+      "id": "776",
+      "name": "Álvaro Mantilla",
+      "team": "Racing",
       "position": "DEF",
-      "price": 725227,
-      "price_increment": -1379,
+      "price": 733197,
+      "price_increment": -1711,
       "price_history": {
-        "0": 725227,
-        "1": 726606,
-        "2": 727769,
-        "3": 728193,
-        "7": 734883,
-        "14": 740750,
-        "30": 722024
+        "0": 733197,
+        "1": 734908,
+        "2": 736417,
+        "3": 737201,
+        "7": 745490,
+        "14": 754867,
+        "30": 749151
       },
-      "points": 4,
-      "avg_points": 0.4,
-      "last_points": -4,
+      "points": 10,
+      "avg_points": 1,
+      "last_points": -2,
       "games_played": 10,
-      "points_last_season": 27,
       "fitness": [
-        2,
         0,
-        1,
-        2,
-        -4
-      ],
-      "photo_url": "/static/ff_players/16004.png",
-      "team_crest_url": "/static/ff_teams/8.png"
-    },
-    {
-      "id": "955",
-      "name": "Alfonso González",
-      "team": "Sevilla",
-      "position": "DEL",
-      "price": 746980,
-      "price_increment": -2285,
-      "price_history": {
-        "0": 746980,
-        "1": 749265,
-        "2": 751373,
-        "3": 752781,
-        "7": 763834,
-        "14": 779278,
-        "30": 796058
-      },
-      "points": 7,
-      "avg_points": 1.4,
-      "last_points": 2,
-      "games_played": 5,
-      "points_last_season": 58,
-      "fitness": [
-        2,
-        2,
+        0,
         -1,
-        2,
-        2
-      ],
-      "photo_url": "/static/ff_players/8703.png",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "951",
-      "name": "Pelayo Fernández",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 704627,
-      "price_increment": -521,
-      "price_history": {
-        "0": 704627,
-        "1": 705148,
-        "2": 705417,
-        "3": 704910,
-        "7": 707472,
-        "14": 704272,
-        "30": 651927
-      },
-      "points": 3,
-      "avg_points": 1.5,
-      "last_points": 2,
-      "games_played": 2,
-      "points_last_season": 3,
-      "fitness": [
-        1,
-        2
-      ],
-      "photo_url": "/static/ff_players/13801.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "748",
-      "name": "Aliou Dieng",
-      "team": "Valencia",
-      "position": "MED",
-      "price": 744919,
-      "price_increment": -2199,
-      "price_history": {
-        "0": 744919,
-        "1": 747118,
-        "2": 749136,
-        "3": 750450,
-        "7": 761089,
-        "14": 775624,
-        "30": 789038
-      },
-      "points": 14,
-      "avg_points": 2,
-      "last_points": 2,
-      "games_played": 7,
-      "fitness": [
-        2,
-        1,
-        5,
-        2,
-        2
-      ],
-      "photo_url": "/static/ff_players/15928.png",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "700",
-      "name": "Ander Barrenetxea",
-      "team": "Real Sociedad",
-      "position": "MED",
-      "price": 10372144,
-      "price_increment": -274529,
-      "price_history": {
-        "0": 10372144,
-        "1": 10646673,
-        "2": 10924696,
-        "3": 11208032,
-        "7": 12434146,
-        "14": 14863266,
-        "30": 21978566
-      },
-      "points": 58,
-      "avg_points": 5.3,
-      "last_points": 13,
-      "games_played": 11,
-      "points_last_season": 150,
-      "fitness": [
         7,
-        3,
-        4,
-        1,
-        13
+        -2
       ],
-      "photo_url": "/static/ff_players/6363.png",
-      "team_crest_url": "/static/ff_teams/16.png"
+      "photo_url": "/static/ff_players/10336.png",
+      "team_crest_url": "/static/ff_teams/42.png"
+    },
+    {
+      "id": "734",
+      "name": "Facundo Buonanotte",
+      "team": "Elche",
+      "position": "MED",
+      "price": 848002,
+      "price_increment": -6495,
+      "price_history": {
+        "0": 848002,
+        "1": 854497,
+        "2": 860989,
+        "3": 866964,
+        "7": 898268,
+        "14": 958177,
+        "30": 1139830
+      },
+      "points": 26,
+      "avg_points": 3.3,
+      "last_points": 1,
+      "games_played": 8,
+      "fitness": [
+        11,
+        2,
+        8,
+        0,
+        1
+      ],
+      "photo_url": "/static/ff_players/11214.png",
+      "team_crest_url": "/static/ff_teams/21.png"
     },
     {
       "id": "1147",
@@ -16934,26 +16460,35 @@
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
-      "id": "914",
-      "name": "Marcão",
-      "team": "Sevilla",
-      "position": "DEF",
-      "price": 700720,
-      "price_increment": -358,
+      "id": "769",
+      "name": "Hugo Duro",
+      "team": "Valencia",
+      "position": "DEL",
+      "price": 1191821,
+      "price_increment": -20820,
       "price_history": {
-        "0": 700720,
-        "1": 701078,
-        "2": 701178,
-        "3": 700494,
-        "7": 702272,
-        "14": 697352,
-        "30": 638631
+        "0": 1191821,
+        "1": 1212641,
+        "2": 1234056,
+        "3": 1255575,
+        "7": 1351500,
+        "14": 1492823,
+        "30": 2051719
       },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 46,
-      "photo_url": "/static/ff_players/4208.png",
-      "team_crest_url": "/static/ff_teams/17.png"
+      "points": 30,
+      "avg_points": 2.1,
+      "last_points": -2,
+      "games_played": 14,
+      "points_last_season": 134,
+      "fitness": [
+        2,
+        2,
+        7,
+        1,
+        -2
+      ],
+      "photo_url": "/static/ff_players/5019.png",
+      "team_crest_url": "/static/ff_teams/18.png"
     },
     {
       "id": "1149",
@@ -16984,240 +16519,82 @@
       "team_crest_url": "/static/ff_teams/11.png"
     },
     {
-      "id": "701",
-      "name": "Ademola Lookman",
-      "team": "Atlético",
-      "position": "DEL",
-      "price": 7978403,
-      "price_increment": -207000,
+      "id": "840",
+      "name": "Manel Usedo",
+      "team": "Levante",
+      "position": "MED",
+      "price": 701864,
+      "price_increment": -405,
       "price_history": {
-        "0": 7978403,
-        "1": 8185403,
-        "2": 8391072,
-        "3": 8600793,
-        "7": 9521152,
-        "14": 11336388,
-        "30": 16576280
+        "0": 701864,
+        "1": 702269,
+        "2": 702418,
+        "3": 701786,
+        "7": 703792,
+        "14": 699374,
+        "30": 642516
       },
-      "points": 36,
-      "avg_points": 3.3,
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/18241.png",
+      "team_crest_url": "/static/ff_teams/10.png"
+    },
+    {
+      "id": "728",
+      "name": "Julen Lobete",
+      "team": "Málaga",
+      "position": "DEL",
+      "price": 701720,
+      "price_increment": -399,
+      "price_history": {
+        "0": 701720,
+        "1": 702119,
+        "2": 702262,
+        "3": 701623,
+        "7": 703601,
+        "14": 699121,
+        "30": 642033
+      },
+      "points": 2,
+      "avg_points": 2,
       "last_points": 2,
-      "games_played": 11,
-      "points_last_season": 57,
+      "games_played": 1,
       "fitness": [
-        2,
-        0,
-        2,
-        2,
         2
       ],
-      "photo_url": "/static/ff_players/4434.png",
-      "team_crest_url": "/static/ff_teams/2.png"
+      "photo_url": "/static/ff_players/7686.png",
+      "team_crest_url": "/static/ff_teams/11.png"
     },
     {
-      "id": "1154",
-      "name": "Luiz Felipe",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 724832,
-      "price_increment": -1362,
-      "price_history": {
-        "0": 724832,
-        "1": 726194,
-        "2": 727340,
-        "3": 727746,
-        "7": 734358,
-        "14": 740052,
-        "30": 720683
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 36,
-      "photo_url": "/static/ff_players/5705.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "758",
-      "name": "Federico Redondo",
-      "team": "Elche",
-      "position": "MED",
-      "price": 3330642,
-      "price_increment": -80100,
-      "price_history": {
-        "0": 3330642,
-        "1": 3410742,
-        "2": 3492495,
-        "3": 3571583,
-        "7": 3697788,
-        "14": 3730436,
-        "30": 2575810
-      },
-      "points": 61,
-      "avg_points": 4.7,
-      "last_points": 3,
-      "games_played": 13,
-      "points_last_season": 18,
-      "fitness": [
-        6,
-        6,
-        0,
-        3,
-        3
-      ],
-      "photo_url": "/static/ff_players/15505.png",
-      "team_crest_url": "/static/ff_teams/21.png"
-    },
-    {
-      "id": "1021",
-      "name": "Kike Ribes",
-      "team": "",
-      "position": "DEF",
-      "price": 600000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 600000,
-        "1": 600000,
-        "2": 600000,
-        "3": 600000,
-        "7": 600000,
-        "14": 600000,
-        "30": 600000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/18201.png",
-      "team_crest_url": "/static/ff_teams/823.png"
-    },
-    {
-      "id": "1157",
-      "name": "Yago Santiago",
-      "team": "Elche",
-      "position": "MED",
-      "price": 700099,
-      "price_increment": -332,
-      "price_history": {
-        "0": 700099,
-        "1": 700431,
-        "2": 700504,
-        "3": 699792,
-        "7": 701446,
-        "14": 696252,
-        "30": 636520
-      },
-      "games_played": 0,
-      "points_last_season": 20,
-      "photo_url": "/static/ff_players/11562.png",
-      "team_crest_url": "/static/ff_teams/21.png"
-    },
-    {
-      "id": "696",
-      "name": "Nathan-Dylan Saliba",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 1519455,
-      "price_increment": -34472,
-      "price_history": {
-        "0": 1519455,
-        "1": 1553927,
-        "2": 1589562,
-        "3": 1625894,
-        "7": 1791815,
-        "14": 2140437,
-        "30": 3079135
-      },
-      "points": 20,
-      "avg_points": 2.9,
-      "last_points": 1,
-      "games_played": 7,
-      "fitness": [
-        3,
-        6,
-        1,
-        2,
-        1
-      ],
-      "photo_url": "/static/ff_players/17695.png",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "688",
-      "name": "Sergio Martínez",
+      "id": "586",
+      "name": "Dean Huijsen",
       "team": "Real Madrid",
-      "position": "MED",
-      "price": 724975,
-      "price_increment": -1368,
+      "position": "DEF",
+      "price": 76299009,
+      "price_increment": 825447,
       "price_history": {
-        "0": 724975,
-        "1": 726343,
-        "2": 727496,
-        "3": 727909,
-        "7": 734550,
-        "14": 740308,
-        "30": 721178
+        "0": 76299009,
+        "1": 75473562,
+        "2": 74616530,
+        "3": 74118763,
+        "7": 71882154,
+        "14": 67959039,
+        "30": 53382874
       },
-      "points": 12,
-      "avg_points": 6,
-      "last_points": 3,
-      "games_played": 2,
+      "points": 102,
+      "avg_points": 6.8,
+      "last_points": 10,
+      "games_played": 15,
+      "points_last_season": 169,
       "fitness": [
-        9,
-        3
-      ],
-      "photo_url": "/static/ff_players/16262.png",
-      "team_crest_url": "/static/ff_teams/15.png"
-    },
-    {
-      "id": "897",
-      "name": "Frenkie de Jong",
-      "team": "Barcelona",
-      "position": "MED",
-      "price": 14414526,
-      "price_increment": -356637,
-      "price_history": {
-        "0": 14414526,
-        "1": 14771163,
-        "2": 15136354,
-        "3": 15495687,
-        "7": 17118823,
-        "14": 20335135,
-        "30": 14415224
-      },
-      "points": 18,
-      "avg_points": 3.6,
-      "last_points": 3,
-      "games_played": 5,
-      "points_last_season": 134,
-      "fitness": [
-        1,
         6,
-        3,
-        5,
-        3
+        6,
+        9,
+        12,
+        10
       ],
-      "photo_url": "/static/ff_players/6210.png",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1168",
-      "name": "Alassane Diatta",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 700192,
-      "price_increment": -336,
-      "price_history": {
-        "0": 700192,
-        "1": 700528,
-        "2": 700605,
-        "3": 699897,
-        "7": 701569,
-        "14": 696418,
-        "30": 636834
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 4,
-      "photo_url": "/static/ff_players/14022.png",
-      "team_crest_url": "/static/ff_teams/22.png"
+      "photo_url": "/static/ff_players/11830.png",
+      "team_crest_url": "/static/ff_teams/15.png"
     },
     {
       "id": "685",
@@ -17250,6 +16627,76 @@
       "team_crest_url": "/static/ff_teams/7.png"
     },
     {
+      "id": "1157",
+      "name": "Yago Santiago",
+      "team": "Elche",
+      "position": "MED",
+      "price": 700099,
+      "price_increment": -332,
+      "price_history": {
+        "0": 700099,
+        "1": 700431,
+        "2": 700504,
+        "3": 699792,
+        "7": 701446,
+        "14": 696252,
+        "30": 636520
+      },
+      "games_played": 0,
+      "points_last_season": 20,
+      "photo_url": "/static/ff_players/11562.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "688",
+      "name": "Sergio Martínez",
+      "team": "Real Madrid",
+      "position": "MED",
+      "price": 724975,
+      "price_increment": -1368,
+      "price_history": {
+        "0": 724975,
+        "1": 726343,
+        "2": 727496,
+        "3": 727909,
+        "7": 734550,
+        "14": 740308,
+        "30": 721178
+      },
+      "points": 12,
+      "avg_points": 6,
+      "last_points": 3,
+      "games_played": 2,
+      "fitness": [
+        9,
+        3
+      ],
+      "photo_url": "/static/ff_players/16262.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "1168",
+      "name": "Alassane Diatta",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 700192,
+      "price_increment": -336,
+      "price_history": {
+        "0": 700192,
+        "1": 700528,
+        "2": 700605,
+        "3": 699897,
+        "7": 701569,
+        "14": 696418,
+        "30": 636834
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 4,
+      "photo_url": "/static/ff_players/14022.png",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
       "id": "1170",
       "name": "Augusto Batalla",
       "team": "Rayo Vallecano",
@@ -17276,79 +16723,6 @@
       ],
       "photo_url": "/static/ff_players/12651.png",
       "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "1171",
-      "name": "Manu Sánchez",
-      "team": "Levante",
-      "position": "DEF",
-      "price": 1031442,
-      "price_increment": -14138,
-      "price_history": {
-        "0": 1031442,
-        "1": 1045580,
-        "2": 1060034,
-        "3": 1074303,
-        "7": 1142385,
-        "14": 1283040,
-        "30": 1725088
-      },
-      "points": 29,
-      "avg_points": 2.6,
-      "last_points": 3,
-      "games_played": 11,
-      "points_last_season": 113,
-      "fitness": [
-        4,
-        2,
-        5,
-        -1,
-        3
-      ],
-      "photo_url": "/static/ff_players/6605.png",
-      "team_crest_url": "/static/ff_teams/10.png"
-    },
-    {
-      "id": "926",
-      "name": "Unai Egiluz",
-      "team": "Athletic",
-      "position": "DEF",
-      "price": 699240,
-      "price_increment": -296,
-      "price_history": {
-        "0": 699240,
-        "1": 699536,
-        "2": 699572,
-        "3": 698821,
-        "7": 700302,
-        "14": 694733,
-        "30": 633600
-      },
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/11676.png",
-      "team_crest_url": "/static/ff_teams/1.png"
-    },
-    {
-      "id": "1026",
-      "name": "Adam Boayar",
-      "team": "Elche",
-      "position": "MED",
-      "price": 718651,
-      "price_increment": -1105,
-      "price_history": {
-        "0": 718651,
-        "1": 719756,
-        "2": 720634,
-        "3": 720761,
-        "7": 726134,
-        "14": 729108,
-        "30": 699654
-      },
-      "games_played": 0,
-      "points_last_season": 19,
-      "photo_url": "/static/ff_players/12922.png",
-      "team_crest_url": "/static/ff_teams/21.png"
     },
     {
       "id": "1180",
@@ -17403,28 +16777,6 @@
       "team_crest_url": "/static/ff_teams/42.png"
     },
     {
-      "id": "935",
-      "name": "Izei Hernández",
-      "team": "Alavés",
-      "position": "MED",
-      "price": 704151,
-      "price_increment": -501,
-      "price_history": {
-        "0": 704151,
-        "1": 704652,
-        "2": 704901,
-        "3": 704372,
-        "7": 706838,
-        "14": 703429,
-        "30": 650309
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/16920.png",
-      "team_crest_url": "/static/ff_teams/28.png"
-    },
-    {
       "id": "1187",
       "name": "Jiri Letácek",
       "team": "Getafe",
@@ -17469,6 +16821,509 @@
       "team_crest_url": "/static/ff_teams/1.png"
     },
     {
+      "id": "696",
+      "name": "Nathan-Dylan Saliba",
+      "team": "Villarreal",
+      "position": "MED",
+      "price": 1519455,
+      "price_increment": -34472,
+      "price_history": {
+        "0": 1519455,
+        "1": 1553927,
+        "2": 1589562,
+        "3": 1625894,
+        "7": 1791815,
+        "14": 2140437,
+        "30": 3079135
+      },
+      "points": 20,
+      "avg_points": 2.9,
+      "last_points": 1,
+      "games_played": 7,
+      "fitness": [
+        3,
+        6,
+        1,
+        2,
+        1
+      ],
+      "photo_url": "/static/ff_players/17695.png",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "974",
+      "name": "Dani Ceballos",
+      "team": "Betis",
+      "position": "MED",
+      "price": 4936490,
+      "price_increment": -128886,
+      "price_history": {
+        "0": 4936490,
+        "1": 5065376,
+        "2": 5197576,
+        "3": 5331247,
+        "7": 5783742,
+        "14": 6520414,
+        "30": 8574047
+      },
+      "points": 37,
+      "avg_points": 4.1,
+      "last_points": 5,
+      "games_played": 9,
+      "points_last_season": 46,
+      "fitness": [
+        2,
+        7,
+        3,
+        11,
+        5
+      ],
+      "photo_url": "/static/ff_players/1062.png",
+      "team_crest_url": "/static/ff_teams/4.png"
+    },
+    {
+      "id": "940",
+      "name": "Dani Cárdenas",
+      "team": "Rayo Vallecano",
+      "position": "POR",
+      "price": 722973,
+      "price_increment": -1285,
+      "price_history": {
+        "0": 722973,
+        "1": 724258,
+        "2": 725324,
+        "3": 725646,
+        "7": 731885,
+        "14": 736762,
+        "30": 714360
+      },
+      "points": 3,
+      "avg_points": 1,
+      "last_points": 1,
+      "games_played": 3,
+      "points_last_season": 35,
+      "fitness": [
+        1,
+        1,
+        1
+      ],
+      "photo_url": "/static/ff_players/7570.png",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "1165",
+      "name": "Hamza Abdelkarim",
+      "team": "Barcelona",
+      "position": "DEL",
+      "price": 778222,
+      "price_increment": -3587,
+      "price_history": {
+        "0": 778222,
+        "1": 781809,
+        "2": 785273,
+        "3": 788093,
+        "7": 805409,
+        "14": 834605,
+        "30": 902376
+      },
+      "points": 3,
+      "avg_points": 1.5,
+      "last_points": 1,
+      "games_played": 2,
+      "fitness": [
+        2,
+        1
+      ],
+      "photo_url": "/static/ff_players/17663.png",
+      "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "988",
+      "name": "Andriy Lunin",
+      "team": "Real Madrid",
+      "position": "POR",
+      "price": 723414,
+      "price_increment": -1303,
+      "price_history": {
+        "0": 723414,
+        "1": 724717,
+        "2": 725802,
+        "3": 726144,
+        "7": 732472,
+        "14": 737542,
+        "30": 715862
+      },
+      "points": 6,
+      "avg_points": 6,
+      "last_points": -1,
+      "games_played": 1,
+      "points_last_season": 39,
+      "fitness": [
+        7,
+        -1
+      ],
+      "photo_url": "/static/ff_players/5526.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "989",
+      "name": "Mauro Echegoyen",
+      "team": "Osasuna",
+      "position": "MED",
+      "price": 700708,
+      "price_increment": -357,
+      "price_history": {
+        "0": 700708,
+        "1": 701065,
+        "2": 701164,
+        "3": 700480,
+        "7": 702256,
+        "14": 697333,
+        "30": 638597
+      },
+      "points": 1,
+      "avg_points": 1,
+      "last_points": 1,
+      "games_played": 1,
+      "points_last_season": 0,
+      "fitness": [
+        1
+      ],
+      "photo_url": "/static/ff_players/16158.png",
+      "team_crest_url": "/static/ff_teams/13.png"
+    },
+    {
+      "id": "990",
+      "name": "Kayne van Oevelen",
+      "team": "Valencia",
+      "position": "POR",
+      "price": 715960,
+      "price_increment": -993,
+      "price_history": {
+        "0": 715960,
+        "1": 716953,
+        "2": 717714,
+        "3": 717719,
+        "7": 722553,
+        "14": 724342,
+        "30": 690493
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/18283.png",
+      "team_crest_url": "/static/ff_teams/18.png"
+    },
+    {
+      "id": "991",
+      "name": "Fran González",
+      "team": "Sevilla",
+      "position": "POR",
+      "price": 701168,
+      "price_increment": -376,
+      "price_history": {
+        "0": 701168,
+        "1": 701544,
+        "2": 701663,
+        "3": 700999,
+        "7": 702866,
+        "14": 698144,
+        "30": 640155
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/11554.png",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "992",
+      "name": "Juan Musso",
+      "team": "Atlético",
+      "position": "POR",
+      "price": 744605,
+      "price_increment": -2186,
+      "price_history": {
+        "0": 744605,
+        "1": 746791,
+        "2": 748796,
+        "3": 750096,
+        "7": 760673,
+        "14": 775071,
+        "30": 787975
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 48,
+      "photo_url": "/static/ff_players/5942.png",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "1021",
+      "name": "Kike Ribes",
+      "team": "",
+      "position": "DEF",
+      "price": 600000,
+      "price_increment": 0,
+      "price_history": {
+        "0": 600000,
+        "1": 600000,
+        "2": 600000,
+        "3": 600000,
+        "7": 600000,
+        "14": 600000,
+        "30": 600000
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/18201.png",
+      "team_crest_url": "/static/ff_teams/823.png"
+    },
+    {
+      "id": "926",
+      "name": "Unai Egiluz",
+      "team": "Athletic",
+      "position": "DEF",
+      "price": 699240,
+      "price_increment": -296,
+      "price_history": {
+        "0": 699240,
+        "1": 699536,
+        "2": 699572,
+        "3": 698821,
+        "7": 700302,
+        "14": 694733,
+        "30": 633600
+      },
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/11676.png",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "951",
+      "name": "Pelayo Fernández",
+      "team": "Rayo Vallecano",
+      "position": "DEF",
+      "price": 704627,
+      "price_increment": -521,
+      "price_history": {
+        "0": 704627,
+        "1": 705148,
+        "2": 705417,
+        "3": 704910,
+        "7": 707472,
+        "14": 704272,
+        "30": 651927
+      },
+      "points": 3,
+      "avg_points": 1.5,
+      "last_points": 2,
+      "games_played": 2,
+      "points_last_season": 3,
+      "fitness": [
+        1,
+        2
+      ],
+      "photo_url": "/static/ff_players/13801.png",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "955",
+      "name": "Alfonso González",
+      "team": "Sevilla",
+      "position": "DEL",
+      "price": 746980,
+      "price_increment": -2285,
+      "price_history": {
+        "0": 746980,
+        "1": 749265,
+        "2": 751373,
+        "3": 752781,
+        "7": 763834,
+        "14": 779278,
+        "30": 796058
+      },
+      "points": 7,
+      "avg_points": 1.4,
+      "last_points": 2,
+      "games_played": 5,
+      "points_last_season": 58,
+      "fitness": [
+        2,
+        2,
+        -1,
+        2,
+        2
+      ],
+      "photo_url": "/static/ff_players/8703.png",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "897",
+      "name": "Frenkie de Jong",
+      "team": "Barcelona",
+      "position": "MED",
+      "price": 14414526,
+      "price_increment": -356637,
+      "price_history": {
+        "0": 14414526,
+        "1": 14771163,
+        "2": 15136354,
+        "3": 15495687,
+        "7": 17118823,
+        "14": 20335135,
+        "30": 14415224
+      },
+      "points": 18,
+      "avg_points": 3.6,
+      "last_points": 3,
+      "games_played": 5,
+      "points_last_season": 134,
+      "fitness": [
+        1,
+        6,
+        3,
+        5,
+        3
+      ],
+      "photo_url": "/static/ff_players/6210.png",
+      "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "961",
+      "name": "Julio Díaz",
+      "team": "Sevilla",
+      "position": "DEF",
+      "price": 699569,
+      "price_increment": -310,
+      "price_history": {
+        "0": 699569,
+        "1": 699879,
+        "2": 699929,
+        "3": 699193,
+        "7": 700740,
+        "14": 695313,
+        "30": 634713
+      },
+      "points": 6,
+      "avg_points": 1,
+      "last_points": 1,
+      "games_played": 6,
+      "points_last_season": 22,
+      "fitness": [
+        0,
+        2,
+        2,
+        -1,
+        1
+      ],
+      "photo_url": "/static/ff_players/17129.png",
+      "team_crest_url": "/static/ff_teams/17.png"
+    },
+    {
+      "id": "995",
+      "name": "Carlos Puga",
+      "team": "Málaga",
+      "position": "DEF",
+      "price": 845081,
+      "price_increment": -6373,
+      "price_history": {
+        "0": 845081,
+        "1": 851454,
+        "2": 857820,
+        "3": 863663,
+        "7": 894383,
+        "14": 953007,
+        "30": 1128025
+      },
+      "points": 25,
+      "avg_points": 1.8,
+      "last_points": -5,
+      "games_played": 14,
+      "fitness": [
+        2,
+        7,
+        0,
+        -2,
+        -5
+      ],
+      "photo_url": "/static/ff_players/13982.png",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "553",
+      "name": "Lamine Yamal",
+      "team": "Barcelona",
+      "position": "DEL",
+      "price": 148631793,
+      "price_increment": -1477982,
+      "price_history": {
+        "0": 148631793,
+        "1": 150109775,
+        "2": 151688156,
+        "3": 153479039,
+        "7": 164054305,
+        "14": 181572303,
+        "30": 176778730
+      },
+      "points": 200,
+      "avg_points": 13.3,
+      "last_points": 15,
+      "games_played": 15,
+      "points_last_season": 330,
+      "fitness": [
+        19,
+        11,
+        9,
+        19,
+        15
+      ],
+      "photo_url": "/static/ff_players/11520.png",
+      "team_crest_url": "/static/ff_teams/3.png"
+    },
+    {
+      "id": "936",
+      "name": "Pablo Rosón",
+      "team": "Levante",
+      "position": "MED",
+      "price": 602249,
+      "price_increment": 0,
+      "price_history": {
+        "0": 602249,
+        "1": 602249,
+        "2": 602249,
+        "3": 602249,
+        "7": 602249,
+        "14": 602249,
+        "30": 602249
+      },
+      "games_played": 0,
+      "photo_url": "",
+      "team_crest_url": "/static/ff_teams/10.png"
+    },
+    {
+      "id": "935",
+      "name": "Izei Hernández",
+      "team": "Alavés",
+      "position": "MED",
+      "price": 704151,
+      "price_increment": -501,
+      "price_history": {
+        "0": 704151,
+        "1": 704652,
+        "2": 704901,
+        "3": 704372,
+        "7": 706838,
+        "14": 703429,
+        "30": 650309
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/16920.png",
+      "team_crest_url": "/static/ff_teams/28.png"
+    },
+    {
       "id": "617",
       "name": "Miguel Sierra",
       "team": "Sevilla",
@@ -17500,99 +17355,496 @@
       "team_crest_url": "/static/ff_teams/17.png"
     },
     {
-      "id": "1193",
-      "name": "Jorge Domínguez",
-      "team": "Atlético",
+      "id": "973",
+      "name": "Raúl Asencio",
+      "team": "Real Madrid",
       "position": "DEF",
-      "price": 742708,
-      "price_increment": -2107,
+      "price": 745993,
+      "price_increment": -2244,
       "price_history": {
-        "0": 742708,
-        "1": 744815,
-        "2": 746737,
-        "3": 747952,
-        "7": 758149,
-        "14": 771712,
-        "30": 781520
+        "0": 745993,
+        "1": 748237,
+        "2": 750302,
+        "3": 751665,
+        "7": 762520,
+        "14": 773909,
+        "30": 785743
       },
       "points": 0,
-      "avg_points": 0,
-      "last_points": 0,
-      "games_played": 1,
+      "games_played": 0,
+      "points_last_season": 109,
+      "photo_url": "/static/ff_players/12639.png",
+      "team_crest_url": "/static/ff_teams/15.png"
+    },
+    {
+      "id": "977",
+      "name": "Diego Conde",
+      "team": "Betis",
+      "position": "POR",
+      "price": 721396,
+      "price_increment": -1219,
+      "price_history": {
+        "0": 721396,
+        "1": 722615,
+        "2": 723612,
+        "3": 723863,
+        "7": 729786,
+        "14": 733966,
+        "30": 708988
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/7554.png",
+      "team_crest_url": "/static/ff_teams/4.png"
+    },
+    {
+      "id": "595",
+      "name": "Álex Baena",
+      "team": "Atlético",
+      "position": "MED",
+      "price": 98407045,
+      "price_increment": -2587583,
+      "price_history": {
+        "0": 98407045,
+        "1": 100994628,
+        "2": 103658403,
+        "3": 106301821,
+        "7": 113973005,
+        "14": 107647773,
+        "30": 91413246
+      },
+      "points": 114,
+      "avg_points": 7.1,
+      "last_points": 4,
+      "games_played": 16,
+      "points_last_season": 133,
       "fitness": [
-        0
+        0,
+        14,
+        7,
+        1,
+        4
       ],
-      "photo_url": "/static/ff_players/18213.png",
+      "photo_url": "/static/ff_players/7645.png",
       "team_crest_url": "/static/ff_teams/2.png"
     },
     {
-      "id": "849",
-      "name": "Juanmi Jiménez",
-      "team": "Getafe",
-      "position": "DEL",
-      "price": 700337,
-      "price_increment": -342,
+      "id": "914",
+      "name": "Marcão",
+      "team": "Sevilla",
+      "position": "DEF",
+      "price": 700720,
+      "price_increment": -358,
       "price_history": {
-        "0": 700337,
-        "1": 700679,
-        "2": 700762,
-        "3": 700061,
-        "7": 701762,
-        "14": 696674,
-        "30": 637327
+        "0": 700720,
+        "1": 701078,
+        "2": 701178,
+        "3": 700494,
+        "7": 702272,
+        "14": 697352,
+        "30": 638631
       },
+      "points": 0,
       "games_played": 0,
-      "points_last_season": 18,
-      "photo_url": "/static/ff_players/340.png",
-      "team_crest_url": "/static/ff_teams/8.png"
+      "points_last_season": 46,
+      "photo_url": "/static/ff_players/4208.png",
+      "team_crest_url": "/static/ff_teams/17.png"
     },
     {
-      "id": "1165",
-      "name": "Hamza Abdelkarim",
+      "id": "674",
+      "name": "Pablo García",
+      "team": "Deportivo",
+      "position": "DEF",
+      "price": 468964,
+      "price_increment": 0,
+      "price_history": {
+        "0": 468964,
+        "1": 468964,
+        "2": 468964,
+        "3": 468964,
+        "7": 468964,
+        "14": 468964,
+        "30": 468964
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/14097.png",
+      "team_crest_url": "/static/ff_teams/6.png"
+    },
+    {
+      "id": "909",
+      "name": "Roony Bardghji",
       "team": "Barcelona",
       "position": "DEL",
-      "price": 778222,
-      "price_increment": -3587,
+      "price": 717342,
+      "price_increment": -1050,
       "price_history": {
-        "0": 778222,
-        "1": 781809,
-        "2": 785273,
-        "3": 788093,
-        "7": 805409,
-        "14": 834605,
-        "30": 902376
+        "0": 717342,
+        "1": 718392,
+        "2": 719213,
+        "3": 719281,
+        "7": 724392,
+        "14": 726789,
+        "30": 695195
       },
-      "points": 3,
-      "avg_points": 1.5,
-      "last_points": 1,
-      "games_played": 2,
-      "fitness": [
-        2,
-        1
-      ],
-      "photo_url": "/static/ff_players/17663.png",
+      "games_played": 0,
+      "points_last_season": 72,
+      "photo_url": "/static/ff_players/10658.png",
       "team_crest_url": "/static/ff_teams/3.png"
     },
     {
-      "id": "846",
-      "name": "Christantus Uche",
-      "team": "Getafe",
+      "id": "1004",
+      "name": "Gorka Guruzeta",
+      "team": "Athletic",
       "position": "DEL",
-      "price": 937833,
-      "price_increment": -10238,
+      "price": 1003458,
+      "price_increment": -12972,
       "price_history": {
-        "0": 937833,
-        "1": 948071,
-        "2": 958462,
-        "3": 968498,
-        "7": 1017813,
-        "14": 1117264,
-        "30": 1445530
+        "0": 1003458,
+        "1": 1016430,
+        "2": 1029669,
+        "3": 1042672,
+        "7": 1105145,
+        "14": 1233482,
+        "30": 1668855
+      },
+      "points": 5,
+      "avg_points": 1,
+      "last_points": 1,
+      "games_played": 5,
+      "points_last_season": 165,
+      "fitness": [
+        -1,
+        1,
+        3,
+        1,
+        1
+      ],
+      "photo_url": "/static/ff_players/5859.png",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "856",
+      "name": "Sebastián Cáceres",
+      "team": "Celta",
+      "position": "DEF",
+      "price": 1251162,
+      "price_increment": -23293,
+      "price_history": {
+        "0": 1251162,
+        "1": 1274455,
+        "2": 1298446,
+        "3": 1322648,
+        "7": 1406311,
+        "14": 1570685,
+        "30": 1912012
+      },
+      "points": 30,
+      "avg_points": 4.3,
+      "last_points": -1,
+      "games_played": 7,
+      "fitness": [
+        7,
+        1,
+        10,
+        5,
+        -1
+      ],
+      "photo_url": "/static/ff_players/13608.png",
+      "team_crest_url": "/static/ff_teams/5.png"
+    },
+    {
+      "id": "895",
+      "name": "Germán Parreño",
+      "team": "Deportivo",
+      "position": "POR",
+      "price": 700475,
+      "price_increment": -348,
+      "price_history": {
+        "0": 700475,
+        "1": 700823,
+        "2": 700912,
+        "3": 700217,
+        "7": 701947,
+        "14": 696920,
+        "30": 637803
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/698.png",
+      "team_crest_url": "/static/ff_teams/6.png"
+    },
+    {
+      "id": "854",
+      "name": "Rubén Gómez",
+      "team": "Villarreal",
+      "position": "POR",
+      "price": 700299,
+      "price_increment": -340,
+      "price_history": {
+        "0": 700299,
+        "1": 700639,
+        "2": 700721,
+        "3": 700018,
+        "7": 701711,
+        "14": 696606,
+        "30": 637198
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/14812.png",
+      "team_crest_url": "/static/ff_teams/22.png"
+    },
+    {
+      "id": "1042",
+      "name": "Moussa Diarra",
+      "team": "Málaga",
+      "position": "DEF",
+      "price": 401498,
+      "price_increment": 0,
+      "price_history": {
+        "0": 401498,
+        "1": 401498,
+        "2": 401498,
+        "3": 401498,
+        "7": 401498,
+        "14": 401498,
+        "30": 401498
       },
       "games_played": 0,
-      "points_last_season": 20,
-      "photo_url": "/static/ff_players/13780.png",
-      "team_crest_url": "/static/ff_teams/8.png"
+      "photo_url": "/static/ff_players/10832.png",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "885",
+      "name": "Aarón Ochoa",
+      "team": "Málaga",
+      "position": "MED",
+      "price": 3513040,
+      "price_increment": 0,
+      "price_history": {
+        "0": 3513040,
+        "1": 3513040,
+        "2": 3513040,
+        "3": 3513040,
+        "7": 3513040,
+        "14": 3513040,
+        "30": 3513040
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/13984.png",
+      "team_crest_url": "/static/ff_teams/11.png"
+    },
+    {
+      "id": "894",
+      "name": "Bambo Diaby",
+      "team": "Elche",
+      "position": "DEF",
+      "price": 703780,
+      "price_increment": -485,
+      "price_history": {
+        "0": 703780,
+        "1": 704265,
+        "2": 704498,
+        "3": 703953,
+        "7": 706344,
+        "14": 702771,
+        "30": 649045
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 3,
+      "photo_url": "/static/ff_players/5022.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "1048",
+      "name": "Álvaro Odriozola",
+      "team": "Real Sociedad",
+      "position": "DEF",
+      "price": 700453,
+      "price_increment": -347,
+      "price_history": {
+        "0": 700453,
+        "1": 700800,
+        "2": 700888,
+        "3": 700192,
+        "7": 701915,
+        "14": 696879,
+        "30": 637721
+      },
+      "games_played": 0,
+      "points_last_season": 22,
+      "photo_url": "/static/ff_players/2807.png",
+      "team_crest_url": "/static/ff_teams/16.png"
+    },
+    {
+      "id": "1000",
+      "name": "Kike García",
+      "team": "Espanyol",
+      "position": "DEL",
+      "price": 722006,
+      "price_increment": -1245,
+      "price_history": {
+        "0": 722006,
+        "1": 723251,
+        "2": 724275,
+        "3": 724554,
+        "7": 730600,
+        "14": 735051,
+        "30": 711073
+      },
+      "games_played": 0,
+      "points_last_season": 139,
+      "photo_url": "/static/ff_players/2751.png",
+      "team_crest_url": "/static/ff_teams/7.png"
+    },
+    {
+      "id": "1006",
+      "name": "Thomas Lemar",
+      "team": "Elche",
+      "position": "MED",
+      "price": 4214709,
+      "price_increment": -110794,
+      "price_history": {
+        "0": 4214709,
+        "1": 4325503,
+        "2": 4434419,
+        "3": 4520769,
+        "7": 4533548,
+        "14": 5109280,
+        "30": 6090547
+      },
+      "points": 50,
+      "avg_points": 5,
+      "last_points": 4,
+      "games_played": 10,
+      "points_last_season": 117,
+      "fitness": [
+        7,
+        12,
+        2,
+        2,
+        4
+      ],
+      "photo_url": "/static/ff_players/3427.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "1026",
+      "name": "Adam Boayar",
+      "team": "Elche",
+      "position": "MED",
+      "price": 718651,
+      "price_increment": -1105,
+      "price_history": {
+        "0": 718651,
+        "1": 719756,
+        "2": 720634,
+        "3": 720761,
+        "7": 726134,
+        "14": 729108,
+        "30": 699654
+      },
+      "games_played": 0,
+      "points_last_season": 19,
+      "photo_url": "/static/ff_players/12922.png",
+      "team_crest_url": "/static/ff_teams/21.png"
+    },
+    {
+      "id": "834",
+      "name": "Dani Barcia",
+      "team": "Deportivo",
+      "position": "DEF",
+      "price": 705573,
+      "price_increment": -560,
+      "price_history": {
+        "0": 705573,
+        "1": 706133,
+        "2": 706443,
+        "3": 705979,
+        "7": 708730,
+        "14": 705946,
+        "30": 655143
+      },
+      "points": 0,
+      "games_played": 0,
+      "photo_url": "/static/ff_players/13970.png",
+      "team_crest_url": "/static/ff_teams/6.png"
+    },
+    {
+      "id": "833",
+      "name": "Samu Becerra",
+      "team": "Rayo Vallecano",
+      "position": "MED",
+      "price": 702811,
+      "price_increment": -445,
+      "price_history": {
+        "0": 702811,
+        "1": 703256,
+        "2": 703447,
+        "3": 702858,
+        "7": 705056,
+        "14": 701059,
+        "30": 645753
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 5,
+      "photo_url": "/static/ff_players/16146.png",
+      "team_crest_url": "/static/ff_teams/14.png"
+    },
+    {
+      "id": "1010",
+      "name": "Sergi Canós",
+      "team": "Valencia",
+      "position": "DEL",
+      "price": 699837,
+      "price_increment": -321,
+      "price_history": {
+        "0": 699837,
+        "1": 700158,
+        "2": 700220,
+        "3": 699496,
+        "7": 701098,
+        "14": 695790,
+        "30": 635631
+      },
+      "games_played": 0,
+      "photo_url": "/static/ff_players/9201.png",
+      "team_crest_url": "/static/ff_teams/18.png"
+    },
+    {
+      "id": "821",
+      "name": "Valentín Gómez",
+      "team": "Betis",
+      "position": "DEF",
+      "price": 3355290,
+      "price_increment": -89070,
+      "price_history": {
+        "0": 3355290,
+        "1": 3444360,
+        "2": 3533260,
+        "3": 3613474,
+        "7": 3870865,
+        "14": 4513676,
+        "30": 6004902
+      },
+      "points": 45,
+      "avg_points": 9,
+      "last_points": 9,
+      "games_played": 5,
+      "points_last_season": 99,
+      "fitness": [
+        13,
+        10,
+        6,
+        7,
+        9
+      ],
+      "photo_url": "/static/ff_players/16203.png",
+      "team_crest_url": "/static/ff_teams/4.png"
     },
     {
       "id": "1012",
@@ -17638,51 +17890,25 @@
       "team_crest_url": "/static/ff_teams/17.png"
     },
     {
-      "id": "1075",
-      "name": "José Ángel López",
-      "team": "Espanyol",
-      "position": "DEF",
-      "price": 701065,
-      "price_increment": -372,
+      "id": "1050",
+      "name": "Carlos López",
+      "team": "Málaga",
+      "position": "POR",
+      "price": 699054,
+      "price_increment": -288,
       "price_history": {
-        "0": 701065,
-        "1": 701437,
-        "2": 701552,
-        "3": 700884,
-        "7": 702731,
-        "14": 697964,
-        "30": 639807
+        "0": 699054,
+        "1": 699342,
+        "2": 699370,
+        "3": 698611,
+        "7": 700055,
+        "14": 694402,
+        "30": 632960
       },
-      "points": 3,
-      "avg_points": 1.5,
-      "last_points": 2,
-      "games_played": 2,
-      "fitness": [
-        1,
-        2
-      ],
-      "photo_url": "/static/ff_players/14928.png",
-      "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "1010",
-      "name": "Sergi Canós",
-      "team": "Valencia",
-      "position": "DEL",
-      "price": 699837,
-      "price_increment": -321,
-      "price_history": {
-        "0": 699837,
-        "1": 700158,
-        "2": 700220,
-        "3": 699496,
-        "7": 701098,
-        "14": 695790,
-        "30": 635631
-      },
+      "points": 0,
       "games_played": 0,
-      "photo_url": "/static/ff_players/9201.png",
-      "team_crest_url": "/static/ff_teams/18.png"
+      "photo_url": "/static/ff_players/13978.png",
+      "team_crest_url": "/static/ff_teams/11.png"
     },
     {
       "id": "1016",
@@ -17737,98 +17963,25 @@
       "team_crest_url": "/static/ff_teams/2.png"
     },
     {
-      "id": "751",
-      "name": "Pedro Díaz",
-      "team": "Rayo Vallecano",
-      "position": "MED",
-      "price": 739647,
-      "price_increment": -1980,
-      "price_history": {
-        "0": 739647,
-        "1": 741627,
-        "2": 743416,
-        "3": 744492,
-        "7": 752702,
-        "14": 764463,
-        "30": 739887
-      },
-      "points": 46,
-      "avg_points": 3.1,
-      "last_points": 2,
-      "games_played": 15,
-      "points_last_season": 98,
-      "fitness": [
-        3,
-        2,
-        5,
-        2,
-        2
-      ],
-      "photo_url": "/static/ff_players/3623.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "895",
-      "name": "Germán Parreño",
-      "team": "Deportivo",
-      "position": "POR",
-      "price": 700475,
-      "price_increment": -348,
-      "price_history": {
-        "0": 700475,
-        "1": 700823,
-        "2": 700912,
-        "3": 700217,
-        "7": 701947,
-        "14": 696920,
-        "30": 637803
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/698.png",
-      "team_crest_url": "/static/ff_teams/6.png"
-    },
-    {
-      "id": "889",
-      "name": "Marco de la Sías",
-      "team": "Rayo Vallecano",
-      "position": "DEF",
-      "price": 700530,
-      "price_increment": -350,
-      "price_history": {
-        "0": 700530,
-        "1": 700880,
-        "2": 700972,
-        "3": 700280,
-        "7": 702020,
-        "14": 697017,
-        "30": 637989
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "885",
-      "name": "Aarón Ochoa",
-      "team": "Málaga",
-      "position": "MED",
-      "price": 3513040,
+      "id": "1051",
+      "name": "Pablo López",
+      "team": "Valencia",
+      "position": "DEL",
+      "price": 441041,
       "price_increment": 0,
       "price_history": {
-        "0": 3513040,
-        "1": 3513040,
-        "2": 3513040,
-        "3": 3513040,
-        "7": 3513040,
-        "14": 3513040,
-        "30": 3513040
+        "0": 441041,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "7": 0,
+        "14": 0,
+        "30": 0
       },
       "games_played": 0,
-      "photo_url": "/static/ff_players/13984.png",
-      "team_crest_url": "/static/ff_teams/11.png"
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/15000.png",
+      "team_crest_url": "/static/ff_teams/18.png"
     },
     {
       "id": "818",
@@ -17858,6 +18011,112 @@
       ],
       "photo_url": "/static/ff_players/15273.png",
       "team_crest_url": "/static/ff_teams/16.png"
+    },
+    {
+      "id": "877",
+      "name": "Salvi Esquivel",
+      "team": "Atlético",
+      "position": "POR",
+      "price": 701924,
+      "price_increment": -408,
+      "price_history": {
+        "0": 701924,
+        "1": 702332,
+        "2": 702484,
+        "3": 701855,
+        "7": 703875,
+        "14": 699486,
+        "30": 642735
+      },
+      "points": 0,
+      "games_played": 0,
+      "points_last_season": 0,
+      "photo_url": "/static/ff_players/15422.png",
+      "team_crest_url": "/static/ff_teams/2.png"
+    },
+    {
+      "id": "1063",
+      "name": "Álvaro Djaló",
+      "team": "Athletic",
+      "position": "DEL",
+      "price": 703558,
+      "price_increment": -476,
+      "price_history": {
+        "0": 703558,
+        "1": 704034,
+        "2": 704257,
+        "3": 703702,
+        "7": 706049,
+        "14": 702378,
+        "30": 648291
+      },
+      "points": 1,
+      "avg_points": 1,
+      "last_points": 1,
+      "games_played": 1,
+      "fitness": [
+        1
+      ],
+      "photo_url": "/static/ff_players/11983.png",
+      "team_crest_url": "/static/ff_teams/1.png"
+    },
+    {
+      "id": "1075",
+      "name": "José Ángel López",
+      "team": "Espanyol",
+      "position": "DEF",
+      "price": 701065,
+      "price_increment": -372,
+      "price_history": {
+        "0": 701065,
+        "1": 701437,
+        "2": 701552,
+        "3": 700884,
+        "7": 702731,
+        "14": 697964,
+        "30": 639807
+      },
+      "points": 3,
+      "avg_points": 1.5,
+      "last_points": 2,
+      "games_played": 2,
+      "fitness": [
+        1,
+        2
+      ],
+      "photo_url": "/static/ff_players/14928.png",
+      "team_crest_url": "/static/ff_teams/7.png"
+    },
+    {
+      "id": "625",
+      "name": "José María Giménez",
+      "team": "Deportivo",
+      "position": "DEF",
+      "price": 22924147,
+      "price_increment": -576216,
+      "price_history": {
+        "0": 22924147,
+        "1": 23500363,
+        "2": 24083284,
+        "3": 24529039,
+        "7": 25501983,
+        "14": 28008171,
+        "30": 31031814
+      },
+      "points": 61,
+      "avg_points": 4.1,
+      "last_points": 5,
+      "games_played": 15,
+      "points_last_season": 89,
+      "fitness": [
+        12,
+        0,
+        0,
+        4,
+        5
+      ],
+      "photo_url": "/static/ff_players/775.png",
+      "team_crest_url": "/static/ff_teams/6.png"
     },
     {
       "id": "1029",
@@ -17967,172 +18226,85 @@
       "team_crest_url": "/static/ff_teams/10.png"
     },
     {
-      "id": "883",
-      "name": "Manuel Ángel Castillo",
-      "team": "Sevilla",
-      "position": "MED",
-      "price": 900000,
-      "price_increment": 0,
-      "price_history": {
-        "0": 900000,
-        "1": 900000,
-        "2": 900000,
-        "3": 900000,
-        "7": 900000,
-        "14": 900000,
-        "30": 900000
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/17.png"
-    },
-    {
-      "id": "1006",
-      "name": "Thomas Lemar",
-      "team": "Elche",
-      "position": "MED",
-      "price": 4214709,
-      "price_increment": -110794,
-      "price_history": {
-        "0": 4214709,
-        "1": 4325503,
-        "2": 4434419,
-        "3": 4520769,
-        "7": 4533548,
-        "14": 5109280,
-        "30": 6090547
-      },
-      "points": 50,
-      "avg_points": 5,
-      "last_points": 4,
-      "games_played": 10,
-      "points_last_season": 117,
-      "fitness": [
-        7,
-        12,
-        2,
-        2,
-        4
-      ],
-      "photo_url": "/static/ff_players/3427.png",
-      "team_crest_url": "/static/ff_teams/21.png"
-    },
-    {
-      "id": "1000",
-      "name": "Kike García",
-      "team": "Espanyol",
+      "id": "849",
+      "name": "Juanmi Jiménez",
+      "team": "Getafe",
       "position": "DEL",
-      "price": 722006,
-      "price_increment": -1245,
+      "price": 700337,
+      "price_increment": -342,
       "price_history": {
-        "0": 722006,
-        "1": 723251,
-        "2": 724275,
-        "3": 724554,
-        "7": 730600,
-        "14": 735051,
-        "30": 711073
+        "0": 700337,
+        "1": 700679,
+        "2": 700762,
+        "3": 700061,
+        "7": 701762,
+        "14": 696674,
+        "30": 637327
       },
       "games_played": 0,
-      "points_last_season": 139,
-      "photo_url": "/static/ff_players/2751.png",
-      "team_crest_url": "/static/ff_teams/7.png"
+      "points_last_season": 18,
+      "photo_url": "/static/ff_players/340.png",
+      "team_crest_url": "/static/ff_teams/8.png"
     },
     {
-      "id": "1048",
-      "name": "Álvaro Odriozola",
-      "team": "Real Sociedad",
-      "position": "DEF",
-      "price": 700453,
-      "price_increment": -347,
-      "price_history": {
-        "0": 700453,
-        "1": 700800,
-        "2": 700888,
-        "3": 700192,
-        "7": 701915,
-        "14": 696879,
-        "30": 637721
-      },
-      "games_played": 0,
-      "points_last_season": 22,
-      "photo_url": "/static/ff_players/2807.png",
-      "team_crest_url": "/static/ff_teams/16.png"
-    },
-    {
-      "id": "1004",
-      "name": "Gorka Guruzeta",
-      "team": "Athletic",
+      "id": "789",
+      "name": "Ryunosuke Sato",
+      "team": "Valencia",
       "position": "DEL",
-      "price": 1003458,
-      "price_increment": -12972,
+      "price": 945927,
+      "price_increment": -10575,
       "price_history": {
-        "0": 1003458,
-        "1": 1016430,
-        "2": 1029669,
-        "3": 1042672,
-        "7": 1105145,
-        "14": 1233482,
-        "30": 1668855
+        "0": 945927,
+        "1": 956502,
+        "2": 967245,
+        "3": 977647,
+        "7": 1028585,
+        "14": 1131598,
+        "30": 1473072
       },
-      "points": 5,
-      "avg_points": 1,
-      "last_points": 1,
+      "points": 6,
+      "avg_points": 1.2,
+      "last_points": 2,
       "games_played": 5,
-      "points_last_season": 165,
       "fitness": [
-        -1,
-        1,
-        3,
-        1,
-        1
+        0,
+        2,
+        2,
+        0,
+        2
       ],
-      "photo_url": "/static/ff_players/5859.png",
-      "team_crest_url": "/static/ff_teams/1.png"
+      "photo_url": "/static/ff_players/18031.png",
+      "team_crest_url": "/static/ff_teams/18.png"
     },
     {
-      "id": "876",
-      "name": "Iván Corralejo",
-      "team": "Betis",
+      "id": "786",
+      "name": "Maguette Gueye",
+      "team": "Racing",
       "position": "MED",
-      "price": 602248,
-      "price_increment": 0,
+      "price": 739343,
+      "price_increment": -1967,
       "price_history": {
-        "0": 602248,
-        "1": 602248,
-        "2": 602248,
-        "3": 602248,
-        "7": 602248,
-        "14": 602248,
-        "30": 602248
+        "0": 739343,
+        "1": 741310,
+        "2": 743086,
+        "3": 744148,
+        "7": 753670,
+        "14": 765751,
+        "30": 770066
       },
-      "games_played": 0,
-      "points_last_season": 1,
-      "photo_url": "",
-      "team_crest_url": "/static/ff_teams/4.png"
-    },
-    {
-      "id": "877",
-      "name": "Salvi Esquivel",
-      "team": "Atlético",
-      "position": "POR",
-      "price": 701924,
-      "price_increment": -408,
-      "price_history": {
-        "0": 701924,
-        "1": 702332,
-        "2": 702484,
-        "3": 701855,
-        "7": 703875,
-        "14": 699486,
-        "30": 642735
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/15422.png",
-      "team_crest_url": "/static/ff_teams/2.png"
+      "points": 13,
+      "avg_points": 1.9,
+      "last_points": 2,
+      "games_played": 7,
+      "fitness": [
+        1,
+        1,
+        4,
+        1,
+        2
+      ],
+      "photo_url": "/static/ff_players/14155.png",
+      "team_crest_url": "/static/ff_teams/42.png"
     },
     {
       "id": "1039",
@@ -18155,259 +18327,6 @@
       "points_last_season": 39,
       "photo_url": "/static/ff_players/15572.png",
       "team_crest_url": "/static/ff_teams/2.png"
-    },
-    {
-      "id": "1042",
-      "name": "Moussa Diarra",
-      "team": "Málaga",
-      "position": "DEF",
-      "price": 401498,
-      "price_increment": 0,
-      "price_history": {
-        "0": 401498,
-        "1": 401498,
-        "2": 401498,
-        "3": 401498,
-        "7": 401498,
-        "14": 401498,
-        "30": 401498
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/10832.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "774",
-      "name": "Tajon Buchanan",
-      "team": "Villarreal",
-      "position": "MED",
-      "price": 9095869,
-      "price_increment": -235894,
-      "price_history": {
-        "0": 9095869,
-        "1": 9331763,
-        "2": 9571230,
-        "3": 9812840,
-        "7": 10528551,
-        "14": 9174944,
-        "30": 5969603
-      },
-      "points": 51,
-      "avg_points": 3.9,
-      "last_points": 4,
-      "games_played": 13,
-      "points_last_season": 149,
-      "fitness": [
-        2,
-        13,
-        8,
-        4,
-        4
-      ],
-      "photo_url": "/static/ff_players/10638.png",
-      "team_crest_url": "/static/ff_teams/22.png"
-    },
-    {
-      "id": "860",
-      "name": "Stefan Bajcetic",
-      "team": "Celta",
-      "position": "MED",
-      "price": 1157011,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1157011,
-        "1": 0,
-        "2": 0,
-        "3": 0,
-        "7": 0,
-        "14": 0,
-        "30": 0
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/10495.png",
-      "team_crest_url": "/static/ff_teams/5.png"
-    },
-    {
-      "id": "647",
-      "name": "Dani Lorenzo",
-      "team": "Málaga",
-      "position": "MED",
-      "price": 4578056,
-      "price_increment": -121372,
-      "price_history": {
-        "0": 4578056,
-        "1": 4699428,
-        "2": 4815006,
-        "3": 4932877,
-        "7": 5361874,
-        "14": 6165903,
-        "30": 7809999
-      },
-      "points": 47,
-      "avg_points": 3.1,
-      "last_points": 0,
-      "games_played": 15,
-      "fitness": [
-        3,
-        3,
-        1,
-        1,
-        0
-      ],
-      "photo_url": "/static/ff_players/16286.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "1050",
-      "name": "Carlos López",
-      "team": "Málaga",
-      "position": "POR",
-      "price": 699054,
-      "price_increment": -288,
-      "price_history": {
-        "0": 699054,
-        "1": 699342,
-        "2": 699370,
-        "3": 698611,
-        "7": 700055,
-        "14": 694402,
-        "30": 632960
-      },
-      "points": 0,
-      "games_played": 0,
-      "photo_url": "/static/ff_players/13978.png",
-      "team_crest_url": "/static/ff_teams/11.png"
-    },
-    {
-      "id": "770",
-      "name": "Iker Córdoba",
-      "team": "Valencia",
-      "position": "DEF",
-      "price": 714312,
-      "price_increment": -924,
-      "price_history": {
-        "0": 714312,
-        "1": 715236,
-        "2": 715926,
-        "3": 715857,
-        "7": 720360,
-        "14": 721424,
-        "30": 684888
-      },
-      "points": 3,
-      "avg_points": 1,
-      "last_points": 3,
-      "games_played": 3,
-      "fitness": [
-        0,
-        0,
-        3
-      ],
-      "photo_url": "/static/ff_players/14034.png",
-      "team_crest_url": "/static/ff_teams/18.png"
-    },
-    {
-      "id": "553",
-      "name": "Lamine Yamal",
-      "team": "Barcelona",
-      "position": "DEL",
-      "price": 148631793,
-      "price_increment": -1477982,
-      "price_history": {
-        "0": 148631793,
-        "1": 150109775,
-        "2": 151688156,
-        "3": 153479039,
-        "7": 164054305,
-        "14": 181572303,
-        "30": 176778730
-      },
-      "points": 200,
-      "avg_points": 13.3,
-      "last_points": 15,
-      "games_played": 15,
-      "points_last_season": 330,
-      "fitness": [
-        19,
-        11,
-        9,
-        19,
-        15
-      ],
-      "photo_url": "/static/ff_players/11520.png",
-      "team_crest_url": "/static/ff_teams/3.png"
-    },
-    {
-      "id": "1058",
-      "name": "Raúl De Tomás",
-      "team": "Rayo Vallecano",
-      "position": "DEL",
-      "price": 715972,
-      "price_increment": -993,
-      "price_history": {
-        "0": 715972,
-        "1": 716965,
-        "2": 717727,
-        "3": 717733,
-        "7": 722567,
-        "14": 724089,
-        "30": 690009
-      },
-      "games_played": 0,
-      "photo_url": "/static/ff_players/1123.png",
-      "team_crest_url": "/static/ff_teams/14.png"
-    },
-    {
-      "id": "767",
-      "name": "Gabriel Moscardo",
-      "team": "Espanyol",
-      "position": "MED",
-      "price": 794856,
-      "price_increment": -4280,
-      "price_history": {
-        "0": 794856,
-        "1": 799136,
-        "2": 803322,
-        "3": 806894,
-        "7": 827545,
-        "14": 864062,
-        "30": 958981
-      },
-      "points": 13,
-      "avg_points": 1.4,
-      "last_points": 3,
-      "games_played": 9,
-      "fitness": [
-        1,
-        2,
-        0,
-        2,
-        3
-      ],
-      "photo_url": "/static/ff_players/15957.png",
-      "team_crest_url": "/static/ff_teams/7.png"
-    },
-    {
-      "id": "1128",
-      "name": "Alejandro Primo",
-      "team": "Levante",
-      "position": "POR",
-      "price": 1104126,
-      "price_increment": 0,
-      "price_history": {
-        "0": 1104126,
-        "1": 1104126,
-        "2": 1104126,
-        "3": 1104126,
-        "7": 1104126,
-        "14": 1104126,
-        "30": 1104126
-      },
-      "points": 0,
-      "games_played": 0,
-      "points_last_season": 0,
-      "photo_url": "/static/ff_players/10191.png",
-      "team_crest_url": "/static/ff_teams/10.png"
     }
   ]
 }
