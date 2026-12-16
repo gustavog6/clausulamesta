@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:06:53.681Z",
+  "updated_at": "2026-12-16T05:38:24.137Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-19T13:00Z",
     "datesParam": "20261219-20261221",
-    "updatedAt": "2026-12-15T20:06:53.679Z",
+    "updatedAt": "2026-12-16T05:38:24.134Z",
     "matches": [
       {
         "id": "401882758",
@@ -3836,12 +3836,6 @@
       "saves": 0,
       "appearances": 0
     },
-    "real madrid::alexis ciria": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 0
-    },
     "real madrid::kylian mbappe": {
       "goals": 15,
       "assists": 3,
@@ -3893,6 +3887,12 @@
       "appearances": 16,
       "minutes": 1000,
       "starts": 10
+    },
+    "real madrid::alexis ciria": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
     },
     "atletico::jan oblak": {
       "goals": 0,
@@ -4632,7 +4632,7 @@
       "saves": 0,
       "appearances": 0
     },
-    "sevilla::adrian francisco perez monreal": {
+    "sevilla::adrian perez": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
@@ -5372,7 +5372,7 @@
       "saves": 0,
       "appearances": 0
     },
-    "villarreal::nizar el jmili ben hamou": {
+    "villarreal::nizar el jmili": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
