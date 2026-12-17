@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T20:50:23.258Z",
+  "updated_at": "2026-12-17T06:57:54.825Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-19T13:00Z",
     "datesParam": "20261219-20261221",
-    "updatedAt": "2026-12-16T20:50:23.255Z",
+    "updatedAt": "2026-12-17T06:57:54.822Z",
     "matches": [
       {
         "id": "401882758",
@@ -5956,6 +5956,12 @@
       "minutes": 461,
       "starts": 5
     },
+    "deportivo::xabi campos pinilla": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "deportivo::riki rodriguez": {
       "goals": 0,
       "assists": 1,
@@ -6983,6 +6989,12 @@
       "starts": 4
     },
     "valencia::jaume dura i soler": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
+    "valencia::hugo guijarro parreno": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
