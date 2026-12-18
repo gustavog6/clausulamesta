@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:21:42.446Z",
+  "updated_at": "2026-12-18T17:27:05.381Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2026-12-19T13:00Z",
     "datesParam": "20261219-20261221",
-    "updatedAt": "2026-12-18T06:21:42.442Z",
+    "updatedAt": "2026-12-18T17:27:05.379Z",
     "matches": [
       {
         "id": "401882758",
@@ -3742,6 +3742,12 @@
       "minutes": 1304,
       "starts": 15
     },
+    "real madrid::oscar naasei oppong": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "real madrid::raul asencio": {
       "goals": 0,
       "assists": 0,
@@ -3887,6 +3893,12 @@
       "appearances": 16,
       "minutes": 1000,
       "starts": 10
+    },
+    "real madrid::angel carvajal": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
     },
     "real madrid::alexis ciria": {
       "goals": 0,
@@ -7745,6 +7757,12 @@
       "appearances": 2,
       "minutes": 10,
       "starts": 0
+    },
+    "getafe::adrian riquelme": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
     },
     "getafe::mady macalou soumano": {
       "goals": 0,
