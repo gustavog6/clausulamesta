@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:24:22.311Z",
+  "updated_at": "2026-12-22T18:50:07.864Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -1658,7 +1658,7 @@
           "oppAbbr": "LEV"
         },
         {
-          "date": "2027-01-09T17:30Z",
+          "date": "2027-01-10T15:15Z",
           "loc": "L",
           "opp": "Málaga",
           "oppAbbr": "MCF"
@@ -2218,7 +2218,7 @@
           "oppAbbr": "ELC"
         },
         {
-          "date": "2027-01-09T17:30Z",
+          "date": "2027-01-10T15:15Z",
           "loc": "V",
           "opp": "Valencia",
           "oppAbbr": "VAL"
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2027-01-02T13:00Z",
     "datesParam": "20270102-20270104",
-    "updatedAt": "2026-12-22T07:24:22.309Z",
+    "updatedAt": "2026-12-22T18:50:07.857Z",
     "matches": [
       {
         "id": "401882750",
@@ -2991,7 +2991,7 @@
         "goals": 3,
         "assists": 4,
         "saves": 0,
-        "appearances": 16
+        "appearances": 17
       },
       {
         "espnId": "274913",
@@ -3112,8 +3112,8 @@
         "position": "POR",
         "goals": 0,
         "assists": 0,
-        "saves": 60,
-        "appearances": 16
+        "saves": 62,
+        "appearances": 17
       },
       {
         "espnId": "300926",
@@ -3200,6 +3200,18 @@
         "appearances": 17
       },
       {
+        "espnId": "222375",
+        "name": "Unai Simón",
+        "team": "Athletic",
+        "teamAbbr": "ATH",
+        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+        "position": "POR",
+        "goals": 0,
+        "assists": 0,
+        "saves": 49,
+        "appearances": 17
+      },
+      {
         "espnId": "173749",
         "name": "Matías Dituro",
         "team": "Elche",
@@ -3222,18 +3234,6 @@
         "assists": 0,
         "saves": 47,
         "appearances": 18
-      },
-      {
-        "espnId": "222375",
-        "name": "Unai Simón",
-        "team": "Athletic",
-        "teamAbbr": "ATH",
-        "teamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-        "position": "POR",
-        "goals": 0,
-        "assists": 0,
-        "saves": 46,
-        "appearances": 16
       },
       {
         "espnId": "200910",
@@ -4145,8 +4145,8 @@
     "betis::alvaro valles": {
       "goals": 0,
       "assists": 0,
-      "saves": 60,
-      "appearances": 16,
+      "saves": 62,
+      "appearances": 17,
       "minutes": 1530,
       "starts": 17
     },
@@ -4178,7 +4178,7 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 985,
       "starts": 11
     },
@@ -4186,7 +4186,7 @@
       "goals": 0,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1168,
       "starts": 13
     },
@@ -4202,7 +4202,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1165,
       "starts": 12
     },
@@ -4210,7 +4210,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 275,
       "starts": 4
     },
@@ -4218,7 +4218,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1260,
       "starts": 14
     },
@@ -4242,7 +4242,7 @@
       "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 568,
       "starts": 7
     },
@@ -4250,7 +4250,7 @@
       "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1003,
       "starts": 13
     },
@@ -4282,7 +4282,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1226,
       "starts": 14
     },
@@ -4290,15 +4290,15 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 106,
       "starts": 0
     },
     "betis::nelson deossa": {
-      "goals": 1,
+      "goals": 2,
       "assists": 2,
       "saves": 0,
-      "appearances": 16,
+      "appearances": 17,
       "minutes": 736,
       "starts": 7
     },
@@ -4324,9 +4324,9 @@
     },
     "betis::aitor ruibal": {
       "goals": 0,
-      "assists": 1,
+      "assists": 2,
       "saves": 0,
-      "appearances": 5,
+      "appearances": 6,
       "minutes": 245,
       "starts": 2
     },
@@ -4334,7 +4334,7 @@
       "goals": 2,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 491,
       "starts": 4
     },
@@ -4356,7 +4356,7 @@
       "goals": 5,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 1095,
       "starts": 13
     },
@@ -4364,7 +4364,7 @@
       "goals": 3,
       "assists": 2,
       "saves": 0,
-      "appearances": 12,
+      "appearances": 13,
       "minutes": 873,
       "starts": 11
     },
@@ -4372,7 +4372,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 69,
       "starts": 0
     },
@@ -4655,8 +4655,8 @@
     "athletic::unai simon": {
       "goals": 0,
       "assists": 0,
-      "saves": 46,
-      "appearances": 16,
+      "saves": 49,
+      "appearances": 17,
       "minutes": 1530,
       "starts": 17
     },
@@ -4670,7 +4670,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 1198,
       "starts": 15
     },
@@ -4678,7 +4678,7 @@
       "goals": 2,
       "assists": 0,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1335,
       "starts": 14
     },
@@ -4694,7 +4694,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 3,
+      "appearances": 4,
       "minutes": 360,
       "starts": 4
     },
@@ -4702,7 +4702,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 9,
+      "appearances": 10,
       "minutes": 571,
       "starts": 6
     },
@@ -4726,7 +4726,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 10,
+      "appearances": 11,
       "minutes": 839,
       "starts": 10
     },
@@ -4752,23 +4752,23 @@
       "goals": 1,
       "assists": 1,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 740,
       "starts": 11
     },
     "athletic::robert navarro": {
-      "goals": 2,
+      "goals": 3,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 872,
       "starts": 9
     },
     "athletic::oihan sancet": {
       "goals": 3,
-      "assists": 1,
+      "assists": 2,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 973,
       "starts": 11
     },
@@ -4776,7 +4776,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 282,
       "starts": 2
     },
@@ -4784,7 +4784,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 8,
+      "appearances": 9,
       "minutes": 327,
       "starts": 3
     },
@@ -4792,7 +4792,7 @@
       "goals": 1,
       "assists": 0,
       "saves": 0,
-      "appearances": 13,
+      "appearances": 14,
       "minutes": 899,
       "starts": 11
     },
@@ -4800,7 +4800,7 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 14,
+      "appearances": 15,
       "minutes": 903,
       "starts": 9
     },
@@ -4808,7 +4808,7 @@
       "goals": 0,
       "assists": 1,
       "saves": 0,
-      "appearances": 7,
+      "appearances": 8,
       "minutes": 148,
       "starts": 0
     },
@@ -4830,7 +4830,7 @@
       "goals": 3,
       "assists": 4,
       "saves": 0,
-      "appearances": 16,
+      "appearances": 17,
       "minutes": 1237,
       "starts": 16
     },
@@ -4843,10 +4843,10 @@
       "starts": 2
     },
     "athletic::nico williams": {
-      "goals": 3,
+      "goals": 4,
       "assists": 2,
       "saves": 0,
-      "appearances": 15,
+      "appearances": 16,
       "minutes": 1096,
       "starts": 12
     },
