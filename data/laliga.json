@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:57:30.827Z",
+  "updated_at": "2026-12-29T19:40:14.128Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -96,7 +96,7 @@
           "oppAbbr": "OSA"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T15:15Z",
           "loc": "L",
           "opp": "Elche",
           "oppAbbr": "ELC"
@@ -208,7 +208,7 @@
           "oppAbbr": "LEV"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T20:00Z",
           "loc": "V",
           "opp": "Málaga",
           "oppAbbr": "MCF"
@@ -320,7 +320,7 @@
           "oppAbbr": "RAC"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T15:15Z",
           "loc": "L",
           "opp": "Real Sociedad",
           "oppAbbr": "RSO"
@@ -432,7 +432,7 @@
           "oppAbbr": "ESP"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T17:30Z",
           "loc": "L",
           "opp": "Deportivo",
           "oppAbbr": "DEP"
@@ -544,7 +544,7 @@
           "oppAbbr": "CEL"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T17:30Z",
           "loc": "V",
           "opp": "Rayo Vallecano",
           "oppAbbr": "RAY"
@@ -656,7 +656,7 @@
           "oppAbbr": "VIL"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T13:00Z",
           "loc": "V",
           "opp": "Getafe",
           "oppAbbr": "GET"
@@ -768,7 +768,7 @@
           "oppAbbr": "ATH"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T13:00Z",
           "loc": "L",
           "opp": "Alavés",
           "oppAbbr": "ALA"
@@ -880,7 +880,7 @@
           "oppAbbr": "ALA"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T15:15Z",
           "loc": "V",
           "opp": "Atlético",
           "oppAbbr": "ATM"
@@ -992,7 +992,7 @@
           "oppAbbr": "RSO"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T13:00Z",
           "loc": "V",
           "opp": "Villarreal",
           "oppAbbr": "VIL"
@@ -1104,7 +1104,7 @@
           "oppAbbr": "BET"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-15T20:00Z",
           "loc": "V",
           "opp": "Levante",
           "oppAbbr": "LEV"
@@ -1216,7 +1216,7 @@
           "oppAbbr": "DEP"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T17:30Z",
           "loc": "L",
           "opp": "Sevilla",
           "oppAbbr": "SEV"
@@ -1328,7 +1328,7 @@
           "oppAbbr": "ATM"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-18T20:00Z",
           "loc": "L",
           "opp": "Osasuna",
           "oppAbbr": "OSA"
@@ -1440,7 +1440,7 @@
           "oppAbbr": "RAY"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T17:30Z",
           "loc": "V",
           "opp": "Betis",
           "oppAbbr": "BET"
@@ -1552,7 +1552,7 @@
           "oppAbbr": "BAR"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-18T20:00Z",
           "loc": "V",
           "opp": "Racing",
           "oppAbbr": "RAC"
@@ -1776,7 +1776,7 @@
           "oppAbbr": "ELC"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T13:00Z",
           "loc": "L",
           "opp": "Athletic",
           "oppAbbr": "ATH"
@@ -2000,7 +2000,7 @@
           "oppAbbr": "RMA"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-15T20:00Z",
           "loc": "L",
           "opp": "Espanyol",
           "oppAbbr": "ESP"
@@ -2112,7 +2112,7 @@
           "oppAbbr": "GET"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-17T15:15Z",
           "loc": "V",
           "opp": "Barcelona",
           "oppAbbr": "BAR"
@@ -2224,7 +2224,7 @@
           "oppAbbr": "VAL"
         },
         {
-          "date": "2027-01-17T20:00Z",
+          "date": "2027-01-16T20:00Z",
           "loc": "L",
           "opp": "Real Madrid",
           "oppAbbr": "RMA"
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2027-01-02T13:00Z",
     "datesParam": "20270102-20270104",
-    "updatedAt": "2026-12-29T07:57:30.820Z",
+    "updatedAt": "2026-12-29T19:40:14.125Z",
     "matches": [
       {
         "id": "401882750",
