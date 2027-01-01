@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:57:24.456Z",
+  "updated_at": "2027-01-01T19:30:12.596Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2027-01-02T13:00Z",
     "datesParam": "20270102-20270104",
-    "updatedAt": "2027-01-01T07:57:24.452Z",
+    "updatedAt": "2027-01-01T19:30:12.594Z",
     "matches": [
       {
         "id": "401882750",
