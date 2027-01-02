@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:36:53.945Z",
+  "updated_at": "2027-01-02T17:56:27.298Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -235,14 +235,14 @@
       "abbr": "ATM",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
       "general": {
-        "pj": 18,
-        "pts": 38,
-        "v": 12,
+        "pj": 19,
+        "pts": 41,
+        "v": 13,
         "e": 2,
         "d": 4,
-        "gf": 39,
-        "gc": 22,
-        "dg": 17
+        "gf": 41,
+        "gc": 23,
+        "dg": 18
       },
       "home": {
         "pj": 8,
@@ -255,24 +255,16 @@
         "dg": 6
       },
       "away": {
-        "pj": 10,
-        "pts": 24,
-        "v": 8,
+        "pj": 11,
+        "pts": 27,
+        "v": 9,
         "e": 0,
         "d": 2,
-        "gf": 20,
-        "gc": 9,
-        "dg": 11
+        "gf": 22,
+        "gc": 10,
+        "dg": 12
       },
       "form": [
-        {
-          "date": "2026-11-28T17:30Z",
-          "res": "V",
-          "loc": "V",
-          "opp": "Elche",
-          "oppAbbr": "ELC",
-          "score": "3-2"
-        },
         {
           "date": "2026-12-02T20:30Z",
           "res": "D",
@@ -304,15 +296,17 @@
           "opp": "Celta",
           "oppAbbr": "CEL",
           "score": "2-0"
+        },
+        {
+          "date": "2027-01-02T13:00Z",
+          "res": "V",
+          "loc": "V",
+          "opp": "Rayo Vallecano",
+          "oppAbbr": "RAY",
+          "score": "2-1"
         }
       ],
       "upcoming": [
-        {
-          "date": "2027-01-02T13:00Z",
-          "loc": "V",
-          "opp": "Rayo Vallecano",
-          "oppAbbr": "RAY"
-        },
         {
           "date": "2027-01-09T13:00Z",
           "loc": "L",
@@ -336,6 +330,12 @@
           "loc": "L",
           "opp": "Espanyol",
           "oppAbbr": "ESP"
+        },
+        {
+          "date": "2027-02-14T20:00Z",
+          "loc": "V",
+          "opp": "Osasuna",
+          "oppAbbr": "OSA"
         }
       ]
     },
@@ -1131,24 +1131,24 @@
       "abbr": "RAY",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
       "general": {
-        "pj": 17,
+        "pj": 18,
         "pts": 21,
         "v": 6,
         "e": 3,
-        "d": 8,
-        "gf": 21,
-        "gc": 32,
-        "dg": -11
+        "d": 9,
+        "gf": 22,
+        "gc": 34,
+        "dg": -12
       },
       "home": {
-        "pj": 9,
+        "pj": 10,
         "pts": 16,
         "v": 5,
         "e": 1,
-        "d": 3,
-        "gf": 14,
-        "gc": 16,
-        "dg": -2
+        "d": 4,
+        "gf": 15,
+        "gc": 18,
+        "dg": -3
       },
       "away": {
         "pj": 8,
@@ -1161,14 +1161,6 @@
         "dg": -9
       },
       "form": [
-        {
-          "date": "2026-11-28T13:00Z",
-          "res": "V",
-          "loc": "V",
-          "opp": "Betis",
-          "oppAbbr": "BET",
-          "score": "1-0"
-        },
         {
           "date": "2026-12-05T15:15Z",
           "res": "V",
@@ -1200,15 +1192,17 @@
           "opp": "Málaga",
           "oppAbbr": "MCF",
           "score": "3-2"
+        },
+        {
+          "date": "2027-01-02T13:00Z",
+          "res": "D",
+          "loc": "L",
+          "opp": "Atlético",
+          "oppAbbr": "ATM",
+          "score": "1-2"
         }
       ],
       "upcoming": [
-        {
-          "date": "2027-01-02T13:00Z",
-          "loc": "L",
-          "opp": "Atlético",
-          "oppAbbr": "ATM"
-        },
         {
           "date": "2027-01-09T15:15Z",
           "loc": "V",
@@ -1232,6 +1226,12 @@
           "loc": "L",
           "opp": "Real Madrid",
           "oppAbbr": "RMA"
+        },
+        {
+          "date": "2027-02-07T20:00Z",
+          "loc": "V",
+          "opp": "Espanyol",
+          "oppAbbr": "ESP"
         }
       ]
     },
@@ -1579,10 +1579,10 @@
       "abbr": "VAL",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
       "general": {
-        "pj": 17,
-        "pts": 17,
+        "pj": 18,
+        "pts": 18,
         "v": 4,
-        "e": 5,
+        "e": 6,
         "d": 8,
         "gf": 15,
         "gc": 25,
@@ -1599,24 +1599,16 @@
         "dg": -13
       },
       "away": {
-        "pj": 8,
-        "pts": 14,
+        "pj": 9,
+        "pts": 15,
         "v": 4,
-        "e": 2,
+        "e": 3,
         "d": 2,
         "gf": 11,
         "gc": 8,
         "dg": 3
       },
       "form": [
-        {
-          "date": "2026-11-21T15:15Z",
-          "res": "V",
-          "loc": "V",
-          "opp": "Rayo Vallecano",
-          "oppAbbr": "RAY",
-          "score": "1-0"
-        },
         {
           "date": "2026-11-29T13:00Z",
           "res": "E",
@@ -1648,15 +1640,17 @@
           "opp": "Espanyol",
           "oppAbbr": "ESP",
           "score": "0-2"
+        },
+        {
+          "date": "2027-01-02T15:15Z",
+          "res": "E",
+          "loc": "V",
+          "opp": "Levante",
+          "oppAbbr": "LEV",
+          "score": "0-0"
         }
       ],
       "upcoming": [
-        {
-          "date": "2027-01-02T15:15Z",
-          "loc": "V",
-          "opp": "Levante",
-          "oppAbbr": "LEV"
-        },
         {
           "date": "2027-01-10T15:15Z",
           "loc": "L",
@@ -1680,6 +1674,12 @@
           "loc": "V",
           "opp": "Barcelona",
           "oppAbbr": "BAR"
+        },
+        {
+          "date": "2027-02-07T20:00Z",
+          "loc": "L",
+          "opp": "Racing",
+          "oppAbbr": "RAC"
         }
       ]
     },
@@ -1915,20 +1915,20 @@
       "abbr": "LEV",
       "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
       "general": {
-        "pj": 17,
-        "pts": 13,
+        "pj": 18,
+        "pts": 14,
         "v": 2,
-        "e": 7,
+        "e": 8,
         "d": 8,
         "gf": 22,
         "gc": 31,
         "dg": -9
       },
       "home": {
-        "pj": 8,
-        "pts": 9,
+        "pj": 9,
+        "pts": 10,
         "v": 2,
-        "e": 3,
+        "e": 4,
         "d": 3,
         "gf": 18,
         "gc": 19,
@@ -1945,14 +1945,6 @@
         "dg": -8
       },
       "form": [
-        {
-          "date": "2026-11-23T20:00Z",
-          "res": "E",
-          "loc": "L",
-          "opp": "Elche",
-          "oppAbbr": "ELC",
-          "score": "1-1"
-        },
         {
           "date": "2026-11-27T20:00Z",
           "res": "D",
@@ -1984,15 +1976,17 @@
           "opp": "Getafe",
           "oppAbbr": "GET",
           "score": "0-1"
+        },
+        {
+          "date": "2027-01-02T15:15Z",
+          "res": "E",
+          "loc": "L",
+          "opp": "Valencia",
+          "oppAbbr": "VAL",
+          "score": "0-0"
         }
       ],
       "upcoming": [
-        {
-          "date": "2027-01-02T15:15Z",
-          "loc": "L",
-          "opp": "Valencia",
-          "oppAbbr": "VAL"
-        },
         {
           "date": "2027-01-09T20:00Z",
           "loc": "V",
@@ -2016,6 +2010,12 @@
           "loc": "L",
           "opp": "Real Sociedad",
           "oppAbbr": "RSO"
+        },
+        {
+          "date": "2027-02-07T20:00Z",
+          "loc": "V",
+          "opp": "Elche",
+          "oppAbbr": "ELC"
         }
       ]
     },
@@ -2247,69 +2247,69 @@
   "matchday": {
     "firstKickoffUtc": "2027-01-02T13:00Z",
     "datesParam": "20270102-20270104",
-    "updatedAt": "2027-01-02T07:36:53.943Z",
+    "updatedAt": "2027-01-02T17:56:27.295Z",
     "matches": [
       {
         "id": "401882750",
         "date": "2027-01-02T13:00Z",
-        "state": "pre",
-        "statusDetail": "1/2 - 8:00 AM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+5'",
         "home": {
           "id": "101",
           "team": "Rayo Vallecano",
           "abbr": "RAY",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "score": null
+          "score": 1
         },
         "away": {
           "id": "1068",
           "team": "Atlético",
           "abbr": "ATM",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "score": null
+          "score": 2
         }
       },
       {
         "id": "401882753",
         "date": "2027-01-02T15:15Z",
-        "state": "pre",
-        "statusDetail": "1/2 - 10:15 AM EST",
-        "clock": "0'",
+        "state": "post",
+        "statusDetail": "FT",
+        "clock": "90'+4'",
         "home": {
           "id": "1538",
           "team": "Levante",
           "abbr": "LEV",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "score": null
+          "score": 0
         },
         "away": {
           "id": "94",
           "team": "Valencia",
           "abbr": "VAL",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "score": null
+          "score": 0
         }
       },
       {
         "id": "401882748",
         "date": "2027-01-02T17:30Z",
-        "state": "pre",
-        "statusDetail": "1/2 - 12:30 PM EST",
-        "clock": "0'",
+        "state": "in",
+        "statusDetail": "20'",
+        "clock": "20'",
         "home": {
           "id": "89",
           "team": "Real Sociedad",
           "abbr": "RSO",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "score": null
+          "score": 0
         },
         "away": {
           "id": "97",
           "team": "Osasuna",
           "abbr": "OSA",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "score": null
+          "score": 1
         }
       },
       {
@@ -3903,8 +3903,8 @@
       "assists": 0,
       "saves": 47,
       "appearances": 18,
-      "minutes": 1620,
-      "starts": 18
+      "minutes": 1710,
+      "starts": 19
     },
     "atletico::juan musso": {
       "goals": 0,
@@ -3923,23 +3923,23 @@
       "assists": 1,
       "saves": 0,
       "appearances": 8,
-      "minutes": 574,
-      "starts": 7
+      "minutes": 664,
+      "starts": 8
     },
     "atletico::alejandro grimaldo": {
       "goals": 8,
       "assists": 2,
       "saves": 0,
       "appearances": 17,
-      "minutes": 1394,
-      "starts": 15
+      "minutes": 1482,
+      "starts": 16
     },
     "atletico::robin le normand": {
       "goals": 1,
       "assists": 0,
       "saves": 0,
       "appearances": 12,
-      "minutes": 604,
+      "minutes": 606,
       "starts": 6
     },
     "atletico::david hancko": {
@@ -3947,7 +3947,7 @@
       "assists": 2,
       "saves": 0,
       "appearances": 18,
-      "minutes": 1473,
+      "minutes": 1492,
       "starts": 16
     },
     "atletico::marc pubill": {
@@ -3955,8 +3955,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 999,
-      "starts": 11
+      "minutes": 1089,
+      "starts": 12
     },
     "atletico::arnau sola": {
       "goals": 0,
@@ -3997,7 +3997,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 10,
-      "minutes": 259,
+      "minutes": 261,
       "starts": 2
     },
     "atletico::koke": {
@@ -4005,8 +4005,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 906,
-      "starts": 9
+      "minutes": 996,
+      "starts": 10
     },
     "atletico::jorge castillo": {
       "goals": 0,
@@ -4019,15 +4019,15 @@
       "assists": 1,
       "saves": 0,
       "appearances": 18,
-      "minutes": 1364,
-      "starts": 15
+      "minutes": 1454,
+      "starts": 16
     },
     "atletico::lee kang in": {
       "goals": 3,
       "assists": 2,
       "saves": 0,
       "appearances": 18,
-      "minutes": 1141,
+      "minutes": 1171,
       "starts": 15
     },
     "atletico::morten hjulmand": {
@@ -4043,8 +4043,8 @@
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 671,
-      "starts": 7
+      "minutes": 731,
+      "starts": 8
     },
     "atletico::alex baena": {
       "goals": 7,
@@ -4065,8 +4065,8 @@
       "assists": 1,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1039,
-      "starts": 14
+      "minutes": 1129,
+      "starts": 15
     },
     "atletico::alexander s rloth": {
       "goals": 0,
@@ -4089,31 +4089,31 @@
       "assists": 4,
       "saves": 0,
       "appearances": 12,
-      "minutes": 602,
-      "starts": 6
+      "minutes": 662,
+      "starts": 7
     },
     "atletico::julian alvarez": {
       "goals": 2,
       "assists": 6,
       "saves": 0,
       "appearances": 12,
-      "minutes": 709,
-      "starts": 6
+      "minutes": 780,
+      "starts": 7
     },
     "atletico::giuliano simeone": {
       "goals": 5,
       "assists": 3,
       "saves": 0,
       "appearances": 18,
-      "minutes": 1359,
-      "starts": 15
+      "minutes": 1447,
+      "starts": 16
     },
     "atletico::arnau ortiz": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 9,
-      "minutes": 274,
+      "minutes": 304,
       "starts": 2
     },
     "atletico::marc domenech": {
@@ -5887,8 +5887,8 @@
       "assists": 0,
       "saves": 39,
       "appearances": 13,
-      "minutes": 1170,
-      "starts": 13
+      "minutes": 1260,
+      "starts": 14
     },
     "rayo vallecano::adrian molina": {
       "goals": 0,
@@ -5901,7 +5901,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1433,
+      "minutes": 1446,
       "starts": 16
     },
     "rayo vallecano::ivan balliu": {
@@ -5923,8 +5923,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 1,
-      "minutes": 1,
-      "starts": 0
+      "minutes": 91,
+      "starts": 1
     },
     "rayo vallecano::mujaid sadick": {
       "goals": 0,
@@ -5945,16 +5945,16 @@
       "assists": 1,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1099,
-      "starts": 12
+      "minutes": 1189,
+      "starts": 13
     },
     "rayo vallecano::andrei ratiu": {
       "goals": 1,
       "assists": 2,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1226,
-      "starts": 13
+      "minutes": 1316,
+      "starts": 14
     },
     "rayo vallecano::jozhua vertrouwd": {
       "goals": 0,
@@ -5983,23 +5983,23 @@
       "assists": 2,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1139,
-      "starts": 14
+      "minutes": 1216,
+      "starts": 15
     },
     "rayo vallecano::unai lopez": {
       "goals": 1,
       "assists": 3,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1284,
-      "starts": 16
+      "minutes": 1368,
+      "starts": 17
     },
     "rayo vallecano::pedro diaz": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 806,
+      "minutes": 812,
       "starts": 9
     },
     "rayo vallecano::isi palazon": {
@@ -6007,16 +6007,16 @@
       "assists": 2,
       "saves": 0,
       "appearances": 12,
-      "minutes": 650,
-      "starts": 8
+      "minutes": 740,
+      "starts": 9
     },
     "rayo vallecano::oscar valentin": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 656,
-      "starts": 7
+      "minutes": 725,
+      "starts": 8
     },
     "rayo vallecano::randy nteka": {
       "goals": 0,
@@ -6031,8 +6031,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1440,
-      "starts": 16
+      "minutes": 1517,
+      "starts": 17
     },
     "rayo vallecano::samu becerra": {
       "goals": 0,
@@ -6051,7 +6051,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 517,
+      "minutes": 538,
       "starts": 4
     },
     "rayo vallecano::ivan alonso martin": {
@@ -6071,15 +6071,15 @@
       "assists": 2,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1097,
-      "starts": 14
+      "minutes": 1187,
+      "starts": 15
     },
     "rayo vallecano::giorgi tsitaishvili": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 609,
+      "minutes": 630,
       "starts": 5
     },
     "rayo vallecano::sergio camello": {
@@ -6087,15 +6087,15 @@
       "assists": 2,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1146,
-      "starts": 15
+      "minutes": 1215,
+      "starts": 16
     },
     "rayo vallecano::alexandre alemao": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 225,
+      "minutes": 238,
       "starts": 0
     },
     "rayo vallecano::fran perez": {
@@ -6843,8 +6843,8 @@
       "assists": 0,
       "saves": 64,
       "appearances": 17,
-      "minutes": 1530,
-      "starts": 17
+      "minutes": 1620,
+      "starts": 18
     },
     "valencia::kayne van oevelen": {
       "goals": 0,
@@ -6865,8 +6865,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1139,
-      "starts": 13
+      "minutes": 1229,
+      "starts": 14
     },
     "valencia::jesus vazquez": {
       "goals": 0,
@@ -6881,7 +6881,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 954,
+      "minutes": 999,
       "starts": 12
     },
     "valencia::mouctar diakhaby": {
@@ -6897,7 +6897,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 7,
-      "minutes": 503,
+      "minutes": 521,
       "starts": 7
     },
     "valencia::copete": {
@@ -6905,24 +6905,24 @@
       "assists": 0,
       "saves": 0,
       "appearances": 5,
-      "minutes": 407,
-      "starts": 5
+      "minutes": 479,
+      "starts": 6
     },
     "valencia::arnau martinez": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 775,
-      "starts": 8
+      "minutes": 820,
+      "starts": 9
     },
     "valencia::cesar tarrega": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 14,
-      "minutes": 1140,
-      "starts": 13
+      "minutes": 1230,
+      "starts": 14
     },
     "valencia::marcos navarro": {
       "goals": 0,
@@ -6955,24 +6955,24 @@
       "assists": 5,
       "saves": 0,
       "appearances": 17,
-      "minutes": 1398,
-      "starts": 17
+      "minutes": 1488,
+      "starts": 18
     },
     "valencia::guido rodriguez": {
       "goals": 0,
       "assists": 0,
       "saves": 0,
       "appearances": 13,
-      "minutes": 1052,
-      "starts": 13
+      "minutes": 1142,
+      "starts": 14
     },
     "valencia::pepelu": {
       "goals": 2,
       "assists": 0,
       "saves": 0,
       "appearances": 17,
-      "minutes": 1331,
-      "starts": 15
+      "minutes": 1411,
+      "starts": 16
     },
     "valencia::aliou dieng": {
       "goals": 0,
@@ -6987,7 +6987,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 16,
-      "minutes": 885,
+      "minutes": 895,
       "starts": 10
     },
     "valencia::harvey elliott": {
@@ -7031,8 +7031,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 10,
-      "minutes": 660,
-      "starts": 7
+      "minutes": 720,
+      "starts": 8
     },
     "valencia::sergi canos": {
       "goals": 0,
@@ -7053,23 +7053,23 @@
       "assists": 0,
       "saves": 0,
       "appearances": 8,
-      "minutes": 331,
-      "starts": 4
+      "minutes": 391,
+      "starts": 5
     },
     "valencia::luis rioja": {
       "goals": 1,
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 653,
-      "starts": 7
+      "minutes": 743,
+      "starts": 8
     },
     "valencia::hugo duro": {
       "goals": 1,
       "assists": 1,
       "saves": 0,
       "appearances": 14,
-      "minutes": 472,
+      "minutes": 502,
       "starts": 5
     },
     "valencia::diego lopez": {
@@ -7637,8 +7637,8 @@
       "assists": 0,
       "saves": 57,
       "appearances": 17,
-      "minutes": 1530,
-      "starts": 17
+      "minutes": 1620,
+      "starts": 18
     },
     "levante::pablo cunat": {
       "goals": 0,
@@ -7663,15 +7663,15 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 1323,
-      "starts": 15
+      "minutes": 1413,
+      "starts": 16
     },
     "levante::jeremy toljan": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 12,
-      "minutes": 634,
+      "minutes": 639,
       "starts": 7
     },
     "levante::victor garcia": {
@@ -7679,7 +7679,7 @@
       "assists": 0,
       "saves": 0,
       "appearances": 15,
-      "minutes": 557,
+      "minutes": 578,
       "starts": 5
     },
     "levante::adrian de la fuente": {
@@ -7687,8 +7687,8 @@
       "assists": 2,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1215,
-      "starts": 13
+      "minutes": 1305,
+      "starts": 14
     },
     "levante::manu sanchez": {
       "goals": 0,
@@ -7702,7 +7702,9 @@
       "goals": 0,
       "assists": 0,
       "saves": 0,
-      "appearances": 0
+      "appearances": 0,
+      "minutes": 85,
+      "starts": 1
     },
     "levante::jorge cabello": {
       "goals": 0,
@@ -7751,32 +7753,32 @@
       "assists": 0,
       "saves": 0,
       "appearances": 8,
-      "minutes": 442,
-      "starts": 4
+      "minutes": 532,
+      "starts": 5
     },
     "levante::roger brugue": {
       "goals": 5,
       "assists": 1,
       "saves": 0,
       "appearances": 16,
-      "minutes": 1290,
-      "starts": 15
+      "minutes": 1359,
+      "starts": 16
     },
     "levante::orio rey": {
       "goals": 0,
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 821,
-      "starts": 9
+      "minutes": 911,
+      "starts": 10
     },
     "levante::jon ander olasagasti": {
       "goals": 1,
       "assists": 2,
       "saves": 0,
       "appearances": 17,
-      "minutes": 1426,
-      "starts": 16
+      "minutes": 1516,
+      "starts": 17
     },
     "levante::hugo sotelo": {
       "goals": 0,
@@ -7799,8 +7801,8 @@
       "assists": 1,
       "saves": 0,
       "appearances": 13,
-      "minutes": 904,
-      "starts": 10
+      "minutes": 994,
+      "starts": 11
     },
     "levante::pablo roson": {
       "goals": 0,
@@ -7825,8 +7827,8 @@
       "assists": 0,
       "saves": 0,
       "appearances": 17,
-      "minutes": 1207,
-      "starts": 15
+      "minutes": 1297,
+      "starts": 16
     },
     "levante::thiago fernandez": {
       "goals": 0,
@@ -7841,7 +7843,7 @@
       "assists": 1,
       "saves": 0,
       "appearances": 11,
-      "minutes": 439,
+      "minutes": 460,
       "starts": 5
     },
     "levante::etta eyong": {
@@ -7849,8 +7851,8 @@
       "assists": 1,
       "saves": 0,
       "appearances": 12,
-      "minutes": 332,
-      "starts": 2
+      "minutes": 401,
+      "starts": 3
     },
     "levante::paco cortes": {
       "goals": 0,
@@ -8494,6 +8496,14 @@
       "saves": 0,
       "appearances": 0,
       "minutes": 21,
+      "starts": 0
+    },
+    "valencia::ilias akhomach": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0,
+      "minutes": 30,
       "starts": 0
     }
   }
