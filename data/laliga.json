@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:30:12.596Z",
+  "updated_at": "2027-01-02T07:36:53.945Z",
   "season": "2026-27 LALIGA",
   "source": "ESPN Public API (esp.1)",
   "standings": [
@@ -2247,7 +2247,7 @@
   "matchday": {
     "firstKickoffUtc": "2027-01-02T13:00Z",
     "datesParam": "20270102-20270104",
-    "updatedAt": "2027-01-01T19:30:12.594Z",
+    "updatedAt": "2027-01-02T07:36:53.943Z",
     "matches": [
       {
         "id": "401882750",
@@ -3822,14 +3822,6 @@
       "minutes": 1206,
       "starts": 16
     },
-    "real madrid::thiago pitarch": {
-      "goals": 0,
-      "assists": 0,
-      "saves": 0,
-      "appearances": 2,
-      "minutes": 11,
-      "starts": 0
-    },
     "real madrid::sergio martinez": {
       "goals": 0,
       "assists": 0,
@@ -5108,6 +5100,12 @@
       "minutes": 1074,
       "starts": 11
     },
+    "villarreal::ilyes hamache": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "villarreal::ilias akhomach": {
       "goals": 0,
       "assists": 2,
@@ -6271,6 +6269,12 @@
       "assists": 0,
       "saves": 0,
       "appearances": 0
+    },
+    "racing::thiago pitarch": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 2
     },
     "racing::andres vallecillo": {
       "goals": 0,
@@ -7694,6 +7698,12 @@
       "minutes": 937,
       "starts": 11
     },
+    "levante::dominik prpic": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "levante::jorge cabello": {
       "goals": 0,
       "assists": 0,
@@ -8148,6 +8158,12 @@
       "minutes": 721,
       "starts": 9
     },
+    "malaga::sergio akieme": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0
+    },
     "malaga::fernando calero": {
       "goals": 0,
       "assists": 0,
@@ -8383,6 +8399,14 @@
       "appearances": 3,
       "minutes": 270,
       "starts": 3
+    },
+    "real madrid::thiago pitarch": {
+      "goals": 0,
+      "assists": 0,
+      "saves": 0,
+      "appearances": 0,
+      "minutes": 11,
+      "starts": 0
     },
     "atletico::jose maria gimenez": {
       "goals": 0,
